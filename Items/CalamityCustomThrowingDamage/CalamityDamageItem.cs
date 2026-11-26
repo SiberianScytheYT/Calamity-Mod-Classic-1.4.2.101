@@ -8,6 +8,7 @@ using Terraria;
 using Terraria.ModLoader;
 using Terraria.ModLoader.IO;
 using CalamityModClassicPreTrailer.Items.CalamityCustomThrowingDamage;
+using Terraria.Localization;
 
 namespace CalamityModClassicPreTrailer.Items.CalamityCustomThrowingDamage
 {
@@ -53,7 +54,7 @@ namespace CalamityModClassicPreTrailer.Items.CalamityCustomThrowingDamage
 				string[] splitText = tt.Text.Split(' ');
 				string damageValue = splitText.First();
 				string damageWord = splitText.Last();
-				tt.Text = damageValue + " rogue " + damageWord;
+				tt.Text = Language.GetText("Mods.CalamityModClassicPreTrailer.UI.RogueDamageLine").Format(damageValue, damageWord);
 			}
 		}
 

@@ -11023,6 +11023,17 @@ Items: {
 
 	SummonLevelMeter: {
 		Tooltip: Tells you how high your summon proficiency is
+		Extra: 
+		'''
+		Tells you how high your summon proficiency is
+		While equipped you will gain summon proficiency faster
+		The higher your summon level the higher your minion damage, knockback, and slots
+		Summon proficiency (max of 12500): {0}
+		Summon level (max of 15): {1}
+		Minion damage increase: {2}%
+		Minion knockback increase: {3}%
+		Minion slot increase: {4}
+		'''
 		DisplayName: Summon Level Meter
 	}
 
@@ -11139,6 +11150,17 @@ Items: {
 
 	RogueLevelMeter: {
 		Tooltip: Tells you how high your rogue proficiency is
+		Extra: 
+		'''
+		Tells you how high your rogue proficiency is
+		While equipped you will gain rogue proficiency faster
+		The higher your rogue level the higher your rogue damage, critical strike chance, and velocity
+		Rogue proficiency (max of 12500): {0}
+		Rogue level (max of 15): {1}
+		Rogue damage increase: {2}%
+		Rogue velocity increase: {3}%
+		Rogue crit increase: {4}%
+		'''
 		DisplayName: Rogue Level Meter
 	}
 
@@ -11225,6 +11247,17 @@ Items: {
 
 	RangedLevelMeter: {
 		Tooltip: Tells you how high your ranged proficiency is
+		Extra:
+		'''
+		Tells you how high your ranged proficiency is
+		While equipped you will gain ranged proficiency faster
+		The higher your ranged level the higher your ranged damage, critical strike chance, and movement speed
+		Ranged proficiency (max of 12500): {0}
+		Ranged level (max of 15): {1}
+		Ranged damage increase: {2}%
+		Movement speed increase: {3}%
+		Ranged crit increase: {4}%
+		'''
 		DisplayName: Ranged Level Meter
 	}
 
@@ -11303,6 +11336,17 @@ Items: {
 
 	MeleeLevelMeter: {
 		Tooltip: Tells you how high your melee proficiency is
+		Extra:
+		'''
+		Tells you how high your melee proficiency is
+		While equipped you will gain melee proficiency faster
+		The higher your melee level the higher your melee damage, speed, and critical strike chance
+		Melee proficiency (max of 12500): {0}
+		Melee level (max of 15): {1}
+		Melee damage increase: {2}%
+		Melee speed increase: {3}%
+		Melee crit increase: {4}%
+		'''
 		DisplayName: Melee Level Meter
 	}
 
@@ -11317,6 +11361,17 @@ Items: {
 
 	MagicLevelMeter: {
 		Tooltip: Tells you how high your magic proficiency is
+		Extra:
+		'''
+		Tells you how high your magic proficiency is
+		While equipped you will gain magic proficiency faster
+		The higher your magic level the higher your magic damage, critical strike chance, and the lower your mana cost
+		Magic proficiency (max of 12500): {0}
+		Magic level (max of 15): {1}
+		Magic damage increase: {2}%
+		Mana usage decrease: {3}%
+		Magic crit increase: {4}%
+		'''
 		DisplayName: Magic Level Meter
 	}
 
