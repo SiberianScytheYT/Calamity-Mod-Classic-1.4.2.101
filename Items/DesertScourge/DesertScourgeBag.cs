@@ -18,6 +18,8 @@ namespace CalamityModClassicPreTrailer.Items.DesertScourge
 		{
 			// DisplayName.SetDefault("Treasure Bag");
 			// Tooltip.SetDefault("{$CommonItemTooltip.RightClickToOpen}");
+			ItemID.Sets.BossBag[Item.type] = true;
+			ItemID.Sets.PreHardmodeLikeBossBag[Item.type] = true;
 		}
 
 		public override void SetDefaults()
@@ -46,6 +48,7 @@ namespace CalamityModClassicPreTrailer.Items.DesertScourge
 			}));
 			itemLoot.Add(revActive);
 			
+			itemLoot.Add(ItemDropRule.CoinsBasedOnNPCValue(Mod.Find<ModNPC>("DesertScourgeHead").Type));
 			itemLoot.Add(new CommonDrop(ModContent.ItemType<DesertScourgeMask>(), 7));
 			itemLoot.Add(new CommonDrop(ModContent.ItemType<SeaboundStaff>(), 3));
 			itemLoot.Add(new CommonDrop(ModContent.ItemType<StormSpray>(), 3));

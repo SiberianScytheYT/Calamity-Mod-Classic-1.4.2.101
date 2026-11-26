@@ -17,6 +17,7 @@ namespace CalamityModClassicPreTrailer.Items.AstrumDeus
 		{
 			// DisplayName.SetDefault("Treasure Bag");
 			// Tooltip.SetDefault("{$CommonItemTooltip.RightClickToOpen}");
+			ItemID.Sets.BossBag[Item.type] = true;
 		}
 
 		public override void SetDefaults()
@@ -46,9 +47,9 @@ namespace CalamityModClassicPreTrailer.Items.AstrumDeus
 			})));
 			itemLoot.Add(revActive);
 			
+			itemLoot.Add(ItemDropRule.CoinsBasedOnNPCValue(Mod.Find<ModNPC>("AstrumDeusHeadSpectral").Type));
 			itemLoot.Add(new CommonDrop(ModContent.ItemType<Quasar>(), 40));
 			itemLoot.Add(new CommonDrop(ModContent.ItemType<HideofAstrumDeus>(), 40));
-			Main.LocalPlayer.TryGettingDevArmor(null);
 			itemLoot.Add(new CommonDrop(ModContent.ItemType<Stardust>(), 1, 60, 91));
 			itemLoot.Add(new CommonDrop(ModContent.ItemType<Starfall>(), 4));
 			itemLoot.Add(new CommonDrop(ModContent.ItemType<Nebulash>(), 4));

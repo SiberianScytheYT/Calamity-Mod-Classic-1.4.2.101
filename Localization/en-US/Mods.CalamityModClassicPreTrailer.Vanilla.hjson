@@ -1,0 +1,215 @@
+﻿NoAbyss: Cannot be used in the Abyss
+SmallLightAbyss: Provides a small amount of light in the abyss
+ModerateLightAbyss: Provides a moderate amount of light in the abyss
+LargeLightAbyss: Provides a large amount of light in the abyss
+ModerateBreathLoss: Moderately reduces breath loss in the abyss
+LargeBreathLoss: Greatly reduces breath loss in the abyss
+SpectreHood: 20% decreased magic damage
+OOATooltips: {
+    ApprenticeHat: 30% increased minion damage
+    ApprenticeRobe: 10% increased magic damage
+    ApprenticeTrousers: 10% increased summon damage and 20% increased movement speed
+    SquireGreatHelm: 30% increased minion damage and 20% increased melee critical strike chance
+    SquirePlating: 15% increased melee damage
+    SquireGreaves: 15% increased movement speed
+    HuntressWig: 30% increased minion damage
+    HuntressJerkin: 20% increased ranged damage and 10% chance to save ammo
+    HuntressPants: 20% increased movement speed
+    MonkBrows: 30% increased minion damage and 10% increased melee critical strike chance
+    MonkShirt: 20% increased melee damage
+    MonkPants: 20% increased movement speed
+    ApprenticeAltHead: 65% increased minion damage, 30% increased magic damage and 25% increased magic critical strike chance
+    MonkAltHead: Increases melee damage, speed, and critical strike chance by 20% and minion damage by 60%
+    MonkAltPants: 30% increased movement speed
+    HuntressAltHead: 25% increased ranged damage
+    HuntressAltPants: 20% increased movement speed
+    SquireAltHead: 20% increased melee critical strike chance
+    SquireAltShirt: Massively increased life regeneration
+    SquireAltPants: 20% increased movement speed
+}
+ObsidianSkinPotion: 
+'''
+Provides temporary immunity to lava burn damage
+Reduces lava burn damage
+'''
+ObsidianRose: Greatly reduces lava burn damage
+SetBonus: {
+    Meteor: Set Bonus: Reduces the mana cost of the Space Gun by 50%
+    Copper: Set Bonus: +2 defense and 15% increased mining speed
+    Tin: Set Bonus: +2 defense and 10% increased mining speed
+    Iron: Set Bonus: +2 defense and 25% increased mining speed
+    Lead: Set Bonus: +3 defense and 20% increased mining speed
+    Silver: Set Bonus: +3 defense and 35% increased mining speed
+    Tungsten: Set Bonus: +3 defense and 30% increased mining speed
+    Gold: Set Bonus: +3 defense and 45% increased mining speed
+    Platinum: Set Bonus: +4 defense and 40% increased mining speed
+    Gladiator: 
+    '''
+    +5 defense
+    10% increased rogue damage and velocity
+    Rogue stealth builds while not attacking and not moving, up to a max of 100
+    Rogue stealth only reduces when you attack, it does not reduce while moving
+    The higher your rogue stealth the higher your rogue damage, crit, and movement speed
+    '''
+    Obsidian: 
+    '''
+    +3 defense
+    10% increased rogue damage and critical strike chance
+    Grants immunity to fire blocks and temporary immunity to lava
+    '''
+}
+GladiatorHelmet: 5% increased rogue damage
+GladiatorBreastplate: 5% increased rogue critical strike chance
+GladiatorLeggings: 5% increased rogue velocity
+ObsidianHelm: 5% increased rogue damage
+ObsidianShirt: 5% increased rogue critical strike chance
+ObsidianPants: 5% increased rogue velocity
+MagicQuiver: Increases arrow damage by 10% and greatly increases arrow speed
+Wings: {
+    AngelDemon: 
+    '''
+    Allows flight and slow fall
+    Horizontal speed: 6.25
+    Acceleration multiplier: 1
+    Average vertical speed
+    Flight time: 100
+    '''
+    Jetpack: 
+    '''
+    Allows flight and slow fall
+    Horizontal speed: 6.5
+    Acceleration multiplier: 1
+    Average vertical speed
+    Flight time: 115
+    '''
+    ButterflyFairyBee: 
+    '''
+    Allows flight and slow fall
+    Horizontal speed: 6.75
+    Acceleration multiplier: 1
+    Average vertical speed
+    Flight time: 130
+    '''
+    HarpyBone: 
+    '''
+    Allows flight and slow fall
+    Horizontal speed: 7
+    Acceleration multiplier: 1
+    Average vertical speed
+    Flight time: 140
+    '''
+    FlameFrozenGhostBeetle: 
+    '''
+    Allows flight and slow fall
+    Horizontal speed: 7.5
+    Acceleration multiplier: 1
+    Average vertical speed
+    Flight time: 160
+    '''
+    Fin: 
+    '''
+    Allows flight and slow fall
+    Horizontal speed: 0
+    Acceleration multiplier: 0
+    Average vertical speed
+    Flight time: 100
+    '''
+    Fishron: 
+    '''
+    Allows flight and slow fall
+    Horizontal speed: 8
+    Acceleration multiplier: 2
+    Good vertical speed
+    Flight time: 180
+    '''
+    Steampunk: 
+    '''
+    Allows flight and slow fall
+    Horizontal speed: 7.75
+    Acceleration multiplier: 1
+    Average vertical speed
+    Flight time: 180
+    '''
+    Leaf: 
+    '''
+    Allows flight and slow fall
+    Horizontal speed: 6.75
+    Acceleration multiplier: 1
+    Average vertical speed
+    Flight time: 160
+    '''
+    Bat: 
+    '''
+    Allows flight and slow fall
+    Horizontal speed: 0
+    Acceleration multiplier: 0
+    Average vertical speed
+    Flight time: 140
+    '''
+    Dev: 
+    '''
+    'Great for impersonating devs!'
+    Horizontal speed: 7
+    Acceleration multiplier: 1
+    Average vertical speed
+    Flight time: 150
+    '''
+    TatteredSpooky: 
+    '''
+    Allows flight and slow fall
+    Horizontal speed: 7.5
+    Acceleration multiplier: 1
+    Average vertical speed
+    Flight time: 180
+    '''
+    Hoverboard: 
+    '''
+    Allows flight and slow fall
+    Horizontal speed: 6.25
+    Acceleration multiplier: 1
+    Average vertical speed
+    Flight time: 170
+    '''
+    Festive: 
+    '''
+    Allows flight and slow fall
+    Horizontal speed: 7.5
+    Acceleration multiplier: 1
+    Average vertical speed
+    Flight time: 170
+    '''
+    Mothron: 
+    '''
+    Allows flight and slow fall
+    Horizontal speed: 0
+    Acceleration multiplier: 0
+    Average vertical speed
+    Flight time: 160
+    '''
+    SolarStardust: 
+    '''
+    Allows flight and slow fall
+    Horizontal speed: 9
+    Acceleration multiplier: 2.5
+    Great vertical speed
+    Flight time: 180
+    '''
+    VortexNebula: 
+    '''
+    Allows flight and slow fall
+    Horizontal speed: 6.5
+    Acceleration multiplier: 1.5
+    Good vertical speed
+    Flight time: 160
+    '''
+    Betsy: 
+    '''
+    Equipable
+    Allows flight and slow fall
+    Horizontal speed: 6
+    Acceleration multiplier: 2.5
+    Good vertical speed
+    Flight time: 150
+    '''
+}
+DR: +{0}% damage reduction

@@ -15,6 +15,7 @@ namespace CalamityModClassicPreTrailer.Items.BrimstoneWaifu
 		{
 			// DisplayName.SetDefault("Treasure Bag");
 			// Tooltip.SetDefault("{$CommonItemTooltip.RightClickToOpen}");
+			ItemID.Sets.BossBag[Item.type] = true;
 		}
 
 		public override void SetDefaults()
@@ -45,7 +46,7 @@ namespace CalamityModClassicPreTrailer.Items.BrimstoneWaifu
 			}))); 
 			itemLoot.Add(revActive);
 			
-			Main.LocalPlayer.TryGettingDevArmor(null);
+			itemLoot.Add(ItemDropRule.CoinsBasedOnNPCValue(Mod.Find<ModNPC>("BrimstoneElemental").Type));
 			itemLoot.Add(new CommonDrop(ModContent.ItemType<Abaddon>(), 1));
 			ItemDropRule.OneFromOptions(1, new int[]
 			{

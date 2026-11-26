@@ -17,6 +17,7 @@ namespace CalamityModClassicPreTrailer.Items.Calamitas
  		{
  			// DisplayName.SetDefault("Treasure Bag");
  			// Tooltip.SetDefault("{$CommonItemTooltip.RightClickToOpen}");
+		    ItemID.Sets.BossBag[Item.type] = true;
  		}
 		
 		public override void SetDefaults()
@@ -45,7 +46,7 @@ namespace CalamityModClassicPreTrailer.Items.Calamitas
 			})));
 			itemLoot.Add(revActive);
 			
-			Main.LocalPlayer.TryGettingDevArmor(null);
+			itemLoot.Add(ItemDropRule.CoinsBasedOnNPCValue(Mod.Find<ModNPC>("CalamitasRun3").Type));
 			itemLoot.Add(new CommonDrop(ModContent.ItemType<CalamitasInferno>(), 3));
 			itemLoot.Add(new CommonDrop(ModContent.ItemType<CalamitasMask>(), 7));
 			itemLoot.Add(new CommonDrop(ModContent.ItemType<TheEyeofCalamitas>(), 3));

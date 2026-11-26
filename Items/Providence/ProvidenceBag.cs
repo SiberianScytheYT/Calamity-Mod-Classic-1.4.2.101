@@ -18,6 +18,7 @@ namespace CalamityModClassicPreTrailer.Items.Providence
 		{
 			// DisplayName.SetDefault("Treasure Bag");
 			// Tooltip.SetDefault("{$CommonItemTooltip.RightClickToOpen}");
+			ItemID.Sets.BossBag[Item.type] = true;
 		}
 
 		public override void SetDefaults()
@@ -46,7 +47,7 @@ namespace CalamityModClassicPreTrailer.Items.Providence
 			}));
 			itemLoot.Add(revActive);
 			
-			Main.LocalPlayer.TryGettingDevArmor(null);
+			itemLoot.Add(ItemDropRule.CoinsBasedOnNPCValue(Mod.Find<ModNPC>("Providence").Type));
 			itemLoot.Add(new CommonDrop(ModContent.ItemType<BlissfulBombardier>(), 3));
 			itemLoot.Add(new CommonDrop(ModContent.ItemType<HolyCollider>(), 3));
 			itemLoot.Add(new CommonDrop(ModContent.ItemType<MoltenAmputator>(), 3));

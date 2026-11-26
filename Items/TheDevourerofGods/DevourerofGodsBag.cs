@@ -9,6 +9,7 @@ using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 using Terraria;
 using Terraria.GameContent.ItemDropRules;
+using Terraria.ID;
 using Terraria.ModLoader;
 
 namespace CalamityModClassicPreTrailer.Items.TheDevourerofGods
@@ -19,6 +20,7 @@ namespace CalamityModClassicPreTrailer.Items.TheDevourerofGods
 		{
 			// DisplayName.SetDefault("Treasure Bag");
 			// Tooltip.SetDefault("{$CommonItemTooltip.RightClickToOpen}");
+			ItemID.Sets.BossBag[Item.type] = true;
 		}
 
 		public override void SetDefaults()
@@ -64,7 +66,7 @@ namespace CalamityModClassicPreTrailer.Items.TheDevourerofGods
 				itemLoot.Add(revActive);
 				itemLoot.Add(deathActive);
 			}
-			Main.LocalPlayer.TryGettingDevArmor(null);
+			itemLoot.Add(ItemDropRule.CoinsBasedOnNPCValue(Mod.Find<ModNPC>("DevourerofGodsHeadS").Type));
 			itemLoot.Add(new CommonDrop(ModContent.ItemType<Norfleet>(), 40));
 			itemLoot.Add(new CommonDrop(ModContent.ItemType<Skullmasher>(), 40));
 			itemLoot.Add(new CommonDrop(ModContent.ItemType<DeathhailStaff>(), 3));

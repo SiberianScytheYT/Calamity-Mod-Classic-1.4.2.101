@@ -15,6 +15,7 @@ namespace CalamityModClassicPreTrailer.Items.Bumblefuck
 		{
 			// DisplayName.SetDefault("Treasure Bag");
 			// Tooltip.SetDefault("{$CommonItemTooltip.RightClickToOpen}");
+			ItemID.Sets.BossBag[Item.type] = true;
 		}
 
 		public override void SetDefaults()
@@ -44,7 +45,7 @@ namespace CalamityModClassicPreTrailer.Items.Bumblefuck
 			})));
 			itemLoot.Add(revActive);
 			
-			Main.LocalPlayer.TryGettingDevArmor(null);
+			itemLoot.Add(ItemDropRule.CoinsBasedOnNPCValue(Mod.Find<ModNPC>("Bumblefuck").Type));
 			itemLoot.Add(new CommonDrop(ModContent.ItemType<Swordsplosion>(), 40));
 			itemLoot.Add(ItemDropRule.OneFromOptions(1, new int[]
 			{

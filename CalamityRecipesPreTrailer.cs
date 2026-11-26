@@ -53,7 +53,8 @@ namespace CalamityModClassicPreTrailer
 			.AddIngredient(ItemID.HealingPotion)
 			.AddIngredient(ItemID.Ruby)
 			.AddTile(TileID.Anvils)
-			.Register();
+			.Register()
+			.DisableDecraft();
 
 			// Life Fruit
 			Recipe.Create(ItemID.LifeFruit)

@@ -16,6 +16,7 @@ namespace CalamityModClassicPreTrailer.Items.Leviathan
 		{
 			// DisplayName.SetDefault("Treasure Bag");
 			// Tooltip.SetDefault("{$CommonItemTooltip.RightClickToOpen}");
+			ItemID.Sets.BossBag[Item.type] = true;
 		}
 
 		public override void SetDefaults()
@@ -46,6 +47,7 @@ namespace CalamityModClassicPreTrailer.Items.Leviathan
 			})));
 			itemLoot.Add(revActive);
 				
+			itemLoot.Add(ItemDropRule.CoinsBasedOnNPCValue(Mod.Find<ModNPC>("Siren").Type));
 			itemLoot.Add(new CommonDrop(ModContent.ItemType<EnchantedPearl>(), 1));
 			itemLoot.Add(new CommonDrop(ItemID.HotlineFishingHook, 10));
 			itemLoot.Add(new CommonDrop(ItemID.BottomlessBucket, 10));

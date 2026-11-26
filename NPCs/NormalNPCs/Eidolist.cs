@@ -316,9 +316,10 @@ namespace CalamityModClassicPreTrailer.NPCs.NormalNPCs
 		}
 		public override void ModifyNPCLoot(NPCLoot npcLoot)
 		{
-			npcLoot.Add(ItemDropRule.ByCondition(new CelestialPillarsNotPresent(), Mod.Find<ModItem>("EidolonTablet").Type, 4));
-			npcLoot.Add(new CommonDrop(ItemID.BlueLunaticHood, 4));
-			npcLoot.Add(new CommonDrop(ItemID.BlueLunaticRobe, 4));
+			var lunaticRobes = ItemDropRule.ByCondition(new CelestialPillarsNotPresent(), Mod.Find<ModItem>("EidolonTablet").Type, 4);
+			lunaticRobes.OnSuccess(ItemDropRule.Common(ItemID.BlueLunaticHood, 4));
+			lunaticRobes.OnSuccess(ItemDropRule.Common(ItemID.BlueLunaticRobe, 4));
+			npcLoot.Add(lunaticRobes);
 			npcLoot.Add(ItemDropRule.ByCondition(new DownedCalDoppelorPlantera(), ItemID.Ectoplasm, 1, 3, 6));
 			npcLoot.Add(ItemDropRule.ByCondition(new DownedCalDoppelorPlantera(), Mod.Find<ModItem>("Lumenite").Type, 1, 8, 11));
 			npcLoot.Add(ItemDropRule.ByCondition(new DownedCalDoppelorPlantera(), Mod.Find<ModItem>("Lumenite").Type, 2, 2, 5));

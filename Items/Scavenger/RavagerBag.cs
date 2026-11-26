@@ -16,6 +16,7 @@ namespace CalamityModClassicPreTrailer.Items.Scavenger
 		{
 			// DisplayName.SetDefault("Treasure Bag");
 			// Tooltip.SetDefault("{$CommonItemTooltip.RightClickToOpen}");
+			ItemID.Sets.BossBag[Item.type] = true;
 		}
 
 		public override void SetDefaults()
@@ -46,7 +47,7 @@ namespace CalamityModClassicPreTrailer.Items.Scavenger
 			})));
 			itemLoot.Add(revActive);
 			
-			Main.LocalPlayer.TryGettingDevArmor(null);
+			itemLoot.Add(ItemDropRule.CoinsBasedOnNPCValue(Mod.Find<ModNPC>("ScavengerBody").Type));
 			itemLoot.Add(ItemDropRule.ByCondition(new DownedProvidence(), ModContent.ItemType<Bloodstone>(), 1, 60, 71));
 			itemLoot.Add(ItemDropRule.ByCondition(new DownedProvidence(), ModContent.ItemType<VerstaltiteBar>(), 1, 7, 13));
 			itemLoot.Add(ItemDropRule.ByCondition(new DownedProvidence(), ModContent.ItemType<DraedonBar>(), 1, 7, 13));

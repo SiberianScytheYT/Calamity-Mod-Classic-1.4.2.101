@@ -16,6 +16,7 @@ namespace CalamityModClassicPreTrailer.Items.PlaguebringerGoliath
 		{
 			// DisplayName.SetDefault("Treasure Bag");
 			// Tooltip.SetDefault("{$CommonItemTooltip.RightClickToOpen}");
+			ItemID.Sets.BossBag[Item.type] = true;
 		}
 
 		public override void SetDefaults()
@@ -46,7 +47,7 @@ namespace CalamityModClassicPreTrailer.Items.PlaguebringerGoliath
 			}));
 			itemLoot.Add(revActive);
 				
-			Main.LocalPlayer.TryGettingDevArmor(null);
+			itemLoot.Add(ItemDropRule.CoinsBasedOnNPCValue(Mod.Find<ModNPC>("PlaguebringerGoliath").Type));
 			itemLoot.Add(new CommonDrop(ModContent.ItemType<PestilentDefiler>(), 3));
 			itemLoot.Add(new CommonDrop(ModContent.ItemType<ThePlaguebringer>(), 3));
 			itemLoot.Add(new CommonDrop(ModContent.ItemType<PlaguebringerGoliathMask>(), 7));

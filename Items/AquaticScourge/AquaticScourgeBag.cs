@@ -16,6 +16,7 @@ namespace CalamityModClassicPreTrailer.Items.AquaticScourge
  		{
  			// DisplayName.SetDefault("Treasure Bag");
  			// Tooltip.SetDefault("{$CommonItemTooltip.RightClickToOpen}");
+		    ItemID.Sets.BossBag[Item.type] = true;
  		}
 
 		public override void SetDefaults()
@@ -44,7 +45,7 @@ namespace CalamityModClassicPreTrailer.Items.AquaticScourge
 			})));
 			itemLoot.Add(revActive);
 
-			Main.LocalPlayer.TryGettingDevArmor(null);
+			itemLoot.Add(ItemDropRule.CoinsBasedOnNPCValue(Mod.Find<ModNPC>("AquaticScourgeHead").Type));
 			itemLoot.Add(new CommonDrop(ModContent.ItemType<DeepseaStaff>(), 3));
 			itemLoot.Add(new CommonDrop(ModContent.ItemType<Downpour>(), 3));
 			itemLoot.Add(new CommonDrop(ModContent.ItemType<SubmarineShocker>(), 3));

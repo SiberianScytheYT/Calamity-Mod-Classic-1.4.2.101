@@ -16,6 +16,8 @@ namespace CalamityModClassicPreTrailer.Items.Perforator
 		{
 			// DisplayName.SetDefault("Treasure Bag");
 			// Tooltip.SetDefault("{$CommonItemTooltip.RightClickToOpen}");
+			ItemID.Sets.BossBag[Item.type] = true;
+			ItemID.Sets.PreHardmodeLikeBossBag[Item.type] = true;
 		}
 
 		public override void SetDefaults()
@@ -44,6 +46,7 @@ namespace CalamityModClassicPreTrailer.Items.Perforator
 			})));
 			itemLoot.Add(revActive);
 					
+			itemLoot.Add(ItemDropRule.CoinsBasedOnNPCValue(Mod.Find<ModNPC>("PerforatorHive").Type));
 			itemLoot.Add(new CommonDrop(ModContent.ItemType<PerforatorMask>(), 7));
 			itemLoot.Add(new CommonDrop(ModContent.ItemType<Aorta>(), 3));
 			itemLoot.Add(new CommonDrop(ModContent.ItemType<BloodyRupture>(), 3));

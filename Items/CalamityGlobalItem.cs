@@ -21,6 +21,7 @@ using CalamityModClassicPreTrailer.Items.Weapons;
 using CalamityModClassicPreTrailer.Items.Weapons.RareVariants;
 using CalamityModClassicPreTrailer.NPCs.NPCLootConditions.MiscConditions;
 using Terraria.GameContent.ItemDropRules;
+using Terraria.Localization;
 
 namespace CalamityModClassicPreTrailer.Items
 {
@@ -449,8 +450,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "Capable of soaking up an endless amount of water\n" +
-							"Cannot be used in the Abyss";
+						line2.Text += "\n" + Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.NoAbyss");
 					}
 				}
 			}
@@ -460,8 +460,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Defense")
 					{
-						line2.Text = "1 defense\n" +
-							"Cannot be used in the Abyss";
+						line2.Text += "\n" + Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.NoAbyss");
 					}
 				}
 			}
@@ -471,8 +470,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "Summons a heart to provide light\n" +
-							"Provides a small amount of light in the abyss";
+						line2.Text += "\n" + Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.SmallLightAbyss");
 					}
 				}
 			}
@@ -482,8 +480,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "Creates a magical shadow orb\n" +
-							"Provides a small amount of light in the abyss";
+						line2.Text += "\n" + Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.SmallLightAbyss");
 					}
 				}
 			}
@@ -493,8 +490,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "Summons a magic lantern that exposes nearby treasure\n" +
-							"Provides a small amount of light in the abyss";
+						line2.Text += "\n" + Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.SmallLightAbyss");
 					}
 				}
 			}
@@ -504,9 +500,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip1")
 					{
-						line2.Text = "Provides light under water and extra mobility on ice\n" +
-							"Provides a small amount of light in the abyss\n" +
-							"Moderately reduces breath loss in the abyss";
+						line2.Text += "\n" + Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.SmallLightAbyss") + "\n" + Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.ModerateBreathLoss");
 					}
 				}
 			}
@@ -516,8 +510,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "Provides light under water\n" +
-							"Provides a small amount of light in the abyss";
+						line2.Text += "\n" + Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.SmallLightAbyss");
 					}
 				}
 			}
@@ -527,8 +520,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip1")
 					{
-						line2.Text = "Provides light under water\n" +
-							"Provides a small amount of light in the abyss";
+						line2.Text += "\n" + Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.SmallLightAbyss");
 					}
 				}
 			}
@@ -538,8 +530,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "Summons a magical fairy\n" +
-							"Provides a moderate amount of light in the abyss";
+						line2.Text += "\n" + Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.ModerateLightAbyss");
 					}
 				}
 			}
@@ -549,8 +540,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "Summons a pet flickerwick to provide light\n" +
-							"Provides a moderate amount of light in the abyss";
+						line2.Text += "\n" + Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.ModerateLightAbyss");
 					}
 				}
 			}
@@ -560,8 +550,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "BuffTime")
 					{
-						line2.Text = "5 minute duration\n" +
-							"Provides a moderate amount of light in the abyss";
+						line2.Text += "\n" + Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.ModerateLightAbyss");
 					}
 				}
 			}
@@ -571,8 +560,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "Summons a Wisp to provide light\n" +
-							"Provides a large amount of light in the abyss";
+						line2.Text += "\n" + Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.LargeLightAbyss");
 					}
 				}
 			}
@@ -582,8 +570,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip1")
 					{
-						line2.Text = "'I know what you're thinking...'\n" +
-							"Provides a large amount of light in the abyss";
+						line2.Text += "\n" + Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.LargeLightAbyss");
 					}
 				}
 			}
@@ -593,8 +580,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "BuffTime")
 					{
-						line2.Text = "2 minute duration\n" +
-							"Greatly reduces breath loss in the abyss";
+						line2.Text += "\n" + Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.LargeBreathLoss");
 					}
 				}
 			}
@@ -604,8 +590,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "Greatly extends underwater breathing\n" +
-							"Moderately reduces breath loss in the abyss";
+						line2.Text += "\n" + Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.ModerateBreathLoss");
 					}
 				}
 			}
@@ -615,8 +600,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "Transforms the holder into merfolk when entering water\n" +
-							"Greatly reduces breath loss in the abyss";
+						line2.Text += "\n" + Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.LargeBreathLoss");
 					}
 				}
 			}
@@ -626,8 +610,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "Turns the holder into a werewolf at night and a merfolk when entering water\n" +
-							"Greatly reduces breath loss in the abyss";
+						line2.Text += "\n" + Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.LargeBreathLoss");
 					}
 				}
 			}
@@ -637,8 +620,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip1")
 					{
-						line2.Text = "Minor increases to all stats\n" +
-							"Greatly reduces breath loss in the abyss";
+						line2.Text += "\n" + Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.LargeBreathLoss");
 					}
 				}
 			}
@@ -648,7 +630,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "Reduces damage taken by 10%";
+						line2.Text = line2.Text.Replace("17", "10");
 					}
 				}
 			}
@@ -658,7 +640,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "20% decreased magic damage";
+						line2.Text = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.SpectreHood");
 					}
 				}
 			}
@@ -668,8 +650,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "Increases your max number of sentries by 1, 10% increased magic damage and 10% reduced mana cost\n" +
-							"30% increased minion damage";
+						line2.Text += "\n" + Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.OOATooltips.ApprenticeHat");
 					}
 				}
 			}
@@ -679,7 +660,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "10% increased magic damage";
+						line2.Text = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.OOATooltips.ApprenticeRobe");
 					}
 				}
 			}
@@ -689,7 +670,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "10% increased summon damage and 20% increased movement speed";
+						line2.Text = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.OOATooltips.ApprenticeTrousers");
 					}
 				}
 			}
@@ -699,8 +680,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "Increases your max number of sentries by 1 and increases your life regeneration\n" +
-							"30% increased minion damage and 20% increased melee critical strike chance";
+						line2.Text += "\n" + Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.OOATooltips.SquireGreatHelm");
 					}
 				}
 			}
@@ -710,7 +690,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "15% increased melee damage";
+						line2.Text = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.OOATooltips.SquirePlating");
 					}
 				}
 			}
@@ -720,7 +700,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "15% increased movement speed";
+						line2.Text = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.OOATooltips.SquireGreaves");
 					}
 				}
 			}
@@ -730,8 +710,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "Increases your max number of sentries by 1 and increases ranged critical strike chance by 10%\n" +
-							"30% increased minion damage";
+						line2.Text += "\n" + Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.OOATooltips.HuntressWig");
 					}
 				}
 			}
@@ -741,7 +720,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "20% increased ranged damage and 10% chance to save ammo";
+						line2.Text = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.OOATooltips.HuntressJerkin");
 					}
 				}
 			}
@@ -751,7 +730,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "20% increased movement speed";
+						line2.Text = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.OOATooltips.HuntressPants");
 					}
 				}
 			}
@@ -761,8 +740,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "Increases your max number of sentries by 1 and increases melee speed by 20%\n" +
-							"30% increased minion damage and 10% increased melee critical strike chance";
+						line2.Text += "\n" + Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.OOATooltips.MonkBrows");
 					}
 				}
 			}
@@ -772,7 +750,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "20% increased melee damage";
+						line2.Text = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.OOATooltips.MonkShirt");
 					}
 				}
 			}
@@ -782,7 +760,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "20% increased movement speed";
+						line2.Text = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.OOATooltips.MonkPants");
 					}
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip1")
 					{
@@ -796,7 +774,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip1")
 					{
-						line2.Text = "65% increased minion damage, 30% increased magic damage and 25% increased magic critical strike chance";
+						line2.Text = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.OOATooltips.ApprenticeAltHead");
 					}
 				}
 			}
@@ -826,8 +804,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "Increases your max number of sentries by 2\n" +
-							"Increases melee damage, speed, and critical strike chance by 20% and minion damage by 60%";
+						line2.Text += "\n" + Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.OOATooltips.MonkAltHead");
 					}
 				}
 			}
@@ -851,7 +828,7 @@ namespace CalamityModClassicPreTrailer.Items
 					}
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip1")
 					{
-						line2.Text = "30% increased movement speed";
+						line2.Text = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.OOATooltips.MonkAltPants");
 					}
 				}
 			}
@@ -861,8 +838,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip1")
 					{
-						line2.Text = "60% increased minion damage and 10% increased ranged critical strike chance\n" +
-							"25% increased ranged damage";
+						line2.Text += "\n" + Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.OOATooltips.HuntressAltHead");
 					}
 				}
 			}
@@ -882,7 +858,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "20% increased movement speed";
+						line2.Text = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.OOATooltips.HuntressAltPants");
 					}
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip1")
 					{
@@ -896,8 +872,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "Increases your max number of sentries by 2 and grants you 60% minion damage\n" +
-							"20% increased melee critical strike chance";
+						line2.Text += "\n" + Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.OOATooltips.SquireAltHead");
 					}
 				}
 			}
@@ -907,7 +882,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "Massively increased life regeneration";
+						line2.Text = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.OOATooltips.SquireAltShirt");
 					}
 				}
 			}
@@ -917,7 +892,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "20% increased movement speed";
+						line2.Text = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.OOATooltips.SquireAltPants");
 					}
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip1")
 					{
@@ -931,9 +906,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "Provides immunity to direct damage from touching lava\n" +
-							"Provides temporary immunity to lava burn damage\n" +
-							"Reduces lava burn damage";
+						line2.Text += "\n" + Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.");
 					}
 				}
 			}
@@ -943,8 +916,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "Reduced direct damage from touching lava\n" +
-							"Greatly reduces lava burn damage";
+						line2.Text += "\n" + Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.");
 					}
 				}
 			}
@@ -954,7 +926,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "SetBonus")
 					{
-						line2.Text = "Set Bonus: Reduces the mana cost of the Space Gun by 50%";
+						line2.Text = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.SetBonus.Meteor");
 					}
 				}
 			}
@@ -964,7 +936,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "SetBonus")
 					{
-						line2.Text = "Set Bonus: +2 defense and 15% increased mining speed";
+						line2.Text = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.SetBonus.Copper");
 					}
 				}
 			}
@@ -974,7 +946,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "SetBonus")
 					{
-						line2.Text = "Set Bonus: +2 defense and 10% increased mining speed";
+						line2.Text = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.SetBonus.Tin");
 					}
 				}
 			}
@@ -984,7 +956,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "SetBonus")
 					{
-						line2.Text = "Set Bonus: +2 defense and 25% increased mining speed";
+						line2.Text = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.SetBonus.Iron");
 					}
 				}
 			}
@@ -994,7 +966,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "SetBonus")
 					{
-						line2.Text = "Set Bonus: +3 defense and 20% increased mining speed";
+						line2.Text = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.SetBonus.Lead");
 					}
 				}
 			}
@@ -1004,7 +976,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "SetBonus")
 					{
-						line2.Text = "Set Bonus: +3 defense and 35% increased mining speed";
+						line2.Text = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.SetBonus.Silver");
 					}
 				}
 			}
@@ -1014,7 +986,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "SetBonus")
 					{
-						line2.Text = "Set Bonus: +3 defense and 30% increased mining speed";
+						line2.Text = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.SetBonus.Tungsten");
 					}
 				}
 			}
@@ -1024,7 +996,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "SetBonus")
 					{
-						line2.Text = "Set Bonus: +3 defense and 45% increased mining speed";
+						line2.Text = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.SetBonus.Gold");
 					}
 				}
 			}
@@ -1034,7 +1006,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "SetBonus")
 					{
-						line2.Text = "Set Bonus: +4 defense and 40% increased mining speed";
+						line2.Text = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.SetBonus.Platinum");
 					}
 				}
 			}
@@ -1044,8 +1016,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Defense")
 					{
-						line2.Text = "4 defense\n" +
-							"5% increased rogue damage";
+						line2.Text += "\n" + Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.GladiatorHelmet");
 					}
 				}
 			}
@@ -1055,8 +1026,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Defense")
 					{
-						line2.Text = "7 defense\n" +
-							"5% increased rogue critical strike chance";
+						line2.Text += "\n" + Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.GladiatorBreastplate");
 					}
 				}
 			}
@@ -1066,8 +1036,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Defense")
 					{
-						line2.Text = "5 defense\n" +
-							"5% increased rogue velocity";
+						line2.Text += "\n" + Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.GladiatorLeggings");
 					}
 				}
 			}
@@ -1077,8 +1046,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Defense")
 					{
-						line2.Text = "4 defense\n" +
-							"5% increased rogue damage";
+						line2.Text += "\n" + Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.ObsidianHelm");
 					}
 				}
 			}
@@ -1088,8 +1056,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Defense")
 					{
-						line2.Text = "5 defense\n" +
-							"5% increased rogue critical strike chance";
+						line2.Text += "\n" + Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.ObsidianShirt");
 					}
 				}
 			}
@@ -1099,8 +1066,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Defense")
 					{
-						line2.Text = "4 defense\n" +
-							"5% increased rogue velocity";
+						line2.Text += "\n" + Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.ObsidianPants");
 					}
 				}
 			}
@@ -1110,7 +1076,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "Increases arrow damage by 10% and greatly increases arrow speed";
+						line2.Text = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.MagicQuiver");
 					}
 				}
 			}
@@ -1120,11 +1086,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "Allows flight and slow fall\n" +
-							"Horizontal speed: 6.25\n" +
-							"Acceleration multiplier: 1\n" +
-							"Average vertical speed\n" +
-							"Flight time: 100";
+						line2.Text = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.Wings.AngelDemon");
 					}
 				}
 			}
@@ -1134,11 +1096,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "Allows flight and slow fall\n" +
-							"Horizontal speed: 6.5\n" +
-							"Acceleration multiplier: 1\n" +
-							"Average vertical speed\n" +
-							"Flight time: 115";
+						line2.Text = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.Wings.Jetpack");
 					}
 				}
 			}
@@ -1148,11 +1106,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "Allows flight and slow fall\n" +
-							"Horizontal speed: 6.75\n" +
-							"Acceleration multiplier: 1\n" +
-							"Average vertical speed\n" +
-							"Flight time: 130";
+						line2.Text = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.Wings.ButterflyFairyBee");
 					}
 				}
 			}
@@ -1162,11 +1116,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "Allows flight and slow fall\n" +
-							"Horizontal speed: 7\n" +
-							"Acceleration multiplier: 1\n" +
-							"Average vertical speed\n" +
-							"Flight time: 140";
+						line2.Text = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.Wings.HarpyBone");
 					}
 				}
 			}
@@ -1177,11 +1127,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "Allows flight and slow fall\n" +
-							"Horizontal speed: 7.5\n" +
-							"Acceleration multiplier: 1\n" +
-							"Average vertical speed\n" +
-							"Flight time: 160";
+						line2.Text = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.Wings.FlameFrozenGhostBeetle");
 					}
 				}
 			}
@@ -1191,11 +1137,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "Allows flight and slow fall\n" +
-							"Horizontal speed: 0\n" +
-							"Acceleration multiplier: 0\n" +
-							"Average vertical speed\n" +
-							"Flight time: 100";
+						line2.Text = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.Wings.Fin");
 					}
 				}
 			}
@@ -1205,11 +1147,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "Allows flight and slow fall\n" +
-							"Horizontal speed: 8\n" +
-							"Acceleration multiplier: 2\n" +
-							"Good vertical speed\n" +
-							"Flight time: 180";
+						line2.Text = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.Wings.Fishron");
 					}
 				}
 			}
@@ -1219,11 +1157,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "Allows flight and slow fall\n" +
-							"Horizontal speed: 7.75\n" +
-							"Acceleration multiplier: 1\n" +
-							"Average vertical speed\n" +
-							"Flight time: 180";
+						line2.Text = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.Wings.Steampunk");
 					}
 				}
 			}
@@ -1233,11 +1167,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "Allows flight and slow fall\n" +
-							"Horizontal speed: 6.75\n" +
-							"Acceleration multiplier: 1\n" +
-							"Average vertical speed\n" +
-							"Flight time: 160";
+						line2.Text = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.Wings.Leaf");
 					}
 				}
 			}
@@ -1247,11 +1177,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "Allows flight and slow fall\n" +
-							"Horizontal speed: 0\n" +
-							"Acceleration multiplier: 0\n" +
-							"Average vertical speed\n" +
-							"Flight time: 140";
+						line2.Text = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.Wings.Bat");
 					}
 				}
 			}
@@ -1264,11 +1190,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "'Great for impersonating devs!'\n" +
-							"Horizontal speed: 7\n" +
-							"Acceleration multiplier: 1\n" +
-							"Average vertical speed\n" +
-							"Flight time: 150";
+						line2.Text = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.Wings.Dev");
 					}
 				}
 			}
@@ -1278,11 +1200,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "Allows flight and slow fall\n" +
-							"Horizontal speed: 7.5\n" +
-							"Acceleration multiplier: 1\n" +
-							"Average vertical speed\n" +
-							"Flight time: 180";
+						line2.Text = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.Wings.TatteredSpooky");
 					}
 				}
 			}
@@ -1292,11 +1210,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "Allows flight and slow fall\n" +
-							"Horizontal speed: 6.25\n" +
-							"Acceleration multiplier: 1\n" +
-							"Average vertical speed\n" +
-							"Flight time: 170";
+						line2.Text = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.Wings.Hoverboard");
 					}
 				}
 			}
@@ -1306,11 +1220,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "Allows flight and slow fall\n" +
-							"Horizontal speed: 7.5\n" +
-							"Acceleration multiplier: 1\n" +
-							"Average vertical speed\n" +
-							"Flight time: 170";
+						line2.Text = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.Wings.Festive");
 					}
 				}
 			}
@@ -1320,11 +1230,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "Allows flight and slow fall\n" +
-							"Horizontal speed: 0\n" +
-							"Acceleration multiplier: 0\n" +
-							"Average vertical speed\n" +
-							"Flight time: 160";
+						line2.Text = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.Wings.Mothron");
 					}
 				}
 			}
@@ -1334,11 +1240,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "Allows flight and slow fall\n" +
-							"Horizontal speed: 9\n" +
-							"Acceleration multiplier: 2.5\n" +
-							"Great vertical speed\n" +
-							"Flight time: 180";
+						line2.Text = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.Wings.SolarStardust");
 					}
 				}
 			}
@@ -1348,11 +1250,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
 					{
-						line2.Text = "Allows flight and slow fall\n" +
-							"Horizontal speed: 6.5\n" +
-							"Acceleration multiplier: 1.5\n" +
-							"Good vertical speed\n" +
-							"Flight time: 160";
+						line2.Text = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.Wings.VortexNebula");
 					}
 				}
 			}
@@ -1362,12 +1260,7 @@ namespace CalamityModClassicPreTrailer.Items
 				{
 					if (line2.Mod == "Terraria" && line2.Name == "Equipable")
 					{
-						line2.Text = "Equipable\n" +
-							"Allows flight and slow fall\n" +
-							"Horizontal speed: 6\n" +
-							"Acceleration multiplier: 2.5\n" +
-							"Good vertical speed\n" +
-							"Flight time: 150";
+						line2.Text = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.Wings.Betsy");
 					}
 				}
 			}
@@ -1379,7 +1272,7 @@ namespace CalamityModClassicPreTrailer.Items
 					{
 						if (line2.Mod == "Terraria" && line2.Name == "PrefixAccCritChance")
 						{
-							line2.Text = "+1% critical strike chance";
+							line2.Text = line2.Text.Replace("2", "1");
 						}
 					}
 				}
@@ -1389,7 +1282,7 @@ namespace CalamityModClassicPreTrailer.Items
 					{
 						if (line2.Mod == "Terraria" && line2.Name == "PrefixAccCritChance")
 						{
-							line2.Text = "+2% critical strike chance";
+							line2.Text = line2.Text.Replace("4", "2");
 						}
 					}
 				}
@@ -1399,8 +1292,7 @@ namespace CalamityModClassicPreTrailer.Items
 					{
 						if (line2.Mod == "Terraria" && line2.Name == "PrefixAccDefense")
 						{
-							line2.Text = "+1 defense\n" +
-								"+0.25% damage reduction";
+							line2.Text += "\n" + Language.GetText("Mods.CalamityModClassicPreTrailer.Vanilla.DR").Format(0.25f);
 						}
 					}
 				}
@@ -1410,8 +1302,7 @@ namespace CalamityModClassicPreTrailer.Items
 					{
 						if (line2.Mod == "Terraria" && line2.Name == "PrefixAccDefense")
 						{
-							line2.Text = "+2 defense\n" +
-								"+0.5% damage reduction";
+							line2.Text += "\n" + Language.GetText("Mods.CalamityModClassicPreTrailer.Vanilla.DR").Format(0.5);
 						}
 					}
 				}
@@ -1421,8 +1312,7 @@ namespace CalamityModClassicPreTrailer.Items
 					{
 						if (line2.Mod == "Terraria" && line2.Name == "PrefixAccDefense")
 						{
-							line2.Text = "+3 defense\n" +
-								"+0.75% damage reduction";
+							line2.Text += "\n" + Language.GetText("Mods.CalamityModClassicPreTrailer.Vanilla.DR").Format(0.75f);
 						}
 					}
 				}
@@ -1432,8 +1322,7 @@ namespace CalamityModClassicPreTrailer.Items
 					{
 						if (line2.Mod == "Terraria" && line2.Name == "PrefixAccDefense")
 						{
-							line2.Text = "+4 defense\n" +
-								"+1% damage reduction";
+							line2.Text += "\n" + Language.GetText("Mods.CalamityModClassicPreTrailer.Vanilla.DR").Format(1f);
 						}
 					}
 				}
@@ -1628,11 +1517,7 @@ namespace CalamityModClassicPreTrailer.Items
 				CalamityCustomThrowingDamagePlayer.ModPlayer(player).throwingDamage += 0.1f;
 				CalamityCustomThrowingDamagePlayer.ModPlayer(player).throwingVelocity += 0.1f;
 				player.statDefense += 5;
-				player.setBonus = "+5 defense\n" +
-							"10% increased rogue damage and velocity\n" +
-							"Rogue stealth builds while not attacking and not moving, up to a max of 100\n" +
-							"Rogue stealth only reduces when you attack, it does not reduce while moving\n" +
-							"The higher your rogue stealth the higher your rogue damage, crit, and movement speed";
+				player.setBonus = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.SetBonus.Gladiator");
 			}
 			else if (set == "Obsidian")
 			{
@@ -1643,9 +1528,7 @@ namespace CalamityModClassicPreTrailer.Items
 				player.statDefense += 3;
 				player.fireWalk = true;
 				player.lavaMax += 300;
-				player.setBonus = "+3 defense\n" +
-							"10% increased rogue damage and critical strike chance\n" +
-							"Grants immunity to fire blocks and temporary immunity to lava";
+				player.setBonus = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.SetBonus.Obsidian");;
 			}
 			else if (set == "PumpMyAssFull")
 				CalamityCustomThrowingDamagePlayer.ModPlayer(player).throwingDamage += 0.1f;

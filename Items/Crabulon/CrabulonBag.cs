@@ -16,6 +16,8 @@ namespace CalamityModClassicPreTrailer.Items.Crabulon
 		{
 			// DisplayName.SetDefault("Treasure Bag");
 			// Tooltip.SetDefault("{$CommonItemTooltip.RightClickToOpen}");
+			ItemID.Sets.BossBag[Item.type] = true;
+			ItemID.Sets.PreHardmodeLikeBossBag[Item.type] = true;
 		}
 
 		public override void SetDefaults()
@@ -45,6 +47,7 @@ namespace CalamityModClassicPreTrailer.Items.Crabulon
 			})));
 			itemLoot.Add(revActive);
 			
+			itemLoot.Add(ItemDropRule.CoinsBasedOnNPCValue(Mod.Find<ModNPC>("CrabulonIdle").Type));
 			itemLoot.Add(new CommonDrop(ModContent.ItemType<CrabulonMask>(), 7));
 			itemLoot.Add(new CommonDrop(ModContent.ItemType<HyphaeRod>(), 3));
 			itemLoot.Add(new CommonDrop(ModContent.ItemType<MycelialClaws>(), 3));

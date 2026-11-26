@@ -15,6 +15,7 @@ namespace CalamityModClassicPreTrailer.Items.Polterghast
 		{
 			// DisplayName.SetDefault("Treasure Bag");
 			// Tooltip.SetDefault("{$CommonItemTooltip.RightClickToOpen}");
+			ItemID.Sets.BossBag[Item.type] = true;
 		}
 
 		public override void SetDefaults()
@@ -44,7 +45,7 @@ namespace CalamityModClassicPreTrailer.Items.Polterghast
 			}));
 			itemLoot.Add(revActive);
 			
-			Main.LocalPlayer.TryGettingDevArmor(null);
+			itemLoot.Add(ItemDropRule.CoinsBasedOnNPCValue(Mod.Find<ModNPC>("Polterghast").Type));
 			itemLoot.Add(new CommonDrop(ModContent.ItemType<BansheeHook>(), 3));
 			itemLoot.Add(new CommonDrop(ModContent.ItemType<DaemonsFlame>(), 3));
 			itemLoot.Add(new CommonDrop(ModContent.ItemType<EtherealSubjugator>(), 3));

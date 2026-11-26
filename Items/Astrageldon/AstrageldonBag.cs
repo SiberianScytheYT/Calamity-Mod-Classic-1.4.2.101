@@ -15,6 +15,7 @@ namespace CalamityModClassicPreTrailer.Items.Astrageldon
  		{
  			// DisplayName.SetDefault("Treasure Bag");
  			// Tooltip.SetDefault("{$CommonItemTooltip.RightClickToOpen}");
+		    ItemID.Sets.BossBag[Item.type] = true;
  		}
 		
 		public override void SetDefaults()
@@ -44,7 +45,7 @@ namespace CalamityModClassicPreTrailer.Items.Astrageldon
 	        })));
 	        itemLoot.Add(revActive);
 			
-	        Main.LocalPlayer.TryGettingDevArmor(null);
+	        itemLoot.Add(ItemDropRule.CoinsBasedOnNPCValue(Mod.Find<ModNPC>("Astrageldon").Type));
 			itemLoot.Add(new CommonDrop(ModContent.ItemType<AstralJelly>(), 1,12, 17));
 			itemLoot.Add(new CommonDrop(ModContent.ItemType<Stardust>(), 1, 30, 41));
 			itemLoot.Add(new CommonDrop(ItemID.FallenStar, 1, 30, 51));

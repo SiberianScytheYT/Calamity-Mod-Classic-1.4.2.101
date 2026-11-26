@@ -16,6 +16,8 @@ namespace CalamityModClassicPreTrailer.Items.HiveMind
 		{
 			// DisplayName.SetDefault("Treasure Bag");
 			// Tooltip.SetDefault("{$CommonItemTooltip.RightClickToOpen}");
+			ItemID.Sets.BossBag[Item.type] = true;
+			ItemID.Sets.PreHardmodeLikeBossBag[Item.type] = true;
 		}
 
 		public override void SetDefaults()
@@ -44,6 +46,7 @@ namespace CalamityModClassicPreTrailer.Items.HiveMind
 			})));
 			itemLoot.Add(revActive);
 			
+			itemLoot.Add(ItemDropRule.CoinsBasedOnNPCValue(Mod.Find<ModNPC>("HiveMindP2").Type));
 			itemLoot.Add(new CommonDrop(ModContent.ItemType<ShaderainStaff>(), 3));
 			itemLoot.Add(new CommonDrop(ModContent.ItemType<LeechingDagger>(), 3));
 			itemLoot.Add(new CommonDrop(ModContent.ItemType<ShadowdropStaff>(), 3));

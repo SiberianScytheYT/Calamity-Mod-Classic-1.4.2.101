@@ -17,6 +17,7 @@ namespace CalamityModClassicPreTrailer.Items.Cryogen
 		{
 			// DisplayName.SetDefault("Treasure Bag");
 			// Tooltip.SetDefault("{$CommonItemTooltip.RightClickToOpen}");
+			ItemID.Sets.BossBag[Item.type] = true;
 		}
 
 		public override void SetDefaults()
@@ -46,7 +47,7 @@ namespace CalamityModClassicPreTrailer.Items.Cryogen
 			})));
 			itemLoot.Add(revActive);
 			
-			Main.LocalPlayer.TryGettingDevArmor(null);
+			itemLoot.Add(ItemDropRule.CoinsBasedOnNPCValue(Mod.Find<ModNPC>("Cryogen").Type));
 			itemLoot.Add(new CommonDrop(ModContent.ItemType<CryogenMask>(), 7));
 			itemLoot.Add(new CommonDrop(ModContent.ItemType<GlacialCrusher>(), 3));
 			itemLoot.Add(new CommonDrop(ModContent.ItemType<Avalanche>(), 3));
