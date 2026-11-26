@@ -74,7 +74,7 @@ namespace CalamityModClassicPreTrailer.NPCs.SupremeCalamitas
 			bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
 			{
 				new MoonLordPortraitBackgroundProviderBestiaryInfoElement(),
-				new FlavorTextBestiaryInfoElement("The Witch herself in the flesh. Though in this case piloting a mechanical vessel for unknown reasons, her brimstone magic is not something to be taken lightly.")
+				new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.SupremeCalamitas")
 			});
 		}
 

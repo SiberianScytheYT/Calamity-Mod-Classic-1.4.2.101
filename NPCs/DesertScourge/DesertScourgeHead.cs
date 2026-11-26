@@ -50,7 +50,7 @@ namespace CalamityModClassicPreTrailer.NPCs.DesertScourge
 			bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
 			{
 				BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Biomes.Desert,
-				new FlavorTextBestiaryInfoElement("Once a great sea worm, it's been reduced to a husk, desperately searching meals to devour on a regular basis.")
+				new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.DesertScourge")
 			});
 		}
 		

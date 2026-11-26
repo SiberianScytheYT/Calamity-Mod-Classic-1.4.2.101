@@ -29,7 +29,7 @@ namespace CalamityModClassicPreTrailer.NPCs.SlimeGod
 			{
 				BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Biomes.TheCorruption,
 				BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Biomes.TheCrimson,
-				new FlavorTextBestiaryInfoElement("The core's corrupted right hand man, or in this case, slime.")
+				new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.EbonianSlimeGod")
 			});
 		}
 		

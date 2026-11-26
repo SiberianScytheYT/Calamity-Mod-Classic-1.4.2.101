@@ -32,7 +32,7 @@ namespace CalamityModClassicPreTrailer.NPCs.AstralBiomeNPCs
         {
             bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
             {
-                new FlavorTextBestiaryInfoElement("These flying abominations produce a chemical within their shells that's then spat out onto ins enemies.")
+                new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.BigSightseer")
             });
         }
 

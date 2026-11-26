@@ -45,7 +45,7 @@ namespace CalamityModClassicPreTrailer.NPCs.AbyssNPCs
 		{
 			bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
 			{
-				new FlavorTextBestiaryInfoElement("These colossal fish live in deep sea to avoid turbulent waters, and are likely the source for many myths.")
+				new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.Oarfish")
 			});
 		}
 

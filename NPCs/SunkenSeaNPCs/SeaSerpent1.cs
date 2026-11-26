@@ -43,7 +43,7 @@ namespace CalamityModClassicPreTrailer.NPCs.SunkenSeaNPCs
         {
             bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
             {
-                new FlavorTextBestiaryInfoElement("Mostly passive eels that drift along the still waters, if angered however, they prove quite the stubborn attackers!")
+                new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.SeaSerpent")
             });
         }
 		

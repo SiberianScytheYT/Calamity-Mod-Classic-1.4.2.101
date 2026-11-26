@@ -42,7 +42,7 @@ namespace CalamityModClassicPreTrailer.NPCs.ProfanedGuardianBoss
 			{
 				BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Biomes.TheHallow,
 				BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Biomes.TheUnderworld,
-				new FlavorTextBestiaryInfoElement("mr. donut one, he stabs real good")
+				new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.ProfanedGuardian1")
 			});
 		}
 

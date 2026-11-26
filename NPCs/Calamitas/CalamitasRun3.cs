@@ -47,7 +47,7 @@ namespace CalamityModClassicPreTrailer.NPCs.Calamitas
 			bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
 			{
 				BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Times.NightTime,
-				new FlavorTextBestiaryInfoElement("A failed clone of the Brimstone Witch contained within a metallic vessel, she wanders the night with seemingly little purpose.")
+				new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.Calamitas")
 			});
 		}
 

@@ -54,7 +54,7 @@ namespace CalamityModClassicPreTrailer.NPCs.Providence
 			{
 				BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Biomes.TheHallow,
 				BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Biomes.TheUnderworld,
-				new FlavorTextBestiaryInfoElement("Born from dark and light, Providence seeks to cleanse all from desire with the might of her Holy Flame.")
+				new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.Providence")
 			});
 		}
 

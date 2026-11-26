@@ -25,7 +25,7 @@ namespace CalamityModClassicPreTrailer.NPCs.NormalNPCs
 			bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
 			{
 				BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Biomes.TheDungeon,
-				new FlavorTextBestiaryInfoElement("One of the many spirits imprisoned within the dungeon, long has it been consumed by everlasting hatred for the one responsible.")
+				new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.PhantomSpiritLarge")
 			});
 		}
 		

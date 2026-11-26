@@ -25,7 +25,7 @@ namespace CalamityModClassicPreTrailer.NPCs.HiveMind
 			bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
 			{
 				BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Biomes.TheCorruption,
-				new FlavorTextBestiaryInfoElement("The result of many corrupted beings fused together.")
+				new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.HiveCyst")
 			});
 		}
 		

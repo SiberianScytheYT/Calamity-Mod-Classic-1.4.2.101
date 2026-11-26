@@ -44,7 +44,7 @@ namespace CalamityModClassicPreTrailer.NPCs.AbyssNPCs
 		{
 			bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
 			{
-				new FlavorTextBestiaryInfoElement("A peculiar creature similar in appearance to the Aquatic Scourge. These creatures soar far across sky and ocean in search of food.")
+				new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.AquaticSeeker")
 			});
 		}
 

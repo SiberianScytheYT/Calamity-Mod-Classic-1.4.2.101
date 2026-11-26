@@ -28,7 +28,7 @@ namespace CalamityModClassicPreTrailer.NPCs.NormalNPCs
             bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
             {
                 BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Biomes.Snow,
-                new FlavorTextBestiaryInfoElement("he still angy")
+                new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.AngryDog")
             });
         }
 		

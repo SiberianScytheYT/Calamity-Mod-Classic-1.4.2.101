@@ -27,7 +27,7 @@ namespace CalamityModClassicPreTrailer.NPCs.SunkenSeaNPCs
 		{
 			bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
 			{
-				new FlavorTextBestiaryInfoElement("Strange creatures that hide upon sight of a predator.")
+				new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.SeaFloaty")
 			});
 		}
 

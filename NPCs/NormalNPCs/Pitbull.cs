@@ -26,7 +26,7 @@ namespace CalamityModClassicPreTrailer.NPCs.NormalNPCs
 			{
 				BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Biomes.Surface,
 				BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Times.NightTime,
-				new FlavorTextBestiaryInfoElement("Not good boys sadly... avoid them.")
+				new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.Pitbull")
 			});
 		}
 		

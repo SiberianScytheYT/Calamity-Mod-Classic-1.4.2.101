@@ -32,7 +32,7 @@ namespace CalamityModClassicPreTrailer.NPCs.AstralBiomeNPCs
         {
             bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
             {
-                new FlavorTextBestiaryInfoElement("These creatures hop and chase any threat to the infection relentlessly.")
+                new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.Aries")
             });
         }
 

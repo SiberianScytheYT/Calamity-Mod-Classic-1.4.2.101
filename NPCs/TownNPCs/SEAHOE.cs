@@ -48,7 +48,7 @@ namespace CalamityModClassicPreTrailer.NPCs.TownNPCs
 		{
 			bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
 			{
-				new FlavorTextBestiaryInfoElement("A King displaced from his realm; He knows his tragedy, but has come to peace with it.")
+				new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.SeaKing")
 			});
 		}
 

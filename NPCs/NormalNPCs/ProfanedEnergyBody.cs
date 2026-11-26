@@ -33,7 +33,7 @@ namespace CalamityModClassicPreTrailer.NPCs.NormalNPCs
 			{
 				BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Biomes.TheHallow,
 				BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Biomes.TheUnderworld,
-				new FlavorTextBestiaryInfoElement("A living altar. Its flame burns fiercely to punish the unfaithful.")
+				new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.ProfanedEnergy")
 			});
 		}
 		

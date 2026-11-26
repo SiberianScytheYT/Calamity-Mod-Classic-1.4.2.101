@@ -51,7 +51,7 @@ namespace CalamityModClassicPreTrailer.NPCs.TheDevourerofGods
 			bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
 			{
 				new MoonLordPortraitBackgroundProviderBestiaryInfoElement(),
-				new FlavorTextBestiaryInfoElement("He has reached the status of an icon recognized far and wide, and while there could be some improvements made, there's no denying that he will forever be in the collective hearts and minds of all that know him.")
+				new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.DevourerofGods")
 			});
 		}
 

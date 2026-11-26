@@ -33,7 +33,7 @@ namespace CalamityModClassicPreTrailer.NPCs.AstralBiomeNPCs
         {
             bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
             {
-                new FlavorTextBestiaryInfoElement("These once sand sharks have been completely overriden with the infection's knowledge, and what was once hunger has become thirst for distant stars.")
+                new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.FusionFeeder")
             });
         }
 

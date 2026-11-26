@@ -32,7 +32,7 @@ namespace CalamityModClassicPreTrailer.NPCs.AbyssNPCs
 		{
 			bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
 			{
-				new FlavorTextBestiaryInfoElement("splatoon inkling real")
+				new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.GiantSquid")
 			});
 		}
 

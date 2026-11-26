@@ -50,7 +50,7 @@ namespace CalamityModClassicPreTrailer.NPCs.AbyssNPCs
 		{
 			bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
 			{
-				new FlavorTextBestiaryInfoElement("Despite their ferocious appearance and great jaw, these crocodiles prefer to scavenge for food and leftovers.")
+				new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.Trasher")
 			});
 		}
 

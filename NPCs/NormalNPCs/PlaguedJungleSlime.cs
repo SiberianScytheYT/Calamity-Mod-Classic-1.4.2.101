@@ -29,7 +29,7 @@ namespace CalamityModClassicPreTrailer.NPCs.NormalNPCs
 			bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
 			{
 				BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Biomes.Jungle,
-				new FlavorTextBestiaryInfoElement("This slime taken over by the plague nanomachines... Yet, in its slimy wisdom, it behaves the same.")
+				new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.PlaguedJungleSlime")
 			});
 		}
 		

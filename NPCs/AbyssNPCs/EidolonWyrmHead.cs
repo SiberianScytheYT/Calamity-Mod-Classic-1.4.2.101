@@ -77,7 +77,7 @@ namespace CalamityModClassicPreTrailer.NPCs.AbyssNPCs
 		{
 			bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
 			{
-				new FlavorTextBestiaryInfoElement("Little is known about these enigmatic creatures.")
+				new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.EidolonWyrm")
 			});
 		}
 

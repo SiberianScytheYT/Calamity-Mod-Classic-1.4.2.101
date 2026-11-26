@@ -105,8 +105,9 @@ namespace CalamityModClassicPreTrailer.NPCs.AstralBiomeNPCs
                 glowmask = ModContent.Request<Texture2D>("CalamityModClassicPreTrailer/NPCs/AstralBiomeNPCs/AtlasGlow").Value;
             NPCID.Sets.NPCBestiaryDrawModifiers value = new NPCID.Sets.NPCBestiaryDrawModifiers()
             {
-                CustomTexturePath = "CalamityModClassicPreTrailer/NPCs/AstralBiomeNPCs/Atlas_Bestiary",
+                PortraitPositionYOverride = -5
             };
+            value.Position.Y += 20f;
             NPCID.Sets.NPCBestiaryDrawOffset[Type] = value;
         }
         
@@ -114,7 +115,7 @@ namespace CalamityModClassicPreTrailer.NPCs.AstralBiomeNPCs
         {
             bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
             {
-                new FlavorTextBestiaryInfoElement("One of the strongest defenders of the infection, a single blow from its arm is enough to demolish a monolith.")
+                new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.Atlas")
             });
         }
 
@@ -561,7 +562,7 @@ namespace CalamityModClassicPreTrailer.NPCs.AstralBiomeNPCs
 
         public override bool PreDraw(SpriteBatch spriteBatch, Vector2 screenPos, Color drawColor)
         {
-            Vector2 position = NPC.position - new Vector2(30, 48) - Main.screenPosition;
+            Vector2 position = NPC.position - new Vector2(30, 48) - screenPos;
             SpriteEffects effect = NPC.direction == 1 ? SpriteEffects.FlipHorizontally : SpriteEffects.None;
             //draw actual sprite
             spriteBatch.Draw(TextureAssets.Npc[NPC.type].Value, position, NPC.frame,

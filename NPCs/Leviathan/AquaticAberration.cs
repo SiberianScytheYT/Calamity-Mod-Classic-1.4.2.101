@@ -24,7 +24,7 @@ namespace CalamityModClassicPreTrailer.NPCs.Leviathan
 			bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
 			{
 				BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Biomes.Ocean,
-				new FlavorTextBestiaryInfoElement("This creature devours whole schools of fish entirely by itself.")
+				new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.AquaticAberration")
 			});
 		}
 		

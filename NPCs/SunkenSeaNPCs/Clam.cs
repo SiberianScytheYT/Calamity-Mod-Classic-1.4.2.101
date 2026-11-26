@@ -29,7 +29,7 @@ namespace CalamityModClassicPreTrailer.NPCs.SunkenSeaNPCs
 		{
 			bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
 			{
-				new FlavorTextBestiaryInfoElement("Regular mollusks that behave like any other.")
+				new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.Clam")
 			});
 		}
 

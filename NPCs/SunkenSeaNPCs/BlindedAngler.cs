@@ -28,7 +28,7 @@ namespace CalamityModClassicPreTrailer.NPCs.SunkenSeaNPCs
 		{
 			bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
 			{
-				new FlavorTextBestiaryInfoElement("An angler which uses primitive electroception to hunt prey.")
+				new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.BlindedAngler")
 			});
 		}
 

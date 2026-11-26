@@ -27,7 +27,7 @@ namespace CalamityModClassicPreTrailer.NPCs.NormalNPCs
             bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
             {
                 BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Biomes.Caverns,
-                new FlavorTextBestiaryInfoElement("A strange bug of unknown origin... seriously, i've got nothing on this one. Is it a bug animated by dungeon spirits? a buncha rocks?? just some bug??? what's up with it????")
+                new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.PhantomDebris")
             });
         }
 		

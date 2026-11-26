@@ -52,7 +52,7 @@ namespace CalamityModClassicPreTrailer.NPCs.AbyssNPCs
 		{
 			bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
 			{
-				new FlavorTextBestiaryInfoElement("Brethren of their ocean counterparts, these Urchins' spines are coated with the venom that surrounds them, making them deadly on touch.")
+				new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.AquaticUrchin")
 			});
 		}
 		

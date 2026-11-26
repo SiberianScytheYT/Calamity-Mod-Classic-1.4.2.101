@@ -26,7 +26,7 @@ namespace CalamityModClassicPreTrailer.NPCs.NormalNPCs
 			bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
 			{
 				BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Biomes.TheCorruption,
-				new FlavorTextBestiaryInfoElement("A slime blessed by a higher being, and one of the few of its kind not to consume for its own.")
+				new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.EbonianBlightSlime")
 			});
 		}
 		

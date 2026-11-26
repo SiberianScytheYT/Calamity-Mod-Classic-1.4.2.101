@@ -29,7 +29,7 @@ namespace CalamityModClassicPreTrailer.NPCs.Leviathan
 			bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
 			{
 				BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Biomes.Ocean,
-				new FlavorTextBestiaryInfoElement("An alluring being... perhaps hiding something?")
+				new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.LeviathanStart")
 			});
 		}
 		

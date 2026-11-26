@@ -46,7 +46,7 @@ namespace CalamityModClassicPreTrailer.NPCs.StormWeaver
 			bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
 			{
 				BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Biomes.Sky,
-				new FlavorTextBestiaryInfoElement("One of the Devourer's sentinels, still young and inexperienced.. Should the day arrive where its power rivals the Devourer however, he will surely make quick work of it.")
+				new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.StormWeaver")
 			});
 		}
 		

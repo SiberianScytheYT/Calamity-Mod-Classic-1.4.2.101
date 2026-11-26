@@ -26,7 +26,7 @@ namespace CalamityModClassicPreTrailer.NPCs.AbyssNPCs
 			bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
 			{
 				BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Biomes.Ocean,
-				new FlavorTextBestiaryInfoElement("Is it a frog? Or is it a fish? These questions will forever confound us...")
+				new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.Frogfish")
 			});
 		}
 

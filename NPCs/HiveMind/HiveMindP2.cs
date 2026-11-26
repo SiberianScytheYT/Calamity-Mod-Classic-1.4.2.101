@@ -71,7 +71,7 @@ namespace CalamityModClassicPreTrailer.NPCs.HiveMind
 			bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
 			{
 				BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Biomes.TheCorruption,
-				new FlavorTextBestiaryInfoElement("The deity and master of the corruption, it serves as the corruption's greatest offensive asset.")
+				new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.HiveMind")
 			});
 		}
 

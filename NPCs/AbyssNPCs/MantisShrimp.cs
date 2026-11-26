@@ -43,7 +43,7 @@ namespace CalamityModClassicPreTrailer.NPCs.AbyssNPCs
 			bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
 			{
 				BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Biomes.Ocean,
-				new FlavorTextBestiaryInfoElement("These shrimp possess one of the deadliest punches in nature, rivalling the strength of a bullet, and easily breaking sturdy shells.")
+				new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.MantisShrimp")
 			});
 		}
 

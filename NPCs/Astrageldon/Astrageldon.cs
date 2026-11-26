@@ -42,7 +42,7 @@ namespace CalamityModClassicPreTrailer.NPCs.Astrageldon
 			bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
 			{
 				BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Times.NightTime,
-				new FlavorTextBestiaryInfoElement("One of Draedon's machines, even it succumbed to the infection's spread.")
+				new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.AstrumAureus")
 			});
 		}
 

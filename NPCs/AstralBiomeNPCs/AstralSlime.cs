@@ -25,7 +25,7 @@ namespace CalamityModClassicPreTrailer.NPCs.AstralBiomeNPCs
         {
             bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
             {
-                new FlavorTextBestiaryInfoElement("Despite the mutation these slimes remain mostly unaffected, and behave identically to their kin.")
+                new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.AstralSlime")
             });
         }
 

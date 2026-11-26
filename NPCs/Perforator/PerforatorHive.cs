@@ -38,7 +38,7 @@ namespace CalamityModClassicPreTrailer.NPCs.Perforator
 			bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
 			{
 				BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Biomes.TheCrimson,
-				new FlavorTextBestiaryInfoElement("Birthed in the crimson, though unknown if it's a servant of it, as its worms tear through the crimson flesh regularly.")
+				new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.PerforatorHive")
 			});
 		}
 

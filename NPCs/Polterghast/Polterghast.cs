@@ -37,7 +37,7 @@ namespace CalamityModClassicPreTrailer.NPCs.Polterghast
 			bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
 			{
 				BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Biomes.TheDungeon,
-				new FlavorTextBestiaryInfoElement("The culmination of anger and hatred, as the vengeful spirits have coalesced into a singular monster with one objective: to kill the man responsible for their endless suffering.")
+				new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.Polterghast")
 			});
 		}
 

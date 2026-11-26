@@ -32,7 +32,7 @@ namespace CalamityModClassicPreTrailer.NPCs.Bumblefuck
 			bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
 			{
 				BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Biomes.Jungle,
-				new FlavorTextBestiaryInfoElement("Failed clones of the Tyrant's loyal dragon, they were released onto the wild on accident, and now govern the jungle completely unopposed.")
+				new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.Bumblebirb")
 			});
 		}
 

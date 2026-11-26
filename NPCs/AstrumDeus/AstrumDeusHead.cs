@@ -50,7 +50,7 @@ namespace CalamityModClassicPreTrailer.NPCs.AstrumDeus
 		{
 			bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
 			{
-				new FlavorTextBestiaryInfoElement("Despite its catastrophic fall to the infection and subsequent demolition by an upstart worm, it and its smaller brethren willfully seek to return to the cosmos.")
+				new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.AstrumDeus")
 			});
 		}
 		

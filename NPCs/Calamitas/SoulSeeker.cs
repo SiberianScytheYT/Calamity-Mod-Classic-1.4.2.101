@@ -24,7 +24,7 @@ namespace CalamityModClassicPreTrailer.NPCs.Calamitas
 			bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
 			{
 				BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Times.NightTime,
-				new FlavorTextBestiaryInfoElement("Guardians for the clone, it's possible these are empowered Soul Slurpers.")
+				new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.SoulSeeker")
 			});
 		}
 		

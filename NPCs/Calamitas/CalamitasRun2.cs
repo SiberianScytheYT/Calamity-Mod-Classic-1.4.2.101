@@ -30,7 +30,7 @@ namespace CalamityModClassicPreTrailer.NPCs.Calamitas
 			bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
 			{
 				BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Times.NightTime,
-				new FlavorTextBestiaryInfoElement("One of the clone's creations, and a recreation of the Witch's brother Catastrophe, yet it possesses no will of its own.")
+				new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.Catastrophe")
 			});
 		}
 

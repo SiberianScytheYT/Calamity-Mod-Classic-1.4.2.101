@@ -33,7 +33,7 @@ namespace CalamityModClassicPreTrailer.NPCs.AstralBiomeNPCs
 		{
 			bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
 			{
-				new FlavorTextBestiaryInfoElement("An amalgamation of creatures, these hives will split off small chunks of themselves to attack enemies.")
+				new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.Hive")
 			});
 		}
 

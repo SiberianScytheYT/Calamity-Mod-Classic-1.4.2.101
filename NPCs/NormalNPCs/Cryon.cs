@@ -25,7 +25,7 @@ namespace CalamityModClassicPreTrailer.NPCs.NormalNPCs
             bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
             {
                 BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Biomes.Snow,
-                new FlavorTextBestiaryInfoElement("Ice constructs with runes inscribed within their heads... Who might their creator be?")
+                new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.Cryon")
             });
         }
 		

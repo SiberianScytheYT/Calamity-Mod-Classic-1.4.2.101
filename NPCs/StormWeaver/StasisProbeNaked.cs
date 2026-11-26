@@ -23,7 +23,7 @@ namespace CalamityModClassicPreTrailer.NPCs.StormWeaver
 			bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
 			{
 				BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Biomes.Sky,
-				new FlavorTextBestiaryInfoElement("One would assume it being a probe would mean it's a machine but nope!")
+				new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.StatisProbeNaked")
 			});
 		}
 		

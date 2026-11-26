@@ -40,7 +40,7 @@ namespace CalamityModClassicPreTrailer.NPCs.BrimstoneWaifu
 			bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
 			{
 				BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Biomes.TheUnderworld,
-				new FlavorTextBestiaryInfoElement("Once a great goddess, all she has within her heart now is hate. Hate for all that might pity her.")
+				new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.BrimstoneElemental")
 			});
 		}
 

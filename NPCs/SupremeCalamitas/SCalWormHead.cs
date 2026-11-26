@@ -46,7 +46,7 @@ namespace CalamityModClassicPreTrailer.NPCs.SupremeCalamitas
             bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
             {
                 new MoonLordPortraitBackgroundProviderBestiaryInfoElement(),
-                new FlavorTextBestiaryInfoElement("A mechanical abomination summoned by the Brimstone Witch. It's almost invincible, lest for the brimstone hearts holding it in one piece.")
+                new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.Sepulcher")
             });
         }
 		

@@ -49,7 +49,7 @@ namespace CalamityModClassicPreTrailer.NPCs.Leviathan
 			bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
 			{
 				BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Biomes.Ocean,
-				new FlavorTextBestiaryInfoElement("Once a resident of a now fallen floating city, she attracts unsuspecting prey with her song, to be devoured by her companion, the Leviathan.")
+				new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.Siren")
 			});
 		}
 

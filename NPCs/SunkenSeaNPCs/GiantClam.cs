@@ -39,7 +39,7 @@ namespace CalamityModClassicPreTrailer.NPCs.SunkenSeaNPCs
 		{
 			bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
 			{
-				new FlavorTextBestiaryInfoElement("An oversized clam large enough to trap a person within it. It might make a good shield, who knows?")
+				new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.GiantClam")
 			});
 		}
 

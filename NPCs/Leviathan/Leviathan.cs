@@ -30,7 +30,7 @@ namespace CalamityModClassicPreTrailer.NPCs.Leviathan
 			bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
 			{
 				BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Biomes.Ocean,
-				new FlavorTextBestiaryInfoElement("Theorized to be the very last of her kind, she only awakens if her slumber is disturbed, or if anyone falls for the Siren's illusions... to devour whoever strayed too far from shore.")
+				new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.Leviathan")
 			});
 		}
 

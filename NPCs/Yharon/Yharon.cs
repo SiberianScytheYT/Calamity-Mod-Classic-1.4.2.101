@@ -51,7 +51,7 @@ namespace CalamityModClassicPreTrailer.NPCs.Yharon
 			bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
 			{
 				BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Biomes.Jungle,
-				new FlavorTextBestiaryInfoElement("The tyrant's loyal lifelong friend has set his sight on you.")
+				new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.Yharon")
 			});
 		}
 

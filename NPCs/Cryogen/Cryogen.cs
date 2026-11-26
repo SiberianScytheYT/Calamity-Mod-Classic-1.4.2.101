@@ -41,7 +41,7 @@ namespace CalamityModClassicPreTrailer.NPCs.Cryogen
 			bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
 			{
 				BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Biomes.Snow,
-				new FlavorTextBestiaryInfoElement("An icy being mostly seen only in the harshest blizzards.")
+				new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.Cryogen")
 			});
 		}
 

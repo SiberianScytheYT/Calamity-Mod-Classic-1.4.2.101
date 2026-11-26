@@ -47,7 +47,7 @@ namespace CalamityModClassicPreTrailer.NPCs.CosmicWraith
 			bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
 			{
 				BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Biomes.TheUnderworld,
-				new FlavorTextBestiaryInfoElement("A strange figure draped in dark robes and even darker history... Many rumours about him have been spread, though none know the truth.")
+				new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.Signus")
 			});
 		}
 

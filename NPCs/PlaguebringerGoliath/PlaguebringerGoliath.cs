@@ -58,7 +58,7 @@ namespace CalamityModClassicPreTrailer.NPCs.PlaguebringerGoliath
 			bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
 			{
 				BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Biomes.Jungle,
-				new FlavorTextBestiaryInfoElement("A queen bee that has fallen victim to the plague, now it carries out its directives as its strongest soldier.")
+				new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.PlaguebringerGoliath")
 			});
 		}
 

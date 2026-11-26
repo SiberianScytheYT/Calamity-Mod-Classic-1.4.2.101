@@ -23,7 +23,7 @@ namespace CalamityModClassicPreTrailer.NPCs.HiveMind
 			bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[]
 			{
 				BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Biomes.TheCorruption,
-				new FlavorTextBestiaryInfoElement("Servants summoned by the Hive Mind to serve as guardians for it.")
+				new FlavorTextBestiaryInfoElement("Mods.CalamityModClassicPreTrailer.Bestiary.DankCreeper")
 			});
 		}
 		
