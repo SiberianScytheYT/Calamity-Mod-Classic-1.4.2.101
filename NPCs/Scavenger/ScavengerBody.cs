@@ -18,6 +18,7 @@ using Terraria.ModLoader;
 using CalamityModClassicPreTrailer.Projectiles;
 using Terraria.GameContent.Bestiary;
 using Terraria.GameContent.ItemDropRules;
+using Terraria.Localization;
 
 namespace CalamityModClassicPreTrailer.NPCs.Scavenger
 {
@@ -567,7 +568,7 @@ namespace CalamityModClassicPreTrailer.NPCs.Scavenger
 
 		public override void BossLoot(ref string name, ref int potionType)
 		{
-			name = "Ravager";
+			name = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Misc.CustomNPCDeathName.Ravager");
 			potionType = ItemID.GreaterHealingPotion;
 		}
 

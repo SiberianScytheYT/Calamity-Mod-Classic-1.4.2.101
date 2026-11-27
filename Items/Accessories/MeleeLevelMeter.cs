@@ -112,7 +112,7 @@ namespace CalamityModClassicPreTrailer.Items.Accessories
             {
                 if (line2.Mod == "Terraria" && line2.Name == "Tooltip0")
                 {
-                    line2.Text = this.GetLocalization("Extra").Format(level - (level > 12500 ? 1 : 0), exactLevel, damageGain, meleeSpeed, critGain);;
+                    line2.Text = this.GetLocalization("Extra").Format(level - (level > 12500 ? 1 : 0), exactLevel, damageGain, meleeSpeed, critGain);
                 }
             }
         }

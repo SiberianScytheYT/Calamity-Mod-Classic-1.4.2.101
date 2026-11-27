@@ -1139,6 +1139,8 @@ NPCs: {
 
 	Polterghast: {
 		DisplayName: Polterghast
+		DisplayName2: Necroghast
+		DisplayName3: Necroplasm
 		SpawnInfo: Use a [i:CalamityModClassicPreTrailer/NecroplasmicBeacon] in the Dungeon or kill 30 phantom spirits
 	}
 

@@ -469,7 +469,7 @@ namespace CalamityModClassicPreTrailer.NPCs.Polterghast
 						Main.dust[num624].velocity *= 2f;
 					}
 				}
-				NPC.GivenName = "Necroghast";
+				NPC.GivenName = this.GetLocalizedValue("DisplayName2");
 				if (speedBoost1 || NPC.GetGlobalNPC<CalamityGlobalNPC>().enraged || (Config.BossRushXerocCurse && CalamityWorldPreTrailer.bossRushActive))
 				{
 					NPC.defense = 200;
@@ -626,7 +626,7 @@ namespace CalamityModClassicPreTrailer.NPCs.Polterghast
 						Main.dust[num624].velocity *= 2f;
 					}
 				}
-				NPC.GivenName = "Necroplasm";
+				NPC.GivenName = this.GetLocalizedValue("DisplayName3");
 				if (speedBoost1 || NPC.GetGlobalNPC<CalamityGlobalNPC>().enraged || (Config.BossRushXerocCurse && CalamityWorldPreTrailer.bossRushActive))
 				{
 					NPC.defense = 200;

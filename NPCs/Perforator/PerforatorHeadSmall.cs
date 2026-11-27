@@ -12,6 +12,7 @@ using Terraria.GameContent.Generation;
 using CalamityModClassicPreTrailer.Tiles;
 using Terraria.GameContent.Bestiary;
 using Terraria.GameContent.ItemDropRules;
+using Terraria.Localization;
 using Terraria.WorldBuilding;
 
 namespace CalamityModClassicPreTrailer.NPCs.Perforator
@@ -459,7 +460,7 @@ namespace CalamityModClassicPreTrailer.NPCs.Perforator
 		
 		public override void BossLoot(ref string name, ref int potionType)
 		{
-			name = "The Small Perforator";
+			name = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Misc.CustomNPCDeathName.SmallPerf");
 			potionType = ItemID.HealingPotion;
 		}
 		

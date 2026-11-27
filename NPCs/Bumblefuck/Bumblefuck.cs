@@ -15,6 +15,7 @@ using Terraria.ModLoader;
 using CalamityModClassicPreTrailer.Projectiles;
 using Terraria.GameContent.Bestiary;
 using Terraria.GameContent.ItemDropRules;
+using Terraria.Localization;
 
 namespace CalamityModClassicPreTrailer.NPCs.Bumblefuck
 {
@@ -573,7 +574,7 @@ namespace CalamityModClassicPreTrailer.NPCs.Bumblefuck
 
 		public override void BossLoot(ref string name, ref int potionType)
 		{
-			name = "A Bumblebirb";
+			name = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Misc.CustomNPCDeathName.Bumblebirb");
 			potionType = ItemID.SuperHealingPotion;
 		}
 

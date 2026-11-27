@@ -5676,19 +5676,19 @@ namespace CalamityModClassicPreTrailer
 			}
 			if (bBlood && damage == 10.0 && hitDirection == 0 && damageSource.SourceOtherIndex == 8)
 			{
-				damageSource = PlayerDeathReason.ByCustomReason(Player.name + " became a blood geyser.");
+				damageSource = PlayerDeathReason.ByCustomReason(Language.GetText("Mods.CalamityModClassicPreTrailer.Misc.DeathReasons.BurningBlood").Format(Player.name));
 			}
 			if ((bFlames || aFlames) && damage == 10.0 && hitDirection == 0 && damageSource.SourceOtherIndex == 8)
 			{
-				damageSource = PlayerDeathReason.ByCustomReason(Player.name + " was consumed by the black flames.");
+				damageSource = PlayerDeathReason.ByCustomReason(Language.GetText("Mods.CalamityModClassicPreTrailer.Misc.DeathReasons.BlackFlames").Format(Player.name));
 			}
 			if (pFlames && damage == 10.0 && hitDirection == 0 && damageSource.SourceOtherIndex == 8)
 			{
-				damageSource = PlayerDeathReason.ByCustomReason(Player.name + "'s flesh was melted by the plague.");
+				damageSource = PlayerDeathReason.ByCustomReason(Language.GetText("Mods.CalamityModClassicPreTrailer.Misc.DeathReasons.Plague").Format(Player.name));
 			}
 			if ((hFlames || hInferno) && damage == 10.0 && hitDirection == 0 && damageSource.SourceOtherIndex == 8)
 			{
-				damageSource = PlayerDeathReason.ByCustomReason(Player.name + " fell prey to their sins.");
+				damageSource = PlayerDeathReason.ByCustomReason(Language.GetText("Mods.CalamityModClassicPreTrailer.Misc.DeathReasons.HolyFlames").Format(Player.name));
 			}
 			if (NPC.AnyNPCs(Mod.Find<ModNPC>("SupremeCalamitas").Type))
 			{

@@ -1528,7 +1528,7 @@ namespace CalamityModClassicPreTrailer.Items
 				player.statDefense += 3;
 				player.fireWalk = true;
 				player.lavaMax += 300;
-				player.setBonus = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.SetBonus.Obsidian");;
+				player.setBonus = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.SetBonus.Obsidian");
 			}
 			else if (set == "PumpMyAssFull")
 				CalamityCustomThrowingDamagePlayer.ModPlayer(player).throwingDamage += 0.1f;

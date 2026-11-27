@@ -9,6 +9,7 @@ using Terraria.ID;
 using Terraria.ModLoader;
 using CalamityModClassicPreTrailer.Projectiles;
 using Terraria.GameContent.Bestiary;
+using Terraria.Localization;
 
 namespace CalamityModClassicPreTrailer.NPCs.ProfanedGuardianBoss
 {
@@ -236,7 +237,7 @@ namespace CalamityModClassicPreTrailer.NPCs.ProfanedGuardianBoss
 		
 		public override void BossLoot(ref string name, ref int potionType)
 		{
-			name = "A Profaned Guardian";
+			name = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Misc.CustomNPCDeathName.ProfanedGuardian");
 			potionType = ItemID.GreaterHealingPotion;
 		}
 		

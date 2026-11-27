@@ -1,0 +1,15 @@
+﻿DeathReasons: {
+    BurningBlood: "{0} became a blood geyser."
+    BlackFlames: "{0} was consumed by the black flames."
+    Plague: "{0}'s flesh was melted by the plague."
+    HolyFlames: "{0} fell prey to their sins."
+}
+CustomNPCDeathName: {
+    Calamitas: A Calamitas Doppelganger
+    Bumblebirb: A Bumblebirb
+    LargePerf: The Large Perforator
+    MediumPerf: The Medium Perforator
+    SmallPerf: The Small Perforator
+    ProfanedGuardian: A Profaned Guardian
+    Ravager: Ravager
+}
