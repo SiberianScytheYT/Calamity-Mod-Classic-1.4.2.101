@@ -574,7 +574,7 @@ namespace CalamityModClassicPreTrailer.NPCs.Bumblefuck
 
 		public override void BossLoot(ref string name, ref int potionType)
 		{
-			name = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Misc.CustomNPCDeathName.Bumblebirb");
+			name = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Misc.BossLootNames.Bumblebirb");
 			potionType = ItemID.SuperHealingPotion;
 		}
 

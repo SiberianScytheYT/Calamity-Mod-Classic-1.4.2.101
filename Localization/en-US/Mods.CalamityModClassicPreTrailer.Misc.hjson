@@ -1,10 +1,16 @@
-﻿DeathReasons: {
+﻿RecipeGroup: {
+    Silt: "Any Silt"
+    LunarPickaxe: "Any Lunar Pickaxe"
+    LunarHamaxe: "Any Lunar Hamaxe"
+    Wings: "Any Wings"
+}
+DeathReasons: {
     BurningBlood: "{0} became a blood geyser."
     BlackFlames: "{0} was consumed by the black flames."
     Plague: "{0}'s flesh was melted by the plague."
     HolyFlames: "{0} fell prey to their sins."
 }
-CustomNPCDeathName: {
+BossLootNames: {
     Calamitas: A Calamitas Doppelganger
     Bumblebirb: A Bumblebirb
     LargePerf: The Large Perforator
@@ -23,4 +29,521 @@ LootConditions: {
     DarkSunCondition: After defeating Mothron in the buffed Solar Eclipse
     HardcorePlayerCondition: If playing with a Hardcore character
     DownedProvidence: After defeating Providence
+}
+CalamitySetBonus: {
+    AerospecHat: 
+        '''
+        5% increased movement speed and magic critical strike chance
+        Taking over 25 damage in one hit will cause a spread of homing feathers to fall
+        Allows you to fall more quickly and disables fall damage
+        '''
+    AerospecHeadgear: 
+        '''
+        5% increased movement speed and rogue critical strike chance
+        Taking over 25 damage in one hit will cause a spread of homing feathers to fall
+        Allows you to fall more quickly and disables fall damage
+        Rogue stealth builds while not attacking and not moving, up to a max of 100
+        Rogue stealth only reduces when you attack, it does not reduce while moving
+        The higher your rogue stealth the higher your rogue damage, crit, and movement speed
+        '''
+    AerospecHelm: 
+        '''
+        5% increased movement speed and melee critical strike chance
+        Taking over 25 damage in one hit will cause a spread of homing feathers to fall
+        Allows you to fall more quickly and disables fall damage
+        '''
+    AerospecHelmet: 
+        '''
+        16% increased minion damage
+        Summons a valkyrie to protect you
+        Taking over 25 damage in one hit will cause a spread of homing feathers to fall
+        Allows you to fall more quickly and disables fall damage
+        '''
+    AerospecHood: 
+        '''
+        5% increased movement speed and ranged critical strike chance
+        Taking over 25 damage in one hit will cause a spread of homing feathers to fall
+        Allows you to fall more quickly and disables fall damage
+        '''
+    AstralHelm: 
+        '''
+        25% increased movement speed
+        22% increased damage and 17% increased critical strike chance
+        Whenever you crit an enemy fallen, hallowed, and astral stars will rain down
+        This effect has a 1 second cooldown before it can trigger again
+        '''
+    AtaxiaHeadgear: 
+        '''
+        5% increased ranged damage
+        Inferno effect when below 50% life
+        You have a 50% chance to fire a homing chaos flare when using ranged weapons
+        You have a 20% chance to emit a blazing explosion when you are hit
+        '''
+    AtaxiaHelm: 
+        '''
+        5% increased melee damage
+        Inferno effect when below 50% life
+        Melee attacks and projectiles cause chaos flames to erupt on enemy hits
+        You have a 20% chance to emit a blazing explosion when you are hit
+        '''
+    AtaxiaHelmet: 
+        '''
+        40% increased minion damage
+        Inferno effect when below 50% life
+        Summons a chaos spirit to protect you
+        You have a 20% chance to emit a blazing explosion when you are hit
+        '''
+    AtaxiaHood: 
+        '''
+        5% increased rogue damage
+        Inferno effect when below 50% life
+        Rogue weapons have a 10% chance to unleash a volley of chaos flames around the player that chase enemies when used
+        You have a 20% chance to emit a blazing explosion when you are hit
+        Rogue stealth builds while not attacking and not moving, up to a max of 120
+        Rogue stealth only reduces when you attack, it does not reduce while moving
+        The higher your rogue stealth the higher your rogue damage, crit, and movement speed
+        '''
+    AtaxiaMask: 
+        '''
+        5% increased magic damage
+        Inferno effect when below 50% life
+        Magic attacks summon damaging and healing flare orbs on hit
+        You have a 20% chance to emit a blazing explosion when you are hit
+        '''
+    AuricTeslaHelm: 
+        '''
+        Melee Tarragon, Bloodflare, God Slayer, and Silva armor effects
+        All projectiles spawn healing auric orbs on enemy hits
+        Max run speed and acceleration boosted by 10%
+        Your melee damage is multiplied based on how high your HP is; at full HP this effect is at max
+        '''
+    AuricTeslaHoodedFacemask: 
+        '''
+        Ranged Tarragon, Bloodflare, God Slayer, and Silva armor effects
+        All projectiles spawn healing auric orbs on enemy hits
+        Max run speed and acceleration boosted by 10%
+        '''
+    AuricTeslaPlumedHelm: 
+        '''
+        Rogue Tarragon, Bloodflare, God Slayer, and Silva armor effects
+        All projectiles spawn healing auric orbs on enemy hits
+        Max run speed and acceleration boosted by 10%
+        Rogue weapon critical strikes will do 1.25 times damage while you are above 50% HP
+        Rogue stealth builds while not attacking and not moving, up to a max of 160
+        Rogue stealth only reduces when you attack, it does not reduce while moving
+        The higher your rogue stealth the higher your rogue damage, crit, and movement speed
+        '''
+    AuricTeslaSpaceHelmet: 
+        '''
+        Summoner Tarragon, Bloodflare, God Slayer, and Silva armor effects
+        All projectiles spawn healing auric orbs on enemy hits
+        Max run speed and acceleration boosted by 10%
+        120% increased minion damage
+        '''
+    AuricTeslaWireHemmedVisage: 
+        '''
+        Magic Tarragon, Bloodflare, God Slayer, and Silva armor effects
+        All projectiles spawn healing auric orbs on enemy hits
+        Max run speed and acceleration boosted by 10%
+        '''
+    BloodflareHelm: 
+        '''
+        Greatly increases life regen
+        Enemies below 50% life have a chance to drop hearts when struck
+        Enemies above 50% life have a chance to drop mana stars when struck
+        Enemies killed during a Blood Moon have a much higher chance to drop Blood Orbs
+        Being over 80% life boosts your defense by 30 and rogue crit by 5%
+        Being below 80% life boosts your rogue damage by 10%
+        Rogue critical strikes have a 50% chance to heal you
+        Rogue stealth builds while not attacking and not moving, up to a max of 135
+        Rogue stealth only reduces when you attack, it does not reduce while moving
+        The higher your rogue stealth the higher your rogue damage, crit, and movement speed
+        '''
+    BloodflareHelmet: 
+        '''
+        55% increased minion damage
+        Greatly increases life regen
+        Enemies below 50% life have a chance to drop hearts when struck
+        Enemies above 50% life have a chance to drop mana stars when struck
+        Enemies killed during a Blood Moon have a much higher chance to drop Blood Orbs
+        Summons polterghast mines to circle you
+        At 90% life and above you gain 10% increased minion damage
+        At 50% life and below you gain 20 defense and 2 life regen
+        '''
+    BloodflareHornedHelm: 
+        '''
+        Greatly increases life regen
+        Enemies below 50% life have a chance to drop hearts when struck
+        Enemies above 50% life have a chance to drop mana stars when struck
+        Enemies killed during a Blood Moon have a much higher chance to drop Blood Orbs
+        Press Y to unleash the lost souls of polterghast to destroy your enemies
+        This effect has a 30 second cooldown
+        Ranged weapons have a chance to fire bloodsplosion orbs
+        '''
+    BloodflareHornedMask: 
+        '''
+        Greatly increases life regen
+        Enemies below 50% life have a chance to drop hearts when struck
+        Enemies above 50% life have a chance to drop mana stars when struck
+        Enemies killed during a Blood Moon have a much higher chance to drop Blood Orbs
+        Magic weapons will sometimes fire ghostly bolts
+        Magic critical strikes cause flame explosions every 2 seconds
+        '''
+    BloodflareMask: 
+        '''
+        Greatly increases life regen
+        Enemies are more likely to target you
+        Enemies below 50% life have a chance to drop hearts when struck
+        Enemies above 50% life have a chance to drop mana stars when struck
+        Enemies killed during a Blood Moon have a much higher chance to drop Blood Orbs
+        True melee strikes will heal you
+        After striking an enemy 15 times with true melee you will enter a blood frenzy for 5 seconds
+        During this you will gain 25% increased melee damage, critical strike chance, and contact damage is halved
+        This effect has a 30 second cooldown
+        '''
+    DaedalusHat: 
+        '''
+        5% increased magic damage
+        You have a 10% chance to absorb physical attacks and projectiles when hit
+        If you absorb an attack you are healed for 1/2 of that attack's damage
+        '''
+    DaedalusHeadgear: 
+        '''
+        20% increased minion damage
+        A daedalus crystal floats above you to protect you
+        '''
+    DaedalusHelm: 
+        '''
+        5% increased melee damage
+        You have a 33% chance to reflect projectiles back at enemies
+        If you reflect a projectile you are also healed for 1/5 of that projectile's damage
+        '''
+    DaedalusHelmet: 
+        '''
+        5% increased ranged damage
+        Getting hit causes you to emit a blast of crystal shards
+        '''
+    DaedalusVisor: 
+        '''
+        5% increased rogue damage
+        Rogue projectiles throw out crystal shards as they travel
+        Rogue stealth builds while not attacking and not moving, up to a max of 110
+        Rogue stealth only reduces when you attack, it does not reduce while moving
+        The higher your rogue stealth the higher your rogue damage, crit, and movement speed
+        '''
+    DemonshadeHelm: 
+        '''
+        100% increased minion damage
+        All attacks inflict the demon flame debuff
+        Shadowbeams and demon scythes will fire down when you are hit
+        A friendly red devil follows you around
+        Press Y to enrage nearby enemies with a dark magic spell for 10 seconds
+        This makes them do 25% more damage but they also take 125% more damage
+        '''
+    GodSlayerHelm: 
+        '''
+        You will survive fatal damage and will be healed 150 HP if an attack would have killed you
+        This effect can only occur once every 45 seconds
+        While the cooldown for this effect is active you gain a 10% increase to all damage
+        Taking over 80 damage in one hit will cause you to release a swarm of high-damage god killer darts
+        Enemies take a lot of damage when they hit you
+        An attack that would deal 80 damage or less will have its damage reduced to 1
+        '''
+    GodSlayerHelmet: 
+        '''
+        You will survive fatal damage and will be healed 150 HP if an attack would have killed you
+        This effect can only occur once every 45 seconds
+        While the cooldown for this effect is active you gain a 10% increase to all damage
+        Your ranged critical hits have a chance to critically hit, causing 4 times the damage
+        You have a chance to fire a god killer shrapnel round while firing ranged weapons
+        '''
+    GodSlayerHornedHelm: 
+        '''
+        65% increased minion damage
+        You will survive fatal damage and will be healed 150 HP if an attack would have killed you
+        This effect can only occur once every 45 seconds
+        While the cooldown for this effect is active you gain a 10% increase to all damage
+        Hitting enemies will summon god slayer phantoms
+        Summons a god-eating mechworm to fight for you
+        '''
+    GodSlayerMask: 
+        '''
+        You will survive fatal damage and will be healed 150 HP if an attack would have killed you
+        This effect can only occur once every 45 seconds
+        While the cooldown for this effect is active you gain a 10% increase to all damage
+        While at full HP all of your rogue stats are boosted by 10%
+        If you take over 80 damage in one hit you will be given extra immunity frames
+        Rogue stealth builds while not attacking and not moving, up to a max of 140
+        Rogue stealth only reduces when you attack, it does not reduce while moving
+        The higher your rogue stealth the higher your rogue damage, crit, and movement speed
+        '''
+    GodSlayerVisage: 
+        '''
+        You will survive fatal damage and will be healed 150 HP if an attack would have killed you
+        This effect can only occur once every 45 seconds
+        While the cooldown for this effect is active you gain a 10% increase to all damage
+        Enemies will release god slayer flames and healing flames when hit with magic attacks
+        Taking damage will cause you to release a magical god slayer explosion
+        '''
+    MolluskShelmet: 
+        '''
+        Two shellfishes aid you in combat
+        10% increased damage
+        Your horizontal movement is slowed
+        '''
+    OmegaBlueHelmet: 
+        '''
+        Increases armor penetration by 50
+        10% increased damage and critical strike chance
+        Short-ranged tentacles heal you by sucking enemy life
+        Press Y to activate abyssal madness for 5 seconds
+        Abyssal madness increases damage, critical strike chance, and tentacle aggression/range
+        This effect has a 30 second cooldown
+        '''
+    ReaverCap: 
+        '''
+        5% increased rogue damage
+        You emit a cloud of spores when you are hit
+        Rage activates when you are damaged
+        '''
+    ReaverHelm: 
+        '''
+        5% increased melee damage
+        Melee projectiles explode on hit
+        Reaver thorns
+        Rage activates when you are damaged
+        '''
+    ReaverHelmet: 
+        '''
+        16% increased minion damage
+        Summons a reaver orb that emits spore gas when enemies are near
+        Rage activates when you are damaged
+        '''
+    ReaverMask: 
+        '''
+        5% increased magic damage
+        Your magic projectiles emit a burst of spore gas on enemy hits
+        Rage activates when you are damaged
+        '''
+    ReaverVisage: 
+        '''
+        5% increased ranged damage
+        While using a ranged weapon you have a 10% chance to fire a powerful rocket
+        Rage activates when you are damaged
+        '''
+    ShroomiteVisage: Ranged stealth while standing still
+    SilvaHelm: 
+        '''
+        You are immune to almost all debuffs
+        All projectiles spawn healing leaf orbs on enemy hits
+        Max run speed and acceleration boosted by 5%
+        If you are reduced to 1 HP you will not die from any further damage for 10 seconds
+        If you get reduced to 1 HP again while this effect is active you will lose 100 max life
+        This effect only triggers once per life and if you are reduced to 400 max life the invincibility effect will stop
+        Your max life will return to normal if you die
+        True melee strikes have a 25% chance to do five times damage
+        After the silva invincibility is over you will take 20% less contact damage
+        Melee projectiles have a 25% chance to stun enemies for a very brief moment
+        '''
+    SilvaHelmet: 
+        '''
+        75% increased minion damage
+        You are immune to almost all debuffs
+        All projectiles spawn healing leaf orbs on enemy hits
+        Max run speed and acceleration boosted by 5%
+        If you are reduced to 1 HP you will not die from any further damage for 10 seconds
+        If you get reduced to 1 HP again while this effect is active you will lose 100 max life
+        This effect only triggers once per life and if you are reduced to 400 max life the invincibility effect will stop
+        Your max life will return to normal if you die
+        Summons an ancient leaf prism to blast your enemies with life energy
+        After the silva invulnerability time your minions will deal 10% more damage and you will gain +2 max minions
+        '''
+    SilvaHornedHelm: 
+        '''
+        You are immune to almost all debuffs
+        All projectiles spawn healing leaf orbs on enemy hits
+        Max run speed and acceleration boosted by 5%
+        If you are reduced to 1 HP you will not die from any further damage for 10 seconds
+        If you get reduced to 1 HP again while this effect is active you will lose 100 max life
+        This effect only triggers once per life and if you are reduced to 400 max life the invincibility effect will stop
+        Your max life will return to normal if you die
+        Increases your rate of fire with all ranged weapons
+        During the silva invulnerability time your ranged weapons will do 40% more damage
+        '''
+    SilvaMask: 
+        '''
+        You are immune to almost all debuffs
+        All projectiles spawn healing leaf orbs on enemy hits
+        Max run speed and acceleration boosted by 5%
+        If you are reduced to 1 HP you will not die from any further damage for 10 seconds
+        If you get reduced to 1 HP again while this effect is active you will lose 100 max life
+        This effect only triggers once per life and if you are reduced to 400 max life the invincibility effect will stop
+        Your max life will return to normal if you die
+        Rogue weapons have a faster throwing rate while you are above 50% life
+        After the silva invulnerability time your rogue weapons will do 10% more damage
+        Rogue stealth builds while not attacking and not moving, up to a max of 150
+        Rogue stealth only reduces when you attack, it does not reduce while moving
+        The higher your rogue stealth the higher your rogue damage, crit, and movement speed
+        '''
+    SilvaMaskedCap: 
+        '''
+        You are immune to almost all debuffs
+        All projectiles spawn healing leaf orbs on enemy hits
+        Max run speed and acceleration boosted by 5%
+        If you are reduced to 1 HP you will not die from any further damage for 10 seconds
+        If you get reduced to 1 HP again while this effect is active you will lose 100 max life
+        This effect only triggers once per life and if you are reduced to 400 max life the invincibility effect will stop
+        Your max life will return to normal if you die
+        Magic projectiles have a 10% chance to cause a massive explosion on enemy hits
+        After the silva invulnerability time your magic weapons will do 10% more damage
+        '''
+    StatigelCap: 
+        '''
+        When you take over 100 damage in one hit you become immune to damage for an extended period of time
+        Grants an extra jump and increased jump height
+        '''
+    StatigelHeadgear: 
+        '''
+        When you take over 100 damage in one hit you become immune to damage for an extended period of time
+        Grants an extra jump and increased jump height
+        '''
+    StatigelHelm: 
+        '''
+        When you take over 100 damage in one hit you become immune to damage for an extended period of time
+        Grants an extra jump and increased jump height
+        '''
+    StatigelHood: 
+        '''
+        18% increased minion damage
+        Summons a mini slime god to fight for you, the type depends on what world evil you have
+        When you take over 100 damage in one hit you become immune to damage for an extended period of time
+        Grants an extra jump and increased jump height
+        '''
+    StatigelMask: 
+        '''
+        When you take over 100 damage in one hit you become immune to damage for an extended period of time
+        Grants an extra jump and increased jump height
+        Rogue stealth builds while not attacking and not moving, up to a max of 105
+        Rogue stealth only reduces when you attack, it does not reduce while moving
+        The higher your rogue stealth the higher your rogue damage, crit, and movement speed
+        '''
+    TarragonHelm: 
+        '''
+        Increased heart pickup range
+        Enemies have a chance to drop extra hearts on death
+        You have a 25% chance to gain a life regen buff when you take damage
+        Press Y to cloak yourself in life energy that heavily reduces enemy contact damage for 10 seconds
+        This has a 30 second cooldown
+        '''
+    TarragonHelmet: 
+        '''
+        Reduces enemy spawn rates
+        Increased heart pickup range
+        Enemies have a chance to drop extra hearts on death
+        After every 25 rogue critical hits you will gain 5 seconds of damage immunity
+        This effect can only occur once every 30 seconds
+        While under the effects of a debuff you gain 10% increased rogue damage
+        Rogue stealth builds while not attacking and not moving, up to a max of 130
+        Rogue stealth only reduces when you attack, it does not reduce while moving
+        The higher your rogue stealth the higher your rogue damage, crit, and movement speed
+        '''
+    TarragonHornedHelm: 
+        '''
+        50% increased minion damage
+        Reduces enemy spawn rates
+        Increased heart pickup range
+        Enemies have a chance to drop extra hearts on death
+        At full health you gain +2 max minions and 10% increased minion damage
+        Summons a life aura around you that damages nearby enemies
+        '''
+    TarragonMask: 
+        '''
+        Reduces enemy spawn rates
+        Increased heart pickup range
+        Enemies have a chance to drop extra hearts on death
+        On every 5th critical strike you will fire a leaf storm
+        Magic projectiles have a 50% chance to heal you on enemy hits
+        Amount healed is based on projectile damage
+        '''
+    TarragonVisage: 
+        '''
+        Reduces enemy spawn rates
+        Increased heart pickup range
+        Enemies have a chance to drop extra hearts on death
+        Ranged critical strikes will cause an explosion of leaves
+        Ranged projectiles have a chance to split into life energy on death
+        '''
+    VictideHeadgear: 
+        '''
+        Increased life regen and rogue damage while submerged in liquid
+        When using any weapon you have a 10% chance to throw a returning seashell projectile
+        This seashell does true damage and does not benefit from any damage class
+        Slightly reduces breath loss in the abyss
+        Rogue stealth builds while not attacking and not moving, up to a max of 100
+        Rogue stealth only reduces when you attack, it does not reduce while moving
+        The higher your rogue stealth the higher your rogue damage, crit, and movement speed
+        '''
+    VictideHelm: 
+        '''
+        Increased life regen and melee damage while submerged in liquid
+        When using any weapon you have a 10% chance to throw a returning seashell projectile
+        This seashell does true damage and does not benefit from any damage class
+        Slightly reduces breath loss in the abyss
+        '''
+    VictideHelmet: 
+        '''
+        Increased life regen and minion damage while submerged in liquid
+        Summons a sea urchin to protect you
+        When using any weapon you have a 10% chance to throw a returning seashell projectile
+        This seashell does true damage and does not benefit from any damage class
+        Slightly reduces breath loss in the abyss
+        '''
+    VictideMask: 
+        '''
+        Increased life regen and magic damage while submerged in liquid
+        When using any weapon you have a 10% chance to throw a returning seashell projectile
+        This seashell does true damage and does not benefit from any damage class
+        Slightly reduces breath loss in the abyss
+        '''
+    VictideVisage: 
+        '''
+        Increased life regen and ranged damage while submerged in liquid
+        When using any weapon you have a 10% chance to throw a returning seashell projectile
+        This seashell does true damage and does not benefit from any damage class
+        Slightly reduces breath loss in the abyss
+        '''
+    WulfrumHeadgear: 
+        '''
+        +3 defense
+        +5 defense when below 50% life
+        '''
+    WulfrumHelm: 
+        '''
+        +3 defense
+        +5 defense when below 50% life
+        '''
+    WulfrumHelmet: 
+        '''
+        +3 defense
+        +5 defense when below 50% life
+        '''
+    WulfrumHood: 
+        '''
+        +3 defense
+        +5 defense when below 50% life
+        '''
+    WulfrumMask: 
+        '''
+        +3 defense
+        +5 defense when below 50% life
+        '''
+    XerocMask: 
+        '''
+        9% increased rogue damage and velocity
+        All projectile types have special effects on enemy hits
+        Imbued with cosmic wrath and rage when you are damaged
+        Rogue stealth builds while not attacking and not moving, up to a max of 125
+        Rogue stealth only reduces when you attack, it does not reduce while moving
+        The higher your rogue stealth the higher your rogue damage, crit, and movement speed
+        '''
 }

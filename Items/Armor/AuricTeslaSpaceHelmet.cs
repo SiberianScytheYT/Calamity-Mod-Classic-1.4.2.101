@@ -6,6 +6,7 @@ using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
 using CalamityModClassicPreTrailer.Items;
+using Terraria.Localization;
 
 namespace CalamityModClassicPreTrailer.Items.Armor
 {
@@ -40,10 +41,7 @@ namespace CalamityModClassicPreTrailer.Items.Armor
 
         public override void UpdateArmorSet(Player player)
         {
-            player.setBonus = "Summoner Tarragon, Bloodflare, God Slayer, and Silva armor effects\n" +
-                "All projectiles spawn healing auric orbs on enemy hits\n" +
-                "Max run speed and acceleration boosted by 10%\n" +
-                "120% increased minion damage";
+            player.setBonus = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Misc.CalamitySetBonus.AuricTeslaSpaceHelmet");
             CalamityPlayerPreTrailer modPlayer = player.GetModPlayer<CalamityPlayerPreTrailer>();
             modPlayer.tarraSet = true;
             modPlayer.tarraSummon = true;

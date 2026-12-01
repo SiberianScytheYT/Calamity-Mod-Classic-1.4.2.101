@@ -6,6 +6,7 @@ using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
 using CalamityModClassicPreTrailer.Items.Armor;
+using Terraria.Localization;
 
 namespace CalamityModClassicPreTrailer.Items.Armor
 {
@@ -43,14 +44,7 @@ namespace CalamityModClassicPreTrailer.Items.Armor
             CalamityPlayerPreTrailer modPlayer = player.GetModPlayer<CalamityPlayerPreTrailer>();
             modPlayer.bloodflareSet = true;
             modPlayer.bloodflareSummon = true;
-            player.setBonus = "55% increased minion damage\n" +
-                "Greatly increases life regen\n" +
-                "Enemies below 50% life have a chance to drop hearts when struck\n" +
-                "Enemies above 50% life have a chance to drop mana stars when struck\n" +
-                "Enemies killed during a Blood Moon have a much higher chance to drop Blood Orbs\n" +
-                "Summons polterghast mines to circle you\n" +
-                "At 90% life and above you gain 10% increased minion damage\n" +
-                "At 50% life and below you gain 20 defense and 2 life regen";
+            player.setBonus = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Misc.CalamitySetBonus.BloodflareHelmet");
             player.crimsonRegen = true;
             player.GetDamage(DamageClass.Summon) += 0.55f;
         }

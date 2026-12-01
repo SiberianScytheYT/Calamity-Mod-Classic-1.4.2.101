@@ -6,6 +6,7 @@ using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
 using CalamityModClassicPreTrailer.Items.Armor;
+using Terraria.Localization;
 
 namespace CalamityModClassicPreTrailer.Items.Armor
 {
@@ -45,12 +46,7 @@ namespace CalamityModClassicPreTrailer.Items.Armor
             CalamityPlayerPreTrailer modPlayer = player.GetModPlayer<CalamityPlayerPreTrailer>();
             modPlayer.tarraSet = true;
             modPlayer.tarraSummon = true;
-            player.setBonus = "50% increased minion damage\n" +
-                "Reduces enemy spawn rates\n" +
-                "Increased heart pickup range\n" +
-                "Enemies have a chance to drop extra hearts on death\n" +
-                "At full health you gain +2 max minions and 10% increased minion damage\n" +
-                "Summons a life aura around you that damages nearby enemies";
+            player.setBonus = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Misc.CalamitySetBonus.TarragonHornedHelm");
             player.GetDamage(DamageClass.Summon) += 0.5f;
         }
 

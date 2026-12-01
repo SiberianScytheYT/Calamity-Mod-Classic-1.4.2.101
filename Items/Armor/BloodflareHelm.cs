@@ -7,6 +7,7 @@ using Terraria.ID;
 using Terraria.ModLoader;
 using CalamityModClassicPreTrailer.Items.Armor;
 using CalamityModClassicPreTrailer.Items.CalamityCustomThrowingDamage;
+using Terraria.Localization;
 
 namespace CalamityModClassicPreTrailer.Items.Armor
 {
@@ -45,16 +46,7 @@ namespace CalamityModClassicPreTrailer.Items.Armor
             modPlayer.bloodflareSet = true;
             modPlayer.bloodflareThrowing = true;
 			modPlayer.rogueStealthMax = 1.35f;
-			player.setBonus = "Greatly increases life regen\n" +
-                "Enemies below 50% life have a chance to drop hearts when struck\n" +
-                "Enemies above 50% life have a chance to drop mana stars when struck\n" +
-                "Enemies killed during a Blood Moon have a much higher chance to drop Blood Orbs\n" +
-                "Being over 80% life boosts your defense by 30 and rogue crit by 5%\n" +
-                "Being below 80% life boosts your rogue damage by 10%\n" +
-                "Rogue critical strikes have a 50% chance to heal you\n" +
-				"Rogue stealth builds while not attacking and not moving, up to a max of 135\n" +
-				"Rogue stealth only reduces when you attack, it does not reduce while moving\n" +
-				"The higher your rogue stealth the higher your rogue damage, crit, and movement speed";
+			player.setBonus = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Misc.CalamitySetBonus.BloodflareHelm");
             player.crimsonRegen = true;
         }
 

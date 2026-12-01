@@ -6,6 +6,7 @@ using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
 using CalamityModClassicPreTrailer.Items.Armor;
+using Terraria.Localization;
 
 namespace CalamityModClassicPreTrailer.Items.Armor
 {
@@ -34,10 +35,7 @@ namespace CalamityModClassicPreTrailer.Items.Armor
 
         public override void UpdateArmorSet(Player player)
         {
-            player.setBonus = "Increased life regen and ranged damage while submerged in liquid\n" +
-                   "When using any weapon you have a 10% chance to throw a returning seashell projectile\n" +
-                   "This seashell does true damage and does not benefit from any damage class\n" +
-                   "Slightly reduces breath loss in the abyss";
+            player.setBonus = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Misc.CalamitySetBonus.VictideVisage");
             CalamityPlayerPreTrailer modPlayer = player.GetModPlayer<CalamityPlayerPreTrailer>();
             modPlayer.victideSet = true;
             player.ignoreWater = true;

@@ -7,6 +7,7 @@ using Terraria.ID;
 using Terraria.ModLoader;
 using CalamityModClassicPreTrailer.Items;
 using CalamityModClassicPreTrailer.Items.CalamityCustomThrowingDamage;
+using Terraria.Localization;
 
 namespace CalamityModClassicPreTrailer.Items.Armor
 {
@@ -42,13 +43,7 @@ namespace CalamityModClassicPreTrailer.Items.Armor
 
         public override void UpdateArmorSet(Player player)
         {
-            player.setBonus = "5% increased rogue damage\n" +
-                "Inferno effect when below 50% life\n" +
-                "Rogue weapons have a 10% chance to unleash a volley of chaos flames around the player that chase enemies when used\n" +
-                "You have a 20% chance to emit a blazing explosion when you are hit\n" +
-				"Rogue stealth builds while not attacking and not moving, up to a max of 120\n" +
-				"Rogue stealth only reduces when you attack, it does not reduce while moving\n" +
-				"The higher your rogue stealth the higher your rogue damage, crit, and movement speed";
+            player.setBonus = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Misc.CalamitySetBonus.AtaxiaHood");
             CalamityPlayerPreTrailer modPlayer = player.GetModPlayer<CalamityPlayerPreTrailer>();
             modPlayer.ataxiaBlaze = true;
             modPlayer.ataxiaVolley = true;

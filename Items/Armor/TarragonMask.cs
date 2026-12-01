@@ -6,6 +6,7 @@ using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
 using CalamityModClassicPreTrailer.Items.Armor;
+using Terraria.Localization;
 
 namespace CalamityModClassicPreTrailer.Items.Armor
 {
@@ -46,12 +47,7 @@ namespace CalamityModClassicPreTrailer.Items.Armor
             CalamityPlayerPreTrailer modPlayer = player.GetModPlayer<CalamityPlayerPreTrailer>();
             modPlayer.tarraSet = true;
             modPlayer.tarraMage = true;
-            player.setBonus = "Reduces enemy spawn rates\n" +
-                "Increased heart pickup range\n" +
-                "Enemies have a chance to drop extra hearts on death\n" +
-                "On every 5th critical strike you will fire a leaf storm\n" +
-                "Magic projectiles have a 50% chance to heal you on enemy hits\n" +
-                "Amount healed is based on projectile damage";
+            player.setBonus = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Misc.CalamitySetBonus.TarragonMask");
         }
 
         public override void UpdateEquip(Player player)

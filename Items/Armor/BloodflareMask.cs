@@ -6,6 +6,7 @@ using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
 using CalamityModClassicPreTrailer.Items.Armor;
+using Terraria.Localization;
 
 namespace CalamityModClassicPreTrailer.Items.Armor
 {
@@ -43,15 +44,7 @@ namespace CalamityModClassicPreTrailer.Items.Armor
             CalamityPlayerPreTrailer modPlayer = player.GetModPlayer<CalamityPlayerPreTrailer>();
             modPlayer.bloodflareSet = true;
             modPlayer.bloodflareMelee = true;
-            player.setBonus = "Greatly increases life regen\n" +
-                "Enemies are more likely to target you\n" +
-                "Enemies below 50% life have a chance to drop hearts when struck\n" +
-                "Enemies above 50% life have a chance to drop mana stars when struck\n" +
-                "Enemies killed during a Blood Moon have a much higher chance to drop Blood Orbs\n" +
-                "True melee strikes will heal you\n" +
-                "After striking an enemy 15 times with true melee you will enter a blood frenzy for 5 seconds\n" +
-                "During this you will gain 25% increased melee damage, critical strike chance, and contact damage is halved\n" +
-                "This effect has a 30 second cooldown";
+            player.setBonus = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Misc.CalamitySetBonus.BloodflareMask");
             player.crimsonRegen = true;
             player.aggro += 900;
         }

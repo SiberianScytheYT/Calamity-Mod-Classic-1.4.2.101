@@ -6,6 +6,7 @@ using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
 using CalamityModClassicPreTrailer.Items.Armor;
+using Terraria.Localization;
 
 namespace CalamityModClassicPreTrailer.Items.Armor
 {
@@ -43,13 +44,7 @@ namespace CalamityModClassicPreTrailer.Items.Armor
             CalamityPlayerPreTrailer modPlayer = player.GetModPlayer<CalamityPlayerPreTrailer>();
             modPlayer.bloodflareSet = true;
             modPlayer.bloodflareRanged = true;
-            player.setBonus = "Greatly increases life regen\n" +
-                "Enemies below 50% life have a chance to drop hearts when struck\n" +
-                "Enemies above 50% life have a chance to drop mana stars when struck\n" +
-                "Enemies killed during a Blood Moon have a much higher chance to drop Blood Orbs\n" +
-                "Press Y to unleash the lost souls of polterghast to destroy your enemies\n" +
-                "This effect has a 30 second cooldown\n" +
-                "Ranged weapons have a chance to fire bloodsplosion orbs";
+            player.setBonus = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Misc.CalamitySetBonus.BloodflareHornedHelm");
             player.crimsonRegen = true;
         }
 

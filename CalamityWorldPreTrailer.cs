@@ -604,7 +604,7 @@ namespace CalamityModClassicPreTrailer
 				#region IceTomb
 				tasks.Insert(ShiniesIndex + 1, new PassLegacy("IceTomb", delegate(GenerationProgress progress, GameConfiguration config)
 				{
-					progress.Message = "Ice Tomb";
+					progress.Message = Language.GetOrRegister("Mods.CalamityModClassicPreTrailer.UI.IceTomb").Value;
 					int x = Main.maxTilesX;
 					int y = Main.maxTilesY;
 					int genLimit = x / 2;
@@ -635,7 +635,7 @@ namespace CalamityModClassicPreTrailer
 				#region EvilIsland
 				tasks.Insert(GrassIndex + 2, new PassLegacy("EvilIsland", delegate(GenerationProgress progress, GameConfiguration config)
 				{
-					progress.Message = "Evil Island";
+					progress.Message = Language.GetOrRegister("Mods.CalamityModClassicPreTrailer.UI.EvilIsland").Value;
 					int x = Main.maxTilesX;
 					int xIslandGen = WorldGen.crimson ?
 						WorldGen.genRand.Next((int)((double)x * 0.15), (int)((double)x * 0.2)) :
@@ -673,7 +673,7 @@ namespace CalamityModClassicPreTrailer
 			{
 				tasks.Insert(WaterFromSandIndex + 1, new PassLegacy("SunkenSea", delegate(GenerationProgress progress, GameConfiguration config)
 				{
-					progress.Message = "Making the world more wet";
+					progress.Message = Language.GetOrRegister("Mods.CalamityModClassicPreTrailer.UI.SunkenSea").Value;
 					SunkenSea.Place(new Point(GenVars.UndergroundDesertLocation.Left, GenVars.UndergroundDesertLocation.Center.Y));
 				}));
 			}
@@ -684,7 +684,7 @@ namespace CalamityModClassicPreTrailer
 				#region Sulphur
 				tasks.Insert(SulphurIndex + 1, new PassLegacy("Sulphur", delegate(GenerationProgress progress, GameConfiguration config)
 				{
-					progress.Message = "Sulphur Beach";
+					progress.Message = Language.GetOrRegister("Mods.CalamityModClassicPreTrailer.UI.SulphurSea").Value;
 					int x = Main.maxTilesX;
 					int y = Main.maxTilesY;
 					int genLimit = x / 2;
@@ -806,7 +806,7 @@ namespace CalamityModClassicPreTrailer
 				#region BrimstoneCrag
 				tasks.Insert(FinalIndex + 1, new PassLegacy("BrimstoneCrag", delegate(GenerationProgress progress, GameConfiguration config)
 				{
-					progress.Message = "Brimstone Crag";
+					progress.Message = Language.GetOrRegister("Mods.CalamityModClassicPreTrailer.UI.BrimstoneCrags").Value;
 
 					int x = Main.maxTilesX;
 
@@ -843,7 +843,7 @@ namespace CalamityModClassicPreTrailer
 				#region SpecialShrines
 				tasks.Insert(FinalIndex + 2, new PassLegacy("SpecialShrines", delegate(GenerationProgress progress, GameConfiguration config)
 				{
-					progress.Message = "Special Shrines";
+					progress.Message = Language.GetOrRegister("Mods.CalamityModClassicPreTrailer.UI.SpecialShrines").Value;
 					int x = Main.maxTilesX;
 					int y = Main.maxTilesY;
 					int genLimit = x / 2;
@@ -957,7 +957,7 @@ namespace CalamityModClassicPreTrailer
 				#region Abyss
 				tasks.Insert(FinalIndex + 3, new PassLegacy("Abyss", delegate(GenerationProgress progress, GameConfiguration config)
 				{
-					progress.Message = "The Abyss";
+					progress.Message = Language.GetOrRegister("Mods.CalamityModClassicPreTrailer.UI.Abyss").Value;
 					int x = Main.maxTilesX;
 					int y = Main.maxTilesY;
 					int genLimit = x / 2;

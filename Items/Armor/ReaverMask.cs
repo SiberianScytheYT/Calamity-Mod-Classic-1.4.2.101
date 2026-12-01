@@ -6,6 +6,7 @@ using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
 using CalamityModClassicPreTrailer.Items.Armor;
+using Terraria.Localization;
 
 namespace CalamityModClassicPreTrailer.Items.Armor
 {
@@ -43,9 +44,7 @@ namespace CalamityModClassicPreTrailer.Items.Armor
         {
             CalamityPlayerPreTrailer modPlayer = player.GetModPlayer<CalamityPlayerPreTrailer>();
             modPlayer.reaverBurst = true;
-            player.setBonus = "5% increased magic damage\n" +
-                "Your magic projectiles emit a burst of spore gas on enemy hits\n" +
-                "Rage activates when you are damaged";
+            player.setBonus = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Misc.CalamitySetBonus.ReaverMask");
             player.GetDamage(DamageClass.Magic) += 0.05f;
         }
 

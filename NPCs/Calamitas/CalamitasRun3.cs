@@ -541,7 +541,7 @@ namespace CalamityModClassicPreTrailer.NPCs.Calamitas
 
 		public override void BossLoot(ref string name, ref int potionType)
 		{
-			name = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Misc.CustomNPCDeathName.Calamitas");
+			name = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Misc.BossLootNames.Calamitas");
 			potionType = ItemID.GreaterHealingPotion;
 		}
 

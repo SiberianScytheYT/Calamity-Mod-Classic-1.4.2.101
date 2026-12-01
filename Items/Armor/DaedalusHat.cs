@@ -6,6 +6,7 @@ using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
 using CalamityModClassicPreTrailer.Items.Armor;
+using Terraria.Localization;
 
 namespace CalamityModClassicPreTrailer.Items.Armor
 {
@@ -41,9 +42,7 @@ namespace CalamityModClassicPreTrailer.Items.Armor
 
         public override void UpdateArmorSet(Player player)
         {
-            player.setBonus = "5% increased magic damage\n" +
-                "You have a 10% chance to absorb physical attacks and projectiles when hit\n" +
-                "If you absorb an attack you are healed for 1/2 of that attack's damage";
+            player.setBonus = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Misc.CalamitySetBonus.DaedalusHat");
             CalamityPlayerPreTrailer modPlayer = player.GetModPlayer<CalamityPlayerPreTrailer>();
             modPlayer.daedalusAbsorb = true;
             player.GetDamage(DamageClass.Magic) += 0.05f;

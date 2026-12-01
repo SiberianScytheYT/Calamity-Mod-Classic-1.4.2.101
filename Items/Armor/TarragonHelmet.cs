@@ -7,6 +7,7 @@ using Terraria.ID;
 using Terraria.ModLoader;
 using CalamityModClassicPreTrailer.Items.Armor;
 using CalamityModClassicPreTrailer.Items.CalamityCustomThrowingDamage;
+using Terraria.Localization;
 
 namespace CalamityModClassicPreTrailer.Items.Armor
 {
@@ -48,15 +49,7 @@ namespace CalamityModClassicPreTrailer.Items.Armor
             modPlayer.tarraSet = true;
             modPlayer.tarraThrowing = true;
 			modPlayer.rogueStealthMax = 1.3f;
-			player.setBonus = "Reduces enemy spawn rates\n" +
-                "Increased heart pickup range\n" +
-                "Enemies have a chance to drop extra hearts on death\n" +
-                "After every 25 rogue critical hits you will gain 5 seconds of damage immunity\n" +
-                "This effect can only occur once every 30 seconds\n" +
-                "While under the effects of a debuff you gain 10% increased rogue damage\n" +
-				"Rogue stealth builds while not attacking and not moving, up to a max of 130\n" +
-				"Rogue stealth only reduces when you attack, it does not reduce while moving\n" +
-				"The higher your rogue stealth the higher your rogue damage, crit, and movement speed";
+			player.setBonus = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Misc.CalamitySetBonus.TarragonHelmet");
         }
 
         public override void UpdateEquip(Player player)

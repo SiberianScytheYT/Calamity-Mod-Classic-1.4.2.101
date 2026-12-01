@@ -6,6 +6,7 @@ using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
 using CalamityModClassicPreTrailer.Items.Armor;
+using Terraria.Localization;
 
 namespace CalamityModClassicPreTrailer.Items.Armor
 {
@@ -47,11 +48,7 @@ namespace CalamityModClassicPreTrailer.Items.Armor
             CalamityPlayerPreTrailer modPlayer = player.GetModPlayer<CalamityPlayerPreTrailer>();
             modPlayer.tarraSet = true;
             modPlayer.tarraMelee = true;
-            player.setBonus = "Increased heart pickup range\n" +
-                "Enemies have a chance to drop extra hearts on death\n" +
-                "You have a 25% chance to gain a life regen buff when you take damage\n" +
-                "Press Y to cloak yourself in life energy that heavily reduces enemy contact damage for 10 seconds\n" +
-                "This has a 30 second cooldown";
+            player.setBonus = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Misc.CalamitySetBonus.TarragonHelm");
         }
 
         public override void UpdateEquip(Player player)

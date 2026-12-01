@@ -6,6 +6,7 @@ using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
 using CalamityModClassicPreTrailer.Items.Armor;
+using Terraria.Localization;
 
 namespace CalamityModClassicPreTrailer.Items.Armor
 {
@@ -44,10 +45,7 @@ namespace CalamityModClassicPreTrailer.Items.Armor
             CalamityPlayerPreTrailer modPlayer = player.GetModPlayer<CalamityPlayerPreTrailer>();
             player.thorns += 0.33f;
             modPlayer.reaverBlast = true;
-            player.setBonus = "5% increased melee damage\n" +
-                "Melee projectiles explode on hit\n" +
-                "Reaver thorns\n" +
-                "Rage activates when you are damaged";
+            player.setBonus = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Misc.CalamitySetBonus.ReaverHelm");
             player.GetDamage(DamageClass.Melee) += 0.05f;
         }
 

@@ -583,14 +583,14 @@ namespace CalamityModClassicPreTrailer
 
 		public static void AddRecipeGroups()
 		{
-			RecipeGroup group = new RecipeGroup(() => Lang.misc[37] + (" Silt"), new int[]
+			RecipeGroup group = new RecipeGroup(() => Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Misc.RecipeGroup.Silt"), new int[]
 			{
 				ItemID.SiltBlock,
 				ItemID.SlushBlock
 			});
 			RecipeGroup.RegisterGroup("SiltGroup", group);
 
-			group = new RecipeGroup(() => Lang.misc[37] + (" Lunar Pickaxe"), new int[]
+			group = new RecipeGroup(() => Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Misc.RecipeGroup.LunarPickaxe"), new int[]
 			{
 				ItemID.SolarFlarePickaxe,
 				ItemID.VortexPickaxe,
@@ -599,7 +599,7 @@ namespace CalamityModClassicPreTrailer
 			});
 			RecipeGroup.RegisterGroup("LunarPickaxe", group);
 
-			group = new RecipeGroup(() => Lang.misc[37] + (" Lunar Hamaxe"), new int[]
+			group = new RecipeGroup(() => Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Misc.RecipeGroup.LunarHamaxe"), new int[]
 			{
 				ItemID.LunarHamaxeSolar,
 				ItemID.LunarHamaxeVortex,
@@ -608,7 +608,7 @@ namespace CalamityModClassicPreTrailer
 			});
 			RecipeGroup.RegisterGroup("LunarHamaxe", group);
 
-			group = new RecipeGroup(() => Lang.misc[37] + (" Wings"), new int[]
+			group = new RecipeGroup(() => Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Misc.RecipeGroup.Wings"), new int[]
 			{
 				ItemID.DemonWings,
 				ItemID.AngelWings,

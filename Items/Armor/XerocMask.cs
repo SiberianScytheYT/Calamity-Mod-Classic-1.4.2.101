@@ -7,6 +7,7 @@ using Terraria.ID;
 using Terraria.ModLoader;
 using CalamityModClassicPreTrailer.Items;
 using CalamityModClassicPreTrailer.Items.CalamityCustomThrowingDamage;
+using Terraria.Localization;
 
 namespace CalamityModClassicPreTrailer.Items.Armor
 {
@@ -46,12 +47,7 @@ namespace CalamityModClassicPreTrailer.Items.Armor
             CalamityPlayerPreTrailer modPlayer = player.GetModPlayer<CalamityPlayerPreTrailer>();
             modPlayer.xerocSet = true;
 			modPlayer.rogueStealthMax = 1.25f;
-			player.setBonus = "9% increased rogue damage and velocity\n" +
-                "All projectile types have special effects on enemy hits\n" +
-                "Imbued with cosmic wrath and rage when you are damaged\n" +
-				"Rogue stealth builds while not attacking and not moving, up to a max of 125\n" +
-				"Rogue stealth only reduces when you attack, it does not reduce while moving\n" +
-				"The higher your rogue stealth the higher your rogue damage, crit, and movement speed";
+			player.setBonus = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Misc.CalamitySetBonus.XerocMask");
             if (player.statLife <= (int)((double)player.statLifeMax2 * 0.5))
             {
                 player.AddBuff(BuffID.Wrath, 2);

@@ -6,6 +6,7 @@ using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
 using CalamityModClassicPreTrailer.Items;
+using Terraria.Localization;
 
 namespace CalamityModClassicPreTrailer.Items.Armor
 {
@@ -165,12 +166,7 @@ namespace CalamityModClassicPreTrailer.Items.Armor
                     }
                 }
             }
-            player.setBonus = "65% increased minion damage\n" +
-                "You will survive fatal damage and will be healed 150 HP if an attack would have killed you\n" +
-                "This effect can only occur once every 45 seconds\n" +
-                "While the cooldown for this effect is active you gain a 10% increase to all damage\n" +
-                "Hitting enemies will summon god slayer phantoms\n" +
-                "Summons a god-eating mechworm to fight for you";
+            player.setBonus = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Misc.CalamitySetBonus.GodSlayerHornedHelm");
             player.GetDamage(DamageClass.Summon) += 0.65f;
         }
 

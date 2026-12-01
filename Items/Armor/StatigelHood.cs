@@ -6,6 +6,7 @@ using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
 using CalamityModClassicPreTrailer.Items.Armor;
+using Terraria.Localization;
 
 namespace CalamityModClassicPreTrailer.Items.Armor
 {
@@ -34,10 +35,7 @@ namespace CalamityModClassicPreTrailer.Items.Armor
 
         public override void UpdateArmorSet(Player player)
         {
-            player.setBonus = "18% increased minion damage\n" +
-                "Summons a mini slime god to fight for you, the type depends on what world evil you have\n" +
-                "When you take over 100 damage in one hit you become immune to damage for an extended period of time\n" +
-                "Grants an extra jump and increased jump height";
+            player.setBonus = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Misc.CalamitySetBonus.StatigelHood");
             CalamityPlayerPreTrailer modPlayer = player.GetModPlayer<CalamityPlayerPreTrailer>();
             modPlayer.statigelSet = true;
             modPlayer.slimeGod = true;

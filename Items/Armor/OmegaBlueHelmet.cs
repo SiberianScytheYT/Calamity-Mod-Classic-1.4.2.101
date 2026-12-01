@@ -5,6 +5,7 @@ using Terraria.Audio;
 using Terraria.ID;
 using Terraria.ModLoader;
 using CalamityModClassicPreTrailer.Items.CalamityCustomThrowingDamage;
+using Terraria.Localization;
 
 namespace CalamityModClassicPreTrailer.Items.Armor
 {
@@ -60,12 +61,7 @@ namespace CalamityModClassicPreTrailer.Items.Armor
 
         public override void UpdateArmorSet(Player player)
         {
-            player.setBonus = @"Increases armor penetration by 50
-10% increased damage and critical strike chance
-Short-ranged tentacles heal you by sucking enemy life
-Press Y to activate abyssal madness for 5 seconds
-Abyssal madness increases damage, critical strike chance, and tentacle aggression/range
-This effect has a 30 second cooldown";
+            player.setBonus = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Misc.CalamitySetBonus.OmegaBlueHelmet");
 
             player.GetArmorPenetration(DamageClass.Generic) += 50;
 

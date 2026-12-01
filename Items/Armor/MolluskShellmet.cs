@@ -5,6 +5,7 @@ using Terraria.Audio;
 using Terraria.ID;
 using Terraria.ModLoader;
 using CalamityModClassicPreTrailer.Items.CalamityCustomThrowingDamage;
+using Terraria.Localization;
 
 namespace CalamityModClassicPreTrailer.Items.Armor
 {
@@ -50,9 +51,7 @@ namespace CalamityModClassicPreTrailer.Items.Armor
 
 		public override void UpdateArmorSet(Player player)
 		{
-			player.setBonus = "Two shellfishes aid you in combat\n" +
-							  "10% increased damage\n" +
-							  "Your horizontal movement is slowed";
+			player.setBonus = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Misc.CalamitySetBonus.MolluskShellmet");
 			const float damageUp = 0.10f;
 			player.GetDamage(DamageClass.Melee) += damageUp;
 			player.GetDamage(DamageClass.Ranged) += damageUp;

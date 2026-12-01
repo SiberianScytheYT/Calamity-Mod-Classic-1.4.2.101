@@ -568,7 +568,7 @@ namespace CalamityModClassicPreTrailer.NPCs.Scavenger
 
 		public override void BossLoot(ref string name, ref int potionType)
 		{
-			name = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Misc.CustomNPCDeathName.Ravager");
+			name = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Misc.BossLootNames.Ravager");
 			potionType = ItemID.GreaterHealingPotion;
 		}
 

@@ -7,6 +7,7 @@ using Terraria.ID;
 using Terraria.ModLoader;
 using CalamityModClassicPreTrailer.Items.Armor;
 using CalamityModClassicPreTrailer.Items.CalamityCustomThrowingDamage;
+using Terraria.Localization;
 
 namespace CalamityModClassicPreTrailer.Items.Armor
 {
@@ -41,12 +42,7 @@ namespace CalamityModClassicPreTrailer.Items.Armor
 
 		public override void UpdateArmorSet(Player player)
 		{
-			player.setBonus = "100% increased minion damage\n" +
-				"All attacks inflict the demon flame debuff\n" +
-				"Shadowbeams and demon scythes will fire down when you are hit\n" +
-				"A friendly red devil follows you around\n" +
-				"Press Y to enrage nearby enemies with a dark magic spell for 10 seconds\n" +
-				"This makes them do 25% more damage but they also take 125% more damage";
+			player.setBonus = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Misc.CalamitySetBonus.DemonshadeHelm");
 			CalamityPlayerPreTrailer modPlayer = player.GetModPlayer<CalamityPlayerPreTrailer>();
 			modPlayer.dsSetBonus = true;
 			if (player.whoAmI == Main.myPlayer && !modPlayer.chibii)

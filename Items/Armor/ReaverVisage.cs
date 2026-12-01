@@ -6,6 +6,7 @@ using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
 using CalamityModClassicPreTrailer.Items.Armor;
+using Terraria.Localization;
 
 namespace CalamityModClassicPreTrailer.Items.Armor
 {
@@ -43,9 +44,7 @@ namespace CalamityModClassicPreTrailer.Items.Armor
         {
             CalamityPlayerPreTrailer modPlayer = player.GetModPlayer<CalamityPlayerPreTrailer>();
             modPlayer.reaverDoubleTap = true;
-            player.setBonus = "5% increased ranged damage\n" +
-                "While using a ranged weapon you have a 10% chance to fire a powerful rocket\n" +
-                "Rage activates when you are damaged";
+            player.setBonus = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Misc.CalamitySetBonus.ReaverVisage");
             player.GetDamage(DamageClass.Ranged) += 0.05f;
         }
 

@@ -33,7 +33,7 @@ namespace CalamityModClassicPreTrailer.World
 			int[] ChestTypes = new int[] { mod.Find<ModTile>("AstralChestLocked").Type };
 			int[] ItemTypes = new int[] { mod.Find<ModItem>("HeavenfallenStardisk").Type };
 
-			progress.Message = "Calamity Mod: Biome Chests";
+			progress.Message = Language.GetOrRegister("Mods.CalamityModClassicPreTrailer.UI.AstralChest").Value;
 
 			int rounds = 1;
 			for (int i = 0; i < ChestTypes.Length * rounds; i++)
@@ -3179,7 +3179,7 @@ namespace CalamityModClassicPreTrailer.World
 		#region Planetoids
 		public static void Planetoids(GenerationProgress progress, GameConfiguration config)
 		{
-			progress.Message = "Generating Planetoids...";
+			progress.Message = Language.GetOrRegister("Mods.CalamityModClassicPreTrailer.UI.Planetoids").Value;
 			var config2 = WorldGenConfiguration.FromEmbeddedPath("Terraria.GameContent.WorldBuilding.Configuration.json");
 
 			int GrassPlanetoidCount = Main.maxTilesX / 1100;

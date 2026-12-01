@@ -472,7 +472,7 @@ namespace CalamityModClassicPreTrailer.NPCs.Perforator
 		
 		public override void BossLoot(ref string name, ref int potionType)
 		{
-			name = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Misc.CustomNPCDeathName.LargePerf");
+			name = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Misc.BossLootNames.LargePerf");
 			potionType = ItemID.HealingPotion;
 		}
 		

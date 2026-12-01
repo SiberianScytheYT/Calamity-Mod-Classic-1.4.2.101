@@ -7,6 +7,7 @@ using Terraria.ID;
 using Terraria.ModLoader;
 using CalamityModClassicPreTrailer.Items.Armor;
 using CalamityModClassicPreTrailer.Items.CalamityCustomThrowingDamage;
+using Terraria.Localization;
 
 namespace CalamityModClassicPreTrailer.Items.Armor
 {
@@ -35,13 +36,7 @@ namespace CalamityModClassicPreTrailer.Items.Armor
 
         public override void UpdateArmorSet(Player player)
         {
-            player.setBonus = "Increased life regen and rogue damage while submerged in liquid\n" +
-                "When using any weapon you have a 10% chance to throw a returning seashell projectile\n" +
-                "This seashell does true damage and does not benefit from any damage class\n" +
-                "Slightly reduces breath loss in the abyss\n" +
-				"Rogue stealth builds while not attacking and not moving, up to a max of 100\n" +
-				"Rogue stealth only reduces when you attack, it does not reduce while moving\n" +
-				"The higher your rogue stealth the higher your rogue damage, crit, and movement speed";
+            player.setBonus = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Misc.CalamitySetBonus.VictideHeadgear");
             CalamityPlayerPreTrailer modPlayer = player.GetModPlayer<CalamityPlayerPreTrailer>();
             modPlayer.victideSet = true;
 			modPlayer.rogueStealthMax = 1f;

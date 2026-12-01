@@ -6,6 +6,7 @@ using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
 using CalamityModClassicPreTrailer.Items;
+using Terraria.Localization;
 
 namespace CalamityModClassicPreTrailer.Items.Armor
 {
@@ -36,7 +37,7 @@ namespace CalamityModClassicPreTrailer.Items.Armor
 		{
 			CalamityPlayerPreTrailer modPlayer = player.GetModPlayer<CalamityPlayerPreTrailer>();
 			player.shroomiteStealth = true;
-			player.setBonus = "Ranged stealth while standing still";
+			player.setBonus = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Misc.CalamitySetBonus.ShroomiteVisage");
 		}
 
 		public override void UpdateEquip(Player player)

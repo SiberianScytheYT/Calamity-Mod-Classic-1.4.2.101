@@ -432,7 +432,7 @@ namespace CalamityModClassicPreTrailer.NPCs.ProfanedGuardianBoss
 		
 		public override void BossLoot(ref string name, ref int potionType)
 		{
-			name = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Misc.CustomNPCDeathName.ProfanedGuardian");
+			name = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Misc.BossLootNames.ProfanedGuardian");
 			potionType = ItemID.GreaterHealingPotion;
 		}
 
