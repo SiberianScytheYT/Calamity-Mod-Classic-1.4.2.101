@@ -13,3 +13,14 @@ CustomNPCDeathName: {
     ProfanedGuardian: A Profaned Guardian
     Ravager: Ravager
 }
+Condition: {
+    downedStarGod: After defeating Astrum Deus
+    inAstral: Player is in the Astral Infection
+}
+LootConditions: {
+    HallowProvi: While in the Hallow
+    HellProvi: While in the Underworld
+    DarkSunCondition: After defeating Mothron in the buffed Solar Eclipse
+    HardcorePlayerCondition: If playing with a Hardcore character
+    DownedProvidence: After defeating Providence
+}

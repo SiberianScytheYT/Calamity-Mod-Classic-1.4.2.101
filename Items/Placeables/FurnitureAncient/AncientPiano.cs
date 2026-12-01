@@ -12,7 +12,7 @@ namespace CalamityModClassicPreTrailer.Items.Placeables.FurnitureAncient
 
 		public override void SetDefaults()
 		{
-            Item.SetNameOverride("Ancient Pipe Organ");
+            // Item.SetNameOverride("Ancient Pipe Organ");
 			Item.width = 26;
 			Item.height = 26;
 			Item.maxStack = 99;

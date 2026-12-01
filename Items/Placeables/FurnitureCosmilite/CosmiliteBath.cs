@@ -12,7 +12,7 @@ namespace CalamityModClassicPreTrailer.Items.Placeables.FurnitureCosmilite
 
 		public override void SetDefaults()
         {
-            Item.SetNameOverride("Cosmilite Bathtub");
+            // Item.SetNameOverride("Cosmilite Bathtub");
             Item.width = 28;
 			Item.height = 20;
 			Item.maxStack = 999;

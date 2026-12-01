@@ -12,7 +12,7 @@ namespace CalamityModClassicPreTrailer.Items.Placeables.FurnitureAncient
 
 		public override void SetDefaults()
         {
-            Item.SetNameOverride("Ancient Work Bench");
+            // Item.SetNameOverride("Ancient Work Bench");
             Item.width = 28;
 			Item.height = 14;
 			Item.maxStack = 99;

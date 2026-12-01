@@ -395,9 +395,9 @@ namespace CalamityModClassicPreTrailer
 			if (ModLoader.HasMod("Census"))
 			{
 				Mod censusMod = ModLoader.GetMod("Census");
-				censusMod.Call("TownNPCCondition", mod.Find<ModNPC>("SEAHOE").Type, "Defeat a Giant Clam");
-				censusMod.Call("TownNPCCondition", mod.Find<ModNPC>("FAP").Type, "Have [i:" + mod.Find<ModItem>("FabsolsVodka").Type + "] in your inventory in Hardmode");
-				censusMod.Call("TownNPCCondition", mod.Find<ModNPC>("DILF").Type, "Defeat Cryogen");
+				censusMod.Call("TownNPCCondition", mod.Find<ModNPC>("SEAHOE").Type, Language.GetText("Mods.CalamityModClassicPreTrailer.NPCs.SEAHOE.Census.SpawnCondition"));
+				censusMod.Call("TownNPCCondition", mod.Find<ModNPC>("FAP").Type, Language.GetText("Mods.CalamityModClassicPreTrailer.NPCs.FAP.Census.SpawnCondition"));
+				censusMod.Call("TownNPCCondition", mod.Find<ModNPC>("DILF").Type, Language.GetText("Mods.CalamityModClassicPreTrailer.NPCs.DILF.Census.SpawnCondition"));
 			}
 		}
 	}

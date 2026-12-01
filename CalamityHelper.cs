@@ -17,13 +17,7 @@ public static class CalamityHelper
         };
         return shop.Add(item, conditions);
     }
-    public static Condition Create(string key, Func<bool> predicate)
-    {
-        return new Condition(
-            Language.GetText($"Mods.CalamityModClassicPreTrailer.Condition.{key}"),
-            predicate
-        );
-    }
+    
     public static IItemDropRule PerPlayer(int itemID, int denominator = 1, int minQuantity = 1, int maxQuantity = 1, int numerator = 1)
     {
         return new PerPlayerDropRule(itemID, denominator, minQuantity, maxQuantity, numerator);

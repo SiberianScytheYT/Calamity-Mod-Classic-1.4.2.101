@@ -12,7 +12,7 @@ namespace CalamityModClassicPreTrailer.Items.Placeables.FurnitureVoid
 
 		public override void SetDefaults()
 		{
-            Item.SetNameOverride("Void Obelisk");
+            // Item.SetNameOverride("Void Obelisk");
 			Item.width = 26;
 			Item.height = 22;
 			Item.maxStack = 99;

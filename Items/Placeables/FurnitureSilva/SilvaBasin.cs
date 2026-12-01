@@ -13,7 +13,7 @@ namespace CalamityModClassicPreTrailer.Items.Placeables.FurnitureSilva
 
 		public override void SetDefaults()
         {
-            Item.SetNameOverride("Effulgent Manipulator");
+            // Item.SetNameOverride("Effulgent Manipulator");
             Item.width = 28;
 			Item.height = 20;
 			Item.maxStack = 999;

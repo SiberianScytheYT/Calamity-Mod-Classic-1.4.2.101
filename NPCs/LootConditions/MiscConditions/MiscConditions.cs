@@ -1,5 +1,6 @@
 ﻿using Terraria;
 using Terraria.GameContent.ItemDropRules;
+using Terraria.Localization;
 
 namespace CalamityModClassicPreTrailer.NPCs.NPCLootConditions.MiscConditions;
 
@@ -43,7 +44,7 @@ public class HardcorePlayerCondition : IItemDropRuleCondition
     Player player = Main.LocalPlayer;
     public bool CanDrop(DropAttemptInfo info) => player.difficulty == 2;
     public bool CanShowItemDropInUI() => player.difficulty == 2;
-    public string GetConditionDescription() =>"If playing with a Hardcore character";
+    public string GetConditionDescription() => Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Misc.LootConditions.HardcorePlayerCondition");
 }
 
 public class RevCondition : IItemDropRuleCondition

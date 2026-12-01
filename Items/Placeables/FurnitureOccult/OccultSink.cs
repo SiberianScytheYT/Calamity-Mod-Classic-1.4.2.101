@@ -13,7 +13,7 @@ namespace CalamityModClassicPreTrailer.Items.Placeables.FurnitureOccult
 
 		public override void SetDefaults()
         {
-            Item.SetNameOverride("Otherworldly Sink");
+            // Item.SetNameOverride("Otherworldly Sink");
             Item.width = 28;
 			Item.height = 20;
 			Item.maxStack = 999;

@@ -12,7 +12,7 @@ namespace CalamityModClassicPreTrailer.Items.Placeables.FurnitureOccult
 
 		public override void SetDefaults()
         {
-            Item.SetNameOverride("Otherworldly Candelabra");
+            // Item.SetNameOverride("Otherworldly Candelabra");
             Item.width = 28;
 			Item.height = 20;
 			Item.maxStack = 999;

@@ -994,6 +994,75 @@ NPCs: {
 		}
 
 		DisplayName: Sea King
+		Census.SpawnCondition: Defeat a Giant Clam after defeating the Desert Scourge
+        Name.Amidias: Amidias
+        
+        Chat: {
+            Homeless1: Is this...what the world is like now? It seems so much more lifeless than when I saw it before I disappeared.
+            Homeless2: Thank you for your service, my child, but I am afraid I am without a home now. 
+            Day1: My homeland may have dried up but the memories of my people still remain. I will not let them be in vain.
+            Day2: There is a lot that you do not know about this world, specifically regarding the past. Much of it has been lost to history due to the many wars that plagued it.
+            Day3: How can I survive on land? Ah, that is a secret. No, actually...I can breathe air like you!
+            Day4: Why do you ask if it's the males that carry the young? Don't your males carry their young?
+            Night1: There be monsters lurking in the darkness. Most...unnatural monsters.
+            Night2: Most creatures look up at the moon and admire it. I look up and fear it.
+            Night3: Oh, me? I don't sleep, it's part of my nature.
+            PartyGirl: "{0} asked if my nose could be used as a vuvuzela. What is a vuvuzela?"
+            Angler1: Meet me at {0}'s house at night. We're going to throw him to the Trashers.
+            Angler2: Not sure how {0} has not been roasted and digested by now, hanging around the sulphuric seas for so long. Peharps it got to his head.
+            DrunkPrincess: Rumor has it {0} drinks to forget her troubled past.
+            BloodMoon: I'm never keen on these nights. They're so violent.
+            SirenPet: Ah, nice duds, my child!
+            Siren: Shouldn't you be wearing a clam bra?
+            Hardmode1: The balance between light and dark is tipping. Stay strong, my child.
+            Hardmode2: Ah, you are starting to realize just how complicated this world is now. You are learning the story of what became of him.
+            MoonLordDefeated1: Do you ever get the feeling that something out there is watching you very carefully? Whatever it is, it's very small and sly, I think.
+            MoonLordDefeated2: I must admit, I am quite shaken up now. Never would I have imagined that I would see one of the dark gods again. Not in this lifetime anyhow.
+            MoonLordDefeated3: Times like this I wish my home was still in one piece instead of evaporated away. I don't blame the witch for anything, it's just...oh, never mind.
+            DoGDefeated: I suppose that witch was mistaken. Defeating the Ceaseless Void and the Devourer has not caused our world to collapse� but I would not lower my guard if I were you.
+        }
+        Help: {
+            Yharon1: Pockets of ore have appeared once more in the land. This will allow you to create the most powerful weaponry and armor imagined!
+            Yharon2: Lord Yharim possesses god-like strength. He may not even fight you at full power which is fortunate for you. His attacks may just kill you in one hit, so be careful.
+            Yharon3: Draedon's style of confrontation is very...alien and hands-off. You may be more likely to fight any one of his mechs before taking him down.
+            DoGDefeated1: The Devourer of God�s cosmic armor is unique in that it is capable of not only protecting his body from tearing itself apart when ripping through the fabric of space and time, but also allows him to control his powers.
+            DoGDefeated2: With the cosmic steel you can fashion many of your weapons into much more powerful forms.
+            DoGDefeated3: The Devourer of Gods is extremely powerful. However, he is young, foolhardy, and very lazy. Perhaps if he had been given time to develop he would have turned into quite the threat.
+            DoGDefeated4: "Ah, the dragon Yharon is fickle. You may find that he will refuse to use his full power unless you are strong enough to unleash the power of the Dark Sun.
+            ProvidenceDefeated1: The Rune of Kos holds a significant portion of Providence�s brand of magic, easily distinguishable from all others. Activating it in certain places would have some...risky consequences.
+            ProvidenceDefeated2: Ironic, is it not, that Statis was defeated by the very Sentinel his people fashioned their art of stealth from. Fate so often weaves cruel tales.
+            ProvidenceDefeated3: The Dungeon seems to be more active now. You may hear the faint whisperings of angry spirits who have not left to the Void...I would recommend searching there before taking on the Sentinels.
+            MoonLordDefeated1: Your adventure focuses to the jungle it seems. Clearing out the infestation of Bumblebirbs that have cropped up is an excellent idea.
+            MoonLordDefeated2: Ah...I can sense a powerful change in the weather. You may want to venture to the Sulphurous Seas once more during the rain to experience it.
+            MoonLordDefeated3: Profaned creatures now lurk in the Hallow and in Hell. If you destroy enough and gather their essence together you shall be able to capture the attention of the Profaned Guardians.
+            MoonLordDefeated4: The Profaned Guardians will do anything to protect their goddess. Makes sense they would die for her since they can be revived just as quickly.
+            MoonLordDefeated5: Touching Providence's offerings is usually a death wish. Shame that Yharim didn't think to just mess with her things to get her out of hiding.
+            MoonLordDefeated6: Providence is as much the sun goddess as much as the Moon Lord is the moon god. They are two sides of the same coin, choosing to remain neutral amongst our petty squabbles.
+            MoonLordDefeated7: The stories have it that when Providence faced and defeated Yharim and his forces she lost a lot of energy and reverted to a more skeletal form. She's merely a fraction of the power she was before.
+            GolemDefeated1: The men at the front of the dungeon are performing a ritual to keep the Moon Lord contained in his prison. In order to gain Yharim's attention, however, you may need to defeat them.
+            GolemDefeated2: The Abyss has become far more active than before. You might be able to mine some of the volcanic rubble contained within.
+            GolemDefeated3: The plague was just one of the many experiments authorized by Yharim to raze towns to the ground. This is probably one of the few he shelved for being too terrible.
+            CryogenDefeated1: You will find more ores have been unlocked due to the magic sealing them away being dispelled. Some of them may require more than just the ore itself to create.
+            CryogenDefeated2: I would recommend saving some of your old items. You never know if you can engineer them into stronger weapons in the future.
+            CryogenDefeated3: Once those mechanical creations have been defeated you would do well to seek out the crippled clone of the witch, Calamitas. It might provide some useful weaponry.
+            CryogenDefeated4: If you take an idol down to the Brimstone Crags you might be able to see just what is lurking in the shadows.
+            CryogenDefeated5: The Brimstone Crags...Yharim despised that place, and did everything he could to raze it to the ground. It might explain a few things about him.
+            CryogenDefeated6: The witch just might offer you an opportunity for a challenge if you are willing to fight during the night.
+            CryogenDefeated7: If you�ve gathered the souls used to power those automatons head once more to the jungle. You will find a powerful enemy to fight, which will unleash the full fervor of the jungle once defeated. Do not underestimate it!
+            CryogenDefeated8: Be careful when defeating Plantera and the Golem. You might accidentally unleash a new threat in the jungle that needs to be quelled.
+            CryogenDefeated9: When exploring the jungle temple be careful. You may not wish to disturb the Lihzard�s idol, the Golem. It�s quite the destructive force.
+            Hardmode: Have you heard of the story of Archmage Permafrost? Rumor has it he's been locked away in an icy prison by Lord Yharim. Perhaps you would be able to free him if Cryogen was destroyed.
+            PreHardmode1: There are rumors of ores that lay in latency. When you defeat certain bosses you will undo the ancient magic which conceals those materials.
+            PreHardmode2: Have you heard of the Brimstone Crags? It was once a grand kingdom, not too different from my own. However, it also met a similar fate. I would not advise going down there, unless you seek a painful death.
+            PreHardmode3: Ah yes, the Abyss. That trench is full of powerful creatures that could devour you in a heartbeat. I would explore the dungeon first.
+            PreHardmode4: The Sulphurous Seas are dangerous. The toxic waters will burn your skin, but if you can brave them you will be able to reach the Abyss, where there are powerful weapons and dangers aplenty.
+            PreHardmode5: The Sulphurous Seas were created long ago, when Yharim�s dungeon could no longer hold as many corpses as it needed to. Many of the bodies were dumped into the ocean. This, along with severe pollution from the heydays of Draedon's experiments have turned a paradise into a wasteland.
+            PreHardmode6: Be careful what you attack in the {0}. You might just unveil a greater threat than what was there before.
+            PreHardmode7: Scattered across the lands are shrines dedicated to the gods. You can take whatever is in them, but a few items you may not be able to use until much later.
+            PreHardmode8: I�m assuming you�ve heard the legends that speak of the ninja, Statis? There are some who say that if you were able to defeat the gods which his clan once worshipped you would be able to harness some of his powers.
+            PreHardmode9: The dungeon is a dark place. None of us know of its true purpose, however, the ancient Eidolist cultists used it for worship before Lord Yharim took it over.
+            PreHardmode10: The {0} used to be easily manageable and controlled by nature. However, the recent wars and pollution have tipped the balance out of favor.
+        }
 	}
 
 	FAP: {
@@ -1009,6 +1078,58 @@ NPCs: {
 		}
 
 		DisplayName: Drunk Princess
+		Census.SpawnCondition: Have [i:CalamityModClassicPreTrailer/FabsolsVodka] in your inventory in Hardmode
+		Name.Cirrus: Cirrus
+		
+		Chat: {
+		    BossRush: We expect you to turn in a perfect performance!
+		    Homeless1: I could smell my vodka from MILES away!
+		    Homeless2: Have any spare rooms available? Preferably candle-lit with a hefty supply of booze.
+		    BloodMoon1: Hey! Nice night. I'm gonna make some Bloody Marys. Celery included. Want one?
+		    BloodMoon2: More blood for the blood gods!
+		    BloodMoon3: Everyone else is so rude tonight. If they don't get over it soon I'll break down their doors and make them!
+		    BloodMoonSlap: Being drunk I have no moral compass atm.
+		    BossAlive: Nothard/10, if I fight bosses I wanna feel like screaming 'OH YES DADDY!' while I die repeatedly.
+		    Day1: Like I always say, when you're drunk you can put up with a lot more.
+		    Day2: I'm literally balls drunk off my sass right now.
+		    Day3: I'm either laughing because I'm drunk or because I've lost my mind. Probably both.
+		    Day4: When I'm drunk I'm way happier...at least until the talking worms start to appear.
+		    Day5: I should reprogram the whole game while drunk and send it back to the testers.
+		    Day6: What a great day, might just drink so much that I get poisoned again.
+		    Night1: Now I want to get alcohol, first drinks are on me!
+		    Night2: Here's a challenge...take a drink whenever you take a hit. Oh wait, you'd die.
+		    Night3: Well I was planning to light some candles in order to relax...ah well, time to program while drunk.
+		    Night4: Yes, everyone knows the mechworm is buggy.
+		    Night5: That's west, {0}. You're fired again.
+		    Night6: Are you sure you're 21? ...alright, fine, but don't tell anyone I sold you this.
+		    Normal1: Drink something that turns you into a magical flying unicorn so you can be super gay.
+		    Normal2: Did anyone ever tell you that large assets cause back pain? Well, they were right.
+		    Party: You'll always find me at parties where booze is involved...well, you'll always find booze where I'm involved.
+		    Martians: Shoot down the space invaders! Sexy time will be postponed if we are invaded by UFOs!
+		    CryogenDefeated: God I can't wait to beat on some ice again!
+		    LeviathanDefeated: Only things I am attracted to are fish women, women, men who look like women, and that's it.
+		    MoonLordDefeated1: I'll always be watching.
+		    MoonLordDefeated2: Why did one creature need that many tentacles? ...actually, don't answer that.
+		    AcidRain: There's chemicals in the water...and it's turning the frogs gay!
+		    PolterghastDefeated: I saw a ghost down by the old train tracks once flailing wildly at the lily pads, those were the days.
+		    DoGDefeated: I hear it's amazing when the famous purple-stuffed worm out in flap-jaw space with the tuning fork does a raw blink on Hara-kiri rock. I need scissors! 61!
+		    Tavernkeep1: Tell {0} to stop calling me. He�s not wanted.
+		    Tavernkeep2: My booze will always be better than {0}'s and nobody can convince me otherwise.
+		    Dryad: "{0} is cool too but she'd outlive me."
+		    Archmage: I never realized how well-endowed {0} was. It had to be the largest icicle I had ever seen.
+		    Stylist1: You still can't stop me from selling alcohol and trying to move in with {0}.
+		    Stylist2: I love it when {0}'s hands get sticky from all that...wax.
+		    Stylist3: "{0} works wonders for my hair...among other things."
+		    Chibii: Is that a toy? Looks like something I'd carry around if I was 5 years old.
+		    Siren: Nice...scales...did it get hot in here?
+		    Vodka: Oh yeah now you're drinking the good stuff! Do you like it? I created the recipe by mixing fairy dust, crystals, and other magical crap.
+		    Alicorn1: ...so, you're riding me huh? That's not weird at all.
+		    Alicorn2: Are you coming on to me?
+		    Alicorn3: If I was a magical horse in this reality I'd be out in space swirling cocktails as I watch space worms battle for my enjoyment.
+		    DonorShoutout: Hey {0}, {1}, and {2}! You're all pretty good! ...wait, who are you?
+		}
+		DeathCount: You have failed {0} {^0:time;times}.
+        DeathCountButton: Death Count
 	}
 
 	DILF: {
@@ -1024,6 +1145,35 @@ NPCs: {
 		}
 
 		DisplayName: Archmage
+		Census.SpawnCondition: Defeat Cryogen
+		Name.Permafrost: Permafrost
+		
+		Chat: {
+		    Homeless1: I deeply appreciate you rescuing me from being trapped within my frozen castle�. It's been many, many years...
+		    Homeless2: Thank you for saving me...though now I admit I am without a home since mine got destroyed.
+		    Day1: I must admit...I am not quite used to this weather. It's too warm for my taste...
+            Day2: My dear! What is it you would like to talk about today?
+            Day3: Why...I don't have to worry about any time of the day! If it is hot...then I can use my ice magic to cool down!
+            Day4: I do usually prefer a spot of humidity for my ice magic. It likes to come out as steam when it's too hot and dry...
+            Day5: Magic is a skill that must be learned and practiced! You seem to have an inherent talent for it at your age. I have spent all of my life honing it...
+            Day6: Why ice magic, you ask? Well, my parents were both pyromaniacs...
+            Night1: There be monsters lurking in the darkness. Most...unnatural monsters.
+           	Night2: You could break the icy stillness in the air tonight.
+           	Night3: Hmm...some would say that an unforeseen outside force is the root of the blood moon...
+            Night4: I was once the greatest Archmage of ice that ever hailed the lands. Whether or not that is still applicable, I am not sure...
+            Night5: There used to be other Archmages of other elements. I wonder where they are now...if they are also alive...
+            Night6: Oh...I wish I could tell you all about my life and the lessons I have learned, but it appears you have a great many things to do...
+            Normal: I assure you, I will do my best to act as the cool grandfather figure you always wanted.
+            Party: Sometimes...I feel like all I'm good for during these events is making ice cubes and slushies.
+           	MoonLordDefeated1: Tread carefully, my friend... Now that the Moon Lord has been defeated, many powerful creatures will crawl out to challenge you...
+           	MoonLordDefeated2: I feel the balance of nature tilting farther than ever before. Is it due to you, or because of the events leading to now...?
+           	PolterghastDefeated: I felt a sudden chill down my spine. I sense something dangerous stirring in the Abyss...
+            YharonDefeated: ...Where is Lord Yharim? He must be up to something...
+            DryadAlive: Yes, I am older than {0}. You can stop asking now...
+            Chibii: What an adorable tiny companion you have! Where in the world did you find such a...creature...? Actually, I'd rather not know.
+            CryogenSoul: "{0}...just between us, I think I forgot my soul in the ice castle. If you see it, please do let me know."
+            			Hardmode: It wouldn't be the first time something unknown and powerful dropped from the heavens...I would tread carefully if I were you...
+		}
 	}
 
 	Yharon: {
@@ -2685,7 +2835,7 @@ Items: {
 
 	VoidWorkbench: {
 		Tooltip: ""
-		DisplayName: Void Workbench
+		DisplayName: Void Work Bench
 	}
 
 	VoidTable: {
@@ -2745,7 +2895,7 @@ Items: {
 
 	VoidClock: {
 		Tooltip: ""
-		DisplayName: Void Clock
+		DisplayName: Void Obelisk
 	}
 
 	VoidChest: {
@@ -2785,7 +2935,7 @@ Items: {
 
 	VoidBath: {
 		Tooltip: ""
-		DisplayName: Void Bath
+		DisplayName: Void Bathtub
 	}
 
 	SmoothVoidstoneWall: {
@@ -2805,7 +2955,7 @@ Items: {
 
 	StratusWorkbench: {
 		Tooltip: ""
-		DisplayName: Stratus Workbench
+		DisplayName: Stratus Work Bench
 	}
 
 	StratusWall: {
@@ -2910,7 +3060,7 @@ Items: {
 
 	StatigelWorkbench: {
 		Tooltip: ""
-		DisplayName: Statigel Workbench
+		DisplayName: Statigel Work Bench
 	}
 
 	StatigelWall: {
@@ -3010,7 +3160,7 @@ Items: {
 
 	StatigelBath: {
 		Tooltip: ""
-		DisplayName: Statigel Bath
+		DisplayName: Statigel Bathtub
 	}
 
 	StaticRefiner: {
@@ -3124,7 +3274,7 @@ Items: {
 	}
 
 	SilvaBasin: {
-		DisplayName: Silva Basin
+		DisplayName: Effulgent Manipulator
 		Tooltip: Used for special crafting
 	}
 
@@ -3140,7 +3290,7 @@ Items: {
 
 	ProfanedWorkbench: {
 		Tooltip: ""
-		DisplayName: Profaned Workbench
+		DisplayName: Profaned Work Bench
 	}
 
 	ProfanedTable: {
@@ -3260,11 +3410,11 @@ Items: {
 
 	ProfanedBath: {
 		Tooltip: ""
-		DisplayName: Profaned Bath
+		DisplayName: Profaned Bathtub
 	}
 
 	ProfanedBasin: {
-		DisplayName: Profaned Basin
+		DisplayName: Profaned Crucible
 		Tooltip: Used for special crafting
 	}
 
@@ -3275,7 +3425,7 @@ Items: {
 
 	PlaguedPlateWorkbench: {
 		Tooltip: ""
-		DisplayName: Plagued Plate Workbench
+		DisplayName: Plagued Plate Work Bench
 	}
 
 	PlaguedPlateWall: {
@@ -3385,107 +3535,107 @@ Items: {
 
 	OccultWorkBench: {
 		Tooltip: ""
-		DisplayName: Occult Work Bench
+		DisplayName: Otherworldly Work Bench
 	}
 
 	OccultTable: {
 		Tooltip: ""
-		DisplayName: Occult Table
+		DisplayName: Otherworldly Table
 	}
 
 	OccultStoneWall: {
 		Tooltip: ""
-		DisplayName: Occult Stone Wall
+		DisplayName: Otherworldly Stone Wall
 	}
 
 	OccultStone: {
 		Tooltip: ""
-		DisplayName: Occult Stone
+		DisplayName: Otherworldly Stone
 	}
 
 	OccultSofa: {
 		Tooltip: ""
-		DisplayName: Occult Sofa
+		DisplayName: Otherworldly Sofa
 	}
 
 	OccultSink: {
-		DisplayName: Occult Sink
+		DisplayName: Otherworldly Sink
 		Tooltip: Counts as a water source
 	}
 
 	OccultPlatform: {
 		Tooltip: ""
-		DisplayName: Occult Platform
+		DisplayName: Otherworldly Platform
 	}
 
 	OccultPiano: {
 		Tooltip: ""
-		DisplayName: Occult Piano
+		DisplayName: Otherworldly Piano
 	}
 
 	OccultLantern: {
 		Tooltip: ""
-		DisplayName: Occult Lantern
+		DisplayName: Otherworldly Lantern
 	}
 
 	OccultLamp: {
 		Tooltip: ""
-		DisplayName: Occult Lamp
+		DisplayName: Otherworldly Lamp
 	}
 
 	OccultDresser: {
 		Tooltip: ""
-		DisplayName: Occult Dresser
+		DisplayName: Otherworldly Dresser
 	}
 
 	OccultDoor: {
 		Tooltip: ""
-		DisplayName: Occult Door
+		DisplayName: Otherworldly Door
 	}
 
 	OccultClock: {
 		Tooltip: ""
-		DisplayName: Occult Clock
+		DisplayName: Otherworldly Clock
 	}
 
 	OccultChest: {
 		Tooltip: ""
-		DisplayName: Occult Chest
+		DisplayName: Otherworldly Chest
 	}
 
 	OccultChandelier: {
 		Tooltip: ""
-		DisplayName: Occult Chandelier
+		DisplayName: Otherworldly Chandelier
 	}
 
 	OccultChair: {
 		Tooltip: ""
-		DisplayName: Occult Chair
+		DisplayName: Otherworldly Chair
 	}
 
 	OccultCandle: {
 		Tooltip: ""
-		DisplayName: Occult Candle
+		DisplayName: Otherworldly Candle
 	}
 
 	OccultCandelabra: {
 		Tooltip: ""
-		DisplayName: Occult Candelabra
+		DisplayName: Otherworldly Candelabra
 	}
 
 	OccultBookcase: {
 		Tooltip: ""
-		DisplayName: Occult Bookcase
+		DisplayName: Otherworldly Bookcase
 	}
 
 	OccultBed: {
 		Tooltip: ""
-		DisplayName: Occult Bed
+		DisplayName: Otherworldly Bed
 	}
 
 	OccultBathtub: {
 		Tooltip: ""
-		DisplayName: Occult Bathtub
+		DisplayName: Otherworldly Bathtub
 	}
 
 	SmoothNavystoneWall: {
@@ -3544,7 +3694,7 @@ Items: {
 	}
 
 	EutrophicCrafting: {
-		DisplayName: Eutrophic Crafting
+		DisplayName: Eutrophic Shelf
 		Tooltip: Used for special crafting
 	}
 
@@ -3600,7 +3750,7 @@ Items: {
 
 	CosmiliteWorkbench: {
 		Tooltip: ""
-		DisplayName: Cosmilite Workbench
+		DisplayName: Cosmilite Work Bench
 	}
 
 	CosmiliteTable: {
@@ -3705,7 +3855,7 @@ Items: {
 
 	CosmiliteBath: {
 		Tooltip: ""
-		DisplayName: Cosmilite Bath
+		DisplayName: Cosmilite Bathtub
 	}
 
 	BotanicWorkBench: {
@@ -3825,7 +3975,7 @@ Items: {
 
 	AshenWorkbench: {
 		Tooltip: ""
-		DisplayName: Ashen Workbench
+		DisplayName: Ashen Work Bench
 	}
 
 	AshenTable: {
@@ -3860,7 +4010,7 @@ Items: {
 
 	AshenPiano: {
 		Tooltip: ""
-		DisplayName: Ashen Piano
+		DisplayName: Ashen Pipe Organ
 	}
 
 	AshenMonolith: {
@@ -3925,7 +4075,7 @@ Items: {
 
 	AshenBath: {
 		Tooltip: ""
-		DisplayName: Ashen Bath
+		DisplayName: Ashen Bathtub
 	}
 
 	AshenBasin: {
@@ -3940,7 +4090,7 @@ Items: {
 
 	AncientWorkbench: {
 		Tooltip: ""
-		DisplayName: Ancient Workbench
+		DisplayName: Ancient Work Bench
 	}
 
 	AncientTable: {
@@ -3960,7 +4110,7 @@ Items: {
 
 	AncientPiano: {
 		Tooltip: ""
-		DisplayName: Ancient Piano
+		DisplayName: Ancient Pipe Organ
 	}
 
 	AncientMonolith: {
@@ -4010,7 +4160,7 @@ Items: {
 
 	AncientBath: {
 		Tooltip: ""
-		DisplayName: Ancient Bath
+		DisplayName: Ancient Bathtub
 	}
 
 	AncientBasin: {
@@ -4040,7 +4190,7 @@ Items: {
 
 	AbyssWorkbench: {
 		Tooltip: ""
-		DisplayName: Abyss Workbench
+		DisplayName: Abyss Work Bench
 	}
 
 	AbyssTorch: {
@@ -4065,7 +4215,7 @@ Items: {
 
 	AbyssPiano: {
 		Tooltip: ""
-		DisplayName: Abyss Piano
+		DisplayName: Abyss Synth
 	}
 
 	AbyssLantern: {
@@ -4130,7 +4280,7 @@ Items: {
 
 	AbyssBath: {
 		Tooltip: ""
-		DisplayName: Abyss Bath
+		DisplayName: Abyss Bathtub
 	}
 
 	EutrophicSandWallSafe: {

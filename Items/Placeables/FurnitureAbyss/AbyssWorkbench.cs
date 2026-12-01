@@ -12,7 +12,7 @@ namespace CalamityModClassicPreTrailer.Items.Placeables.FurnitureAbyss
 
 		public override void SetDefaults()
         {
-            Item.SetNameOverride("Abyss Work Bench");
+            // Item.SetNameOverride("Abyss Work Bench");
             Item.width = 28;
 			Item.height = 14;
 			Item.maxStack = 99;

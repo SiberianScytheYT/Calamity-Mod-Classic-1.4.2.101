@@ -1186,7 +1186,7 @@ namespace CalamityModClassicPreTrailer.NPCs.Providence
 		}
 		public bool CanDrop(DropAttemptInfo info) => inHallow() && Main.expertMode;
 		public bool CanShowItemDropInUI() => Main.expertMode;
-		public string GetConditionDescription() => "While in the Hallow";
+		public string GetConditionDescription() => Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Misc.LootConditions.HallowProvi");
 	}
 	public class HellProvi : IItemDropRuleCondition
 	{ 
@@ -1200,6 +1200,6 @@ namespace CalamityModClassicPreTrailer.NPCs.Providence
 		}
 		public bool CanDrop(DropAttemptInfo info) => inHell() && Main.expertMode;
 		public bool CanShowItemDropInUI() => Main.expertMode;
-		public string GetConditionDescription() => "While in the Underworld";
+		public string GetConditionDescription() => Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Misc.LootConditions.HellProvi");
 	}
 }

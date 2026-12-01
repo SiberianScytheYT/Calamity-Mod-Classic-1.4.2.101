@@ -12,7 +12,7 @@ namespace CalamityModClassicPreTrailer.Items.Placeables.FurnitureOccult
 
 		public override void SetDefaults()
         {
-            Item.SetNameOverride("Otherworldly Clock");
+            // Item.SetNameOverride("Otherworldly Clock");
             Item.width = 28;
 			Item.height = 20;
 			Item.maxStack = 999;

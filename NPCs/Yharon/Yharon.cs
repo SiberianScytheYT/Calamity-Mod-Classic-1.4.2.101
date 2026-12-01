@@ -3051,6 +3051,6 @@ namespace CalamityModClassicPreTrailer.NPCs.Yharon
 	{
 		public bool CanDrop(DropAttemptInfo info) => CalamityWorldPreTrailer.downedBuffedMothron;
 		public bool CanShowItemDropInUI() => CalamityWorldPreTrailer.downedBuffedMothron;
-		public string GetConditionDescription() => "After defeating Mothron in the buffed Solar Eclipse";
+		public string GetConditionDescription() => Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Misc.LootConditions.DarkSunCondition");
 	}
 }

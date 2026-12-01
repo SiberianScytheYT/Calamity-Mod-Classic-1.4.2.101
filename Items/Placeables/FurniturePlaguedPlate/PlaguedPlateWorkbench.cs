@@ -12,7 +12,7 @@ namespace CalamityModClassicPreTrailer.Items.Placeables.FurniturePlaguedPlate
 
 		public override void SetDefaults()
         {
-            Item.SetNameOverride("Plagued Plate Work Bench");
+            // Item.SetNameOverride("Plagued Plate Work Bench");
             Item.width = 8;
 			Item.height = 10;
 			Item.maxStack = 999;

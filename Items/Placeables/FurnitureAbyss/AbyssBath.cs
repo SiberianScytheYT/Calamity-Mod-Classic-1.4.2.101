@@ -12,7 +12,7 @@ namespace CalamityModClassicPreTrailer.Items.Placeables.FurnitureAbyss
 
 		public override void SetDefaults()
         {
-            Item.SetNameOverride("Abyss Bathtub");
+            // Item.SetNameOverride("Abyss Bathtub");
             Item.width = 28;
 			Item.height = 20;
 			Item.maxStack = 999;

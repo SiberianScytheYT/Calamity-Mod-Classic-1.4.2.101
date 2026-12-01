@@ -21,6 +21,7 @@ using CalamityModClassicPreTrailer;
 using CalamityModClassicPreTrailer.Dusts;
 using CalamityModClassicPreTrailer.Items;
 using CalamityModClassicPreTrailer.World;
+using Humanizer;
 using Terraria.WorldBuilding;
 
 namespace CalamityModClassicPreTrailer.NPCs
@@ -8639,109 +8640,109 @@ namespace CalamityModClassicPreTrailer.NPCs
 			{
 				case NPCID.Guide:
 					if (Main.rand.Next(20) == 0 && Main.hardMode)
-						chat = "Could you be so kind as to, ah...check hell for me...? I left someone I kind of care about down there.";
+						chat = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.GuideChat.Hardmode");
 					if (Main.rand.Next(20) == 0 && CalamityWorldPreTrailer.spawnAstralMeteor)
-						chat = "I have this sudden shiver up my spine, like a meteor just fell and thousands of innocent creatures turned into monsters from the stars.";
+						chat = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.GuideChat.AstralMeteor");
 					if (Main.rand.Next(20) == 0 && NPC.downedMoonlord)
-						chat = "The dungeon seems even more restless than usual, watch out for the powerful abominations stirring up in there.";
+						chat = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.GuideChat.MoonLordDefeated");
 					if (Main.rand.Next(20) == 0 && CalamityWorldPreTrailer.downedProvidence)
-						chat = "Seems like extinguishing that butterfly caused its life to seep into the hallowed areas, try taking a peek there and see what you can find!";
+						chat = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.GuideChat.ProvidenceDefeated1");
 					if (Main.rand.Next(20) == 0 && CalamityWorldPreTrailer.downedProvidence)
-						chat = "I've heard there is a portal of antimatter absorbing everything it can see in the dungeon, try using the Rune of Kos there!";
+						chat = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.GuideChat.ProvidenceDefeated2");
 					break;
 				case NPCID.PartyGirl:
 					int fapsol = NPC.FindFirstNPC(Mod.Find<ModNPC>("FAP").Type);
 					if (Main.rand.Next(10) == 0 && fapsol != -1)
-						chat = "I have a feeling we're going to have absolutely fantastic parties with " + Main.npc[fapsol].GivenName + " around!";
+						chat = Language.GetText("Mods.CalamityModClassicPreTrailer.Vanilla.PartyGirlChat.DrunkPrincess").Format(Main.npc[fapsol].GivenName);
 					if (Main.rand.Next(5) == 0 && Main.eclipse)
-						chat = "I think my light display is turning into an accidental bug zapper. At least the monsters are enjoying it.";
+						chat = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.PartyGirlChat.Eclipse1");
 					if (Main.rand.Next(5) == 0 && Main.eclipse)
-						chat = "Ooh! I love parties where everyone wears a scary costume!";
+						chat = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.PartyGirlChat.Eclipse2");
 					break;
 				case NPCID.Wizard:
 					int permadong = NPC.FindFirstNPC(Mod.Find<ModNPC>("DILF").Type);
 					if (Main.rand.Next(10) == 0 && permadong != -1)
-						chat = "I'd let " + Main.npc[permadong].GivenName + " coldheart MY icicle.";
+						chat = Language.GetText("Mods.CalamityModClassicPreTrailer.Vanilla.WizardChat.Permafrost").Format(Main.npc[permadong].GivenName);
 					if (Main.rand.Next(10) == 0 && CalamityWorldPreTrailer.spawnAstralMeteor)
-						chat = "Space just got way too close for comfort.";
+						chat = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.WizardChat.AstralMeteor");
 					break;
 				case NPCID.Dryad:
 					if (Main.rand.Next(5) == 0 && CalamityWorldPreTrailer.buffedEclipse && Main.eclipse)
-						chat = "There's a dark solar energy emanating from the moths that appear during this time. Ah, the moths as you progress further get more powerful...hmm...what power was Yharon holding back?";
+						chat = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.Dryad.DarksunEclipse");
 					if (Main.rand.Next(10) == 0 && CalamityWorldPreTrailer.spawnAstralMeteor)
-						chat = "That starborne illness sits upon this land like a blister. Do even more vile forces of corruption exist in worlds beyond?";
+						chat = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.Dryad.AstralMeteor");
 					break;
 				case NPCID.Stylist:
 					int fapsol2 = NPC.FindFirstNPC(Mod.Find<ModNPC>("FAP").Type);
-					string worldEvil = WorldGen.crimson ? "Crimson" : "Corruption";
+					string worldEvil = Language.GetTextValue("LegacyMisc." + (WorldGen.crimson ? 102 : 101));
 					if (Main.rand.Next(15) == 0 && fapsol2 != -1)
-						chat = "Sometimes I catch " + Main.npc[fapsol2].GivenName + " sneaking up from behind me.";
+						chat = Language.GetText("Mods.CalamityModClassicPreTrailer.Vanilla.StylistChat.DrunkPrincess1").Format(Main.npc[fapsol2].GivenName);
 					if (Main.rand.Next(15) == 0 && fapsol2 != -1)
-						chat = Main.npc[fapsol2].GivenName + " is always trying to brighten my mood...even if, deep down, I know she's sad.";
+						chat = Language.GetText("Mods.CalamityModClassicPreTrailer.Vanilla.StylistChat.DrunkPrincess2").Format(Main.npc[fapsol2].GivenName);
 					if (Main.rand.Next(15) == 0 && CalamityWorldPreTrailer.spawnAstralMeteor)
-						chat = "Please don't catch space lice. Or " + worldEvil + " lice. Or just lice in general.";
+						chat = Language.GetText("Mods.CalamityModClassicPreTrailer.Vanilla.StylistChat.Hardmode").Format(worldEvil);
 					break;
 				case NPCID.GoblinTinkerer:
 					if (Main.rand.Next(10) == 0 && NPC.downedMoonlord)
-						chat = "You know...we haven't had an invasion in a while...";
+						chat = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.GoblinTinkererChat.MoonLordDefeated");
 					break;
 				case NPCID.ArmsDealer:
 					if (Main.rand.Next(5) == 0 && Main.eclipse)
-						chat = "That's the biggest moth I've ever seen for sure. You'd need one big gun to take one of those down.";
+						chat = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.ArmsDealerChat.Eclipse");
 					if (Main.rand.Next(10) == 0 && CalamityWorldPreTrailer.downedDoG)
-						chat = "Is it me or are your weapons getting bigger and bigger?";
+						chat = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.ArmsDealerChat.DoGDefeated");
 					break;
 				case NPCID.Merchant:
 					if (Main.rand.Next(5) == 0 && NPC.downedMoonlord)
-						chat = "Each night seems only more foreboding than the last. I feel unthinkable terrors are watching your every move.";
+						chat = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.MerchantChat.MoonLordDefeated");
 					if (Main.rand.Next(5) == 0 && Main.eclipse)
-						chat = "Are you daft?! Turn off those lamps!";
+						chat = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.MerchantChat.Eclipse");
 					if (Main.rand.Next(5) == 0 && Main.raining && CalamityWorldPreTrailer.sulphurTiles > 30)
-						chat = "If this acid rain keeps up, there'll be a shortage of Dirt Blocks soon enough!";
+						chat = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.MerchantChat.AcidRain");
 					break;
 				case NPCID.Mechanic:
 					int fapsol3 = NPC.FindFirstNPC(Mod.Find<ModNPC>("FAP").Type);
 					if (Main.rand.Next(5) == 0 && NPC.downedMoonlord)
-						chat = "What do you mean your traps aren't making the cut? Don't look at me!";
+						chat = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.MechanicChat.MoonLordDefeated");
 					if (Main.rand.Next(5) == 0 && Main.eclipse)
-						chat = "Um...should my nightlight be on?";
+						chat = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.MechanicChat.Eclipse");
 					if (Main.rand.Next(5) == 0 && fapsol3 != -1)
-						chat = "Well, I like " + Main.npc[fapsol3].GivenName + ", but I, ah...I have my eyes on someone else.";
+						chat = Language.GetText("Mods.CalamityModClassicPreTrailer.Vanilla.MechanicChat.DrunkPrincess").Format(Main.npc[fapsol3].GivenName);
 					break;
 				case NPCID.DD2Bartender:
 					int fapsol4 = NPC.FindFirstNPC(Mod.Find<ModNPC>("FAP").Type);
 					if (Main.rand.Next(5) == 0 && !Main.dayTime && Main.moonPhase == 0)
-						chat = "Care for a little Moonshine?";
+						chat = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.TavernkeepChat.FullMoon");
 					if (Main.rand.Next(10) == 0 && fapsol4 != -1)
-						chat = "Sheesh, " + Main.npc[fapsol4].GivenName + " is a little cruel, isn't she? I never claimed to be an expert on anything but ale!";
+						chat = Language.GetText("Mods.CalamityModClassicPreTrailer.Vanilla.TavernkeepChat.DrunkPrincess").Format(Main.npc[fapsol4].GivenName);
 					break;
 				case NPCID.Pirate:
 					if (Main.rand.Next(5) == 0 && !CalamityWorldPreTrailer.downedLeviathan)
-						chat = "Aye, I’ve heard of a mythical creature in the oceans, singing with an alluring voice. Careful when yer fishin out there.";
+						chat = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.PirateChat.PreLeviathan");
 					if (Main.rand.Next(5) == 0 && CalamityWorldPreTrailer.downedAquaticScourge)
-						chat = "I have to thank ye again for takin' care of that sea serpent. Or was that another one...";
+						chat = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.PirateChat.AquaticScourgeDefeated");
 					break;
 				case NPCID.Cyborg:
 					if (Main.rand.Next(10) == 0 && Main.raining)
-						chat = "All these moments will be lost in time. Like tears...in the rain.";
+						chat = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.CyborgChat.Rain");
 					if (Main.rand.Next(10) == 0 && NPC.downedMoonlord)
-						chat = "Always shoot for the moon! It has clearly worked before.";
+						chat = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.CyborgChat.MoonLordDefeated1");
 					if (Main.rand.Next(10) == 0 && NPC.downedMoonlord)
-						chat = "Draedon? He's...a little 'high octane' if you know what I mean.";
+						chat = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.CyborgChat.MoonLordDefeated2");
 					if (Main.rand.Next(10) == 0 && !CalamityWorldPreTrailer.downedPlaguebringer && NPC.downedGolemBoss)
-						chat = "Those oversized bugs terrorizing the jungle... Surely you of all people could shut them down!";
+						chat = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.CyborgChat.MentionPlague");
 					break;
 				case NPCID.Clothier:
 					if (Main.rand.Next(10) == 0 && NPC.downedMoonlord)
-						chat = "Who you gonna call?";
+						chat = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.ClothierChat.MoonLordDefeated1");
 					if (Main.rand.Next(10) == 0 && NPC.downedMoonlord)
-						chat = "Those screams...I’m not sure why, but I feel like a nameless fear has awoken in my heart.";
+						chat = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.ClothierChat.MoonLordDefeated2");
 					if (Main.rand.Next(10) == 0 && NPC.downedMoonlord)
-						chat = "I can faintly hear ghostly shrieks from the dungeon...and not ones I’m familiar with at all. Just what is going on in there?";
+						chat = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.ClothierChat.MoonLordDefeated3");
 					if (Main.rand.Next(10) == 0 && CalamityWorldPreTrailer.downedPolterghast)
-						chat = "Whatever that thing was, I’m glad it’s gone now.";
+						chat = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.ClothierChat.PolterghastDefeated");
 					if (Main.rand.Next(5) == 0 && NPC.AnyNPCs(NPCID.MoonLordCore))
-						chat = "Houston, we've had a problem.";
+						chat = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.ClothierChat.MoonLordPresent");
 					break;
 				case NPCID.Steampunker:
 					bool hasPortalGun = false;
@@ -8760,16 +8761,16 @@ namespace CalamityModClassicPreTrailer.NPCs
 						}
 					}
 					if (Main.rand.Next(5) == 0 && NPC.downedMoonlord)
-						chat = "Yep! I'm also considering being a space pirate now.";
+						chat = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.SteampunkerChat.MoonLordDefeated");
 					if (Main.rand.Next(5) == 0 && hasPortalGun)
-						chat = "Just what is that contraption? It makes my Teleporters look like child's play!";
+						chat = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.SteampunkerChat.PortalGun");
 					break;
 				case NPCID.DyeTrader:
 					int permadong2 = NPC.FindFirstNPC(Mod.Find<ModNPC>("DILF").Type);
 					if (Main.rand.Next(5) == 0)
-						chat = "Have you seen those gemstone creatures in the caverns? Their colors are simply breathtaking!";
+						chat = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.DyeTraderChat.Normal");
 					if (Main.rand.Next(5) == 0 && permadong2 != -1)
-						chat = "Do you think " + Main.npc[permadong2].GivenName + " knows how to 'let it go?'";
+						chat = Language.GetText("Mods.CalamityModClassicPreTrailer.Vanilla.DyeTraderChat.Normal").Format(Main.npc[permadong2].GivenName);
 					break;
 				case NPCID.TaxCollector:
 					int platinumCoins = 0;
@@ -8788,17 +8789,17 @@ namespace CalamityModClassicPreTrailer.NPCs
 						}
 					}
 					if (Main.rand.Next(5) == 0 && platinumCoins >= 100)
-						chat = "BAH! Doesn't seem like I'll ever be able to quarrel with the debts of the town again!";
+						chat = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.TaxCollectorChat.Has100Plat");
 					if (Main.rand.Next(5) == 0 && platinumCoins >= 500)
-						chat = "Where and how are you getting all of this money?";
+						chat = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.TaxCollectorChat.Has500Plat");
 					if (Main.rand.Next(5) == 0 && !CalamityWorldPreTrailer.downedBrimstoneElemental)
-						chat = "Perhaps with all that time you've got you could check those old ruins? Certainly something of value in it for you!";
+						chat = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.TaxCollectorChat.PreBrimmy");
 					if (Main.rand.Next(10) == 0 && CalamityWorldPreTrailer.downedDoG)
-						chat = "Devourer of what, you said? Devourer of Funds, if its payroll is anything to go by!";
+						chat = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.TaxCollectorChat.DoGDefeated");
 					break;
 				case NPCID.Demolitionist:
 					if (Main.rand.Next(5) == 0 && CalamityWorldPreTrailer.downedDoG)
-						chat = "God Slayer Dynamite? Boy do I like the sound of that!";
+						chat = Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Vanilla.DemolitionistChat.DoGDefeated");
 					break;
 			}
 		}
@@ -8962,8 +8963,7 @@ namespace CalamityModClassicPreTrailer.NPCs
 				{
 					shop.AddWithCustomValue(ItemID.MechanicalSkull, Item.buyPrice(0, 20, 0, 0));
 				}
-				Condition inAstral = CalamityHelper.Create("Player is in the Astral Infection", () => Main.player[Main.myPlayer].GetModPlayer<CalamityPlayerPreTrailer>().ZoneAstral && CalamityWorldPreTrailer.spawnAstralMeteor);
-				shop.AddWithCustomValue(Mod.Find<ModItem>("AstralSolution").Type, Item.buyPrice(0, 0, 5, 0), inAstral);
+				shop.AddWithCustomValue(Mod.Find<ModItem>("AstralSolution").Type, Item.buyPrice(0, 0, 5, 0), new Condition("Mods.CalamityModClassicPreTrailer.Misc.Condition.inAstral", () => Main.player[Main.myPlayer].GetModPlayer<CalamityPlayerPreTrailer>().ZoneAstral && CalamityWorldPreTrailer.spawnAstralMeteor));
 			}
 			if (shop.NpcType == NPCID.Wizard)
 			{

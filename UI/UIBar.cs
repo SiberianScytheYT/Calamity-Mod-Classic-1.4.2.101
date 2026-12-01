@@ -134,7 +134,7 @@ namespace CalamityModClassicPreTrailer.UI
 			if (backPanel.ContainsPoint(MousePosition))
 			{
 				Main.LocalPlayer.mouseInterface = true;
-				Main.instance.MouseText(Language.GetTextValue("Mods.CalamityModClassicPreTrailer.UI.Rage") + ": " + getValue() + "/" + valueMax + "", 0, 0, -1, -1, -1, -1); //only way I got this to show up consistently, otherwise it fucked up and showed up anywhere onscreen lol.
+				Main.instance.MouseText(Language.GetTextValue("Mods.CalamityModClassicPreTrailer.UI.Rage") + " " + getValue() + "/" + valueMax + "", 0, 0, -1, -1, -1, -1); //only way I got this to show up consistently, otherwise it fucked up and showed up anywhere onscreen lol.
 			}
 			if (dragging)
 			{

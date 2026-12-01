@@ -12,7 +12,7 @@ namespace CalamityModClassicPreTrailer.Items.Placeables.FurnitureAncient
 
 		public override void SetDefaults()
         {
-            Item.SetNameOverride("Ancient Bathtub");
+            // Item.SetNameOverride("Ancient Bathtub");
             Item.width = 28;
 			Item.height = 20;
 			Item.maxStack = 999;

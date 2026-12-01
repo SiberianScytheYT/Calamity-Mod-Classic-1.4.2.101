@@ -2,6 +2,7 @@
 using Terraria;
 using CalamityModClassicPreTrailer.NPCs.SlimeGod;
 using Terraria.GameContent.ItemDropRules;
+using Terraria.Localization;
 using Terraria.ModLoader;
 
 namespace CalamityModClassicPreTrailer.NPCs.NPCLootConditions.CalamityBosses;
@@ -204,7 +205,7 @@ public class DownedProvidence : IItemDropRuleCondition
 {
     public bool CanDrop(DropAttemptInfo info) => CalamityWorldPreTrailer.downedProvidence;
     public bool CanShowItemDropInUI() => true;
-    public string GetConditionDescription() =>  "After defeating Providence";
+    public string GetConditionDescription() =>  Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Misc.LootConditions.DownedProvidence");
 }
 
 public class NotDownedProvidence : IItemDropRuleCondition
