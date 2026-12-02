@@ -1,4 +1,4 @@
-﻿// Abyss Enemies
+// Abyss Enemies
 AquaticParasite: Small yet agile creatures, these creatures can leap out of the water to reach their prey.
 AquaticSeeker: A peculiar creature similar in appearance to the Aquatic Scourge. These creatures soar far across sky and ocean in search of food.
 AquaticUrchin: Brethren of their ocean counterparts, these Urchins' spines are coated with the venom that surrounds them, making them deadly on touch.
@@ -59,7 +59,7 @@ PrismTurtle: Slow swimmers that occasionally wander to the surface of their habi
 SeaFloaty: Strange creatures that hide upon sight of a predator.
 SeaMinnow: These small fish lay at the bottom of the food chain, but also make up most of the sunken sea's population; They feed on whatever scraps fall from the desert above.
 SeaSerpent: Mostly passive eels that drift along the still waters, if angered however, they prove quite the stubborn attackers!
-// Normal Uncategorized Enemies 
+// Normal Uncategorized Enemies
 AeroSlime: After feasting on Aerialite Ore, this slime has sprouted wings!
 AngryDog: he still angy
 ArmoredDigger: A mechanical worm constructed by Draedon for the purposes of extracting resources... but it's been abandoned.

@@ -210,7 +210,7 @@ namespace CalamityModClassicPreTrailer.NPCs.TownNPCs
 			while (thirdDonor == firstDonor || thirdDonor == secondDonor)
 				thirdDonor = CalamityModClassicPreTrailer.donatorList[Main.rand.Next(donorAmt)];
 
-			dialogue.Add(this.GetLocalization("DonorShoutout").Format(firstDonor, secondDonor, thirdDonor));
+			dialogue.Add(this.GetLocalization("Chat.DonorShoutout").Format(firstDonor, secondDonor, thirdDonor));
 
             return dialogue[Main.rand.Next(dialogue.Count)];
         }
