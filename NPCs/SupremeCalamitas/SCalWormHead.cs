@@ -31,14 +31,14 @@ namespace CalamityModClassicPreTrailer.NPCs.SupremeCalamitas
             NPCID.Sets.NPCBestiaryDrawModifiers value = new NPCID.Sets.NPCBestiaryDrawModifiers(0)
             {
                 Scale = 0.8f,
-                PortraitScale = new float?(0.8f),
+                PortraitScale = 0.8f,
                 CustomTexturePath = "CalamityModClassicPreTrailer/NPCs/SupremeCalamitas/SCalWorm_Bestiary",
-                PortraitPositionXOverride = new float?((float)40),
-                PortraitPositionYOverride = new float?((float)40)
+                PortraitPositionXOverride = 40f,
+                PortraitPositionYOverride = 40f
             };
-            value.Position.X = value.Position.X + 50f;
-            value.Position.Y = value.Position.Y + 35f;
-            NPCID.Sets.NPCBestiaryDrawOffset[base.Type] = value;
+            value.Position.X += 50f;
+            value.Position.Y += 35f;
+            NPCID.Sets.NPCBestiaryDrawOffset[Type] = value;
 		}
         
         public override void SetBestiary(BestiaryDatabase database, BestiaryEntry bestiaryEntry)
@@ -50,6 +50,8 @@ namespace CalamityModClassicPreTrailer.NPCs.SupremeCalamitas
             });
         }
 		
+        public override void ModifyIncomingHit(ref NPC.HitModifiers modifiers) => modifiers.SetMaxDamage(1);
+        
 		public override void SetDefaults()
 		{
 			NPC.damage = 0; //150
