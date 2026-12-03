@@ -102,13 +102,13 @@ namespace CalamityModClassicPreTrailer.NPCs.StormWeaver
             Player player = Main.player[NPC.target];
             if (player.vortexStealthActive && projectile.CountsAsClass(DamageClass.Ranged))
             {
-                projectile.damage /= 2;
+                modifiers.SourceDamage /= 2;
                 modifiers.DisableCrit();
             }
             if (((projectile.type == ProjectileID.HallowStar || projectile.type == ProjectileID.CrystalShard) && projectile.CountsAsClass(DamageClass.Ranged)) ||
                 projectile.type == Mod.Find<ModProjectile>("TerraBulletSplit").Type || projectile.type == Mod.Find<ModProjectile>("TerraArrow2").Type)
             {
-                projectile.damage /= 8;
+                modifiers.SourceDamage /= 8;
             }
         }
 

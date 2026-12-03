@@ -574,11 +574,11 @@ namespace CalamityModClassicPreTrailer.NPCs.AstrumDeus
 		{
             if (projectile.penetrate == -1 && !projectile.minion && !projectile.CountsAsClass(DamageClass.Throwing))
 			{
-				projectile.damage /= 5;
+				modifiers.SourceDamage /= 5;
 			}
 			else if (projectile.penetrate > 1)
 			{
-				projectile.damage /= projectile.penetrate;
+				modifiers.SourceDamage /= projectile.penetrate;
 			}
 		}
 		

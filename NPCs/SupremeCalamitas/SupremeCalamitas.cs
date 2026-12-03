@@ -2065,11 +2065,11 @@ namespace CalamityModClassicPreTrailer.NPCs.SupremeCalamitas
 		{
 			if (projectile.type == Mod.Find<ModProjectile>("AngryChicken").Type)
 			{
-				projectile.damage /= 2;
+				modifiers.SourceDamage /= 2;
 			}
 			if (projectile.type == Mod.Find<ModProjectile>("ApothMark").Type || projectile.type == Mod.Find<ModProjectile>("ApothJaws").Type)
 			{
-				projectile.damage /= 3;
+				modifiers.SourceDamage /= 3;
 			}
 		}
 

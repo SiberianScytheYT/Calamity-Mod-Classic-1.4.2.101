@@ -174,19 +174,19 @@ namespace CalamityModClassicPreTrailer.NPCs.StormWeaver
 		{
             if (projectile.penetrate == -1)
 			{
-				projectile.damage /= 5;
+				modifiers.SourceDamage /= 5;
 			}
 			else if (projectile.penetrate >= 4)
 			{
-				projectile.damage /= 4;
+				modifiers.SourceDamage /= 4;
 			}
 			else if (projectile.penetrate == 3)
 			{
-				projectile.damage /= 3;
+				modifiers.SourceDamage /= 3;
 			}
 			else if (projectile.penetrate == 2)
 			{
-				projectile.damage /= 2;
+				modifiers.SourceDamage /= 2;
 			}
 		}
 

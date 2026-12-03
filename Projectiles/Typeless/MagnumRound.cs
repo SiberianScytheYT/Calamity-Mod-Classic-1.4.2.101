@@ -37,7 +37,7 @@ namespace CalamityModClassicPreTrailer.Projectiles.Typeless
                 target.HitSound != SoundID.NPCHit49 && target.HitSound != SoundID.NPCHit52 && target.HitSound != SoundID.NPCHit53 &&
                 target.HitSound != SoundID.NPCHit54 && target.HitSound != null)
             {
-                Projectile.damage += target.lifeMax / 25; //400 + 80 = 480 + (100000 / 25 = 4000) = 4480, if crit = 5600 = 5.6% of boss HP
+                modifiers.SourceDamage += target.lifeMax / 25; //400 + 80 = 480 + (100000 / 25 = 4000) = 4480, if crit = 5600 = 5.6% of boss HP
             }
             if (Projectile.damage > target.lifeMax / 15 && CalamityPlayerPreTrailer.areThereAnyDamnBosses)
                 Projectile.damage = target.lifeMax / 15;

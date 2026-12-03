@@ -460,7 +460,7 @@ namespace CalamityModClassicPreTrailer.NPCs.TheDevourerofGods
 		{
 			if (projectile.type == Mod.Find<ModProjectile>("SulphuricAcidMist2").Type || projectile.type == Mod.Find<ModProjectile>("EidolicWail").Type)
 			{
-				projectile.damage /= 4;
+				modifiers.SourceDamage /= 4;
 			}
 		}
 

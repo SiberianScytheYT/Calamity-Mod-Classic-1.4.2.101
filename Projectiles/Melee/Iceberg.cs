@@ -51,7 +51,7 @@ namespace CalamityModClassicPreTrailer.Projectiles.Melee
 		public override void ModifyHitNPC(NPC target, ref NPC.HitModifiers modifiers)
 		{
 			double newDamageMult = 1.0 - ((double)Projectile.timeLeft / 300.0);
-			Projectile.damage *= (int)newDamageMult;
+			modifiers.SourceDamage *= (int)newDamageMult;
 			modifiers.Knockback *= 0f;
 			modifiers.CritDamage += 1f;
 		}

@@ -572,7 +572,7 @@ namespace CalamityModClassicPreTrailer.NPCs.AbyssNPCs
 		{
 			if ((projectile.type == ProjectileID.HallowStar || projectile.type == ProjectileID.CrystalShard) && projectile.CountsAsClass(DamageClass.Ranged))
 			{
-				projectile.damage /= 2;
+				modifiers.SourceDamage /= 2;
 			}
 		}
 
