@@ -26,6 +26,7 @@ namespace CalamityModClassicPreTrailer.Projectiles.Summon
             Projectile.friendly = true;
             Projectile.ignoreWater = true;
 			Projectile.minion = true;
+            Projectile.DamageType = DamageClass.Summon;
 			Projectile.minionSlots = 0f;
             Projectile.timeLeft = 18000;
             Projectile.penetrate = -1;
@@ -57,8 +58,6 @@ namespace CalamityModClassicPreTrailer.Projectiles.Summon
         	dust--;
         	if (dust >= 0)
         	{
-				Projectile.GetGlobalProjectile<CalamityGlobalProjectile>().spawnedPlayerMinionDamageValue = Main.player[Projectile.owner].GetDamage(DamageClass.Summon).Additive;
-				Projectile.GetGlobalProjectile<CalamityGlobalProjectile>().spawnedPlayerMinionProjectileDamageValue = Projectile.damage;
 				int num501 = 50;
 				for (int num502 = 0; num502 < num501; num502++) 
 				{
@@ -67,13 +66,6 @@ namespace CalamityModClassicPreTrailer.Projectiles.Summon
 					Main.dust[num503].scale *= 1.15f;
 				}
         	}
-			if (Main.player[Projectile.owner].GetDamage(DamageClass.Summon).Additive != Projectile.GetGlobalProjectile<CalamityGlobalProjectile>().spawnedPlayerMinionDamageValue)
-			{
-				int damage2 = (int)(((float)Projectile.GetGlobalProjectile<CalamityGlobalProjectile>().spawnedPlayerMinionProjectileDamageValue /
-					Projectile.GetGlobalProjectile<CalamityGlobalProjectile>().spawnedPlayerMinionDamageValue) *
-					Main.player[Projectile.owner].GetDamage(DamageClass.Summon).Additive);
-				Projectile.damage = damage2;
-			}
 			float num395 = (float)Main.mouseTextColor / 200f - 0.35f;
 			num395 *= 0.2f;
 			Projectile.scale = num395 + 0.95f;

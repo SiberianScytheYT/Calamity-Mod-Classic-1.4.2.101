@@ -44,10 +44,6 @@ namespace CalamityModClassicPreTrailer.Projectiles
 
 		public bool forceRogue = false;
 
-		public float spawnedPlayerMinionDamageValue = 1f;
-
-		public int spawnedPlayerMinionProjectileDamageValue = 0;
-
 		private int counter = 0;
 
 		private int counter2 = 0;
@@ -112,25 +108,6 @@ namespace CalamityModClassicPreTrailer.Projectiles
 				if (CalamityModClassicPreTrailer.eventProjectileBuffList.Contains(projectile.type))
 					projectile.damage = defDamage + 120;
 			}
-
-			if (projectile.ModProjectile != null && projectile.ModProjectile.Mod.Name.Equals("CalamityModClassicPreTrailer"))
-				goto SKIP_CALAMITY;
-
-			if ((projectile.minion || projectile.sentry) && !ProjectileID.Sets.StardustDragon[projectile.type]) //For all other mods and vanilla, exclude dragon due to bugs
-			{
-				if (setDamageValues)
-				{
-					spawnedPlayerMinionDamageValue = Main.player[projectile.owner].GetDamage(DamageClass.Summon).Additive;
-					spawnedPlayerMinionProjectileDamageValue = projectile.damage;
-					setDamageValues = false;
-				}
-				if (Main.player[projectile.owner].GetDamage(DamageClass.Summon).Additive != spawnedPlayerMinionDamageValue)
-				{
-					int damage2 = (int)(((float)spawnedPlayerMinionProjectileDamageValue / spawnedPlayerMinionDamageValue) * Main.player[projectile.owner].GetDamage(DamageClass.Summon).Additive);
-					projectile.damage = damage2;
-				}
-			}
-			SKIP_CALAMITY:
 
 			if (forceMelee)
 			{

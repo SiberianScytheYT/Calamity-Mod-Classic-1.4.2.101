@@ -28,6 +28,7 @@ namespace CalamityModClassicPreTrailer.Projectiles.Patreon
             Projectile.friendly = true;
 			Projectile.minionSlots = 0f;
 			Projectile.minion = true;
+            Projectile.DamageType = DamageClass.Summon;
             Projectile.penetrate = -1;
 			Projectile.timeLeft = 18000;
             Projectile.timeLeft *= 5;

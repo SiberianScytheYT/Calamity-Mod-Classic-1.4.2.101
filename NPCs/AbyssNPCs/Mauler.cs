@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 using CalamityModClassicPreTrailer.BiomeManagers;
-using CalamityModClassicPreTrailer.NPCs.NPCLootConditions.CalamityBosses;
+using CalamityModClassicPreTrailer.NPCs.LootConditions.CalamityBosses;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 using Terraria;

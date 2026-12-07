@@ -2,7 +2,7 @@
 using Terraria.GameContent.ItemDropRules;
 using Terraria.ID;
 
-namespace CalamityModClassicPreTrailer.NPCs.NPCLootConditions;
+namespace CalamityModClassicPreTrailer.NPCs.LootConditions;
 
 public class CelestialPillarsNotPresent : IItemDropRuleCondition
 {
@@ -146,30 +146,7 @@ public class NotDownedTwins : IItemDropRuleCondition
 
 public class OneTwinPresent : IItemDropRuleCondition
 {
-    public static NPC npc;
-    public OneTwinPresent(NPC _npc)
-    {
-        npc = _npc;
-    }
-    
-    public bool CanDrop(DropAttemptInfo info)
-    {
-        int num64 = NPCID.Retinazer;
-        if (npc.type == NPCID.Retinazer)
-            num64 = NPCID.Spazmatism;
-        if (!NPC.AnyNPCs(num64))
-            return true;
-        return false;
-    }
-
-    public bool CanShowItemDropInUI()
-    {
-        int num64 = NPCID.Retinazer;
-        if (npc.type == NPCID.Retinazer)
-            num64 = NPCID.Spazmatism;
-        if (!NPC.AnyNPCs(num64))
-            return true;
-        return false;
-    }
+    public bool CanDrop(DropAttemptInfo info) => NPC.CountNPCS(NPCID.Retinazer) + NPC.CountNPCS(NPCID.Spazmatism) <= 1;
+    public bool CanShowItemDropInUI() => true;
     public string GetConditionDescription() => null;
 }

@@ -10,7 +10,7 @@ using Terraria.ID;
 using Terraria.ModLoader;
 using CalamityModClassicPreTrailer.Projectiles;
 using CalamityModClassicPreTrailer.NPCs;
-using CalamityModClassicPreTrailer.NPCs.NPCLootConditions.CalamityBosses;
+using CalamityModClassicPreTrailer.NPCs.LootConditions.CalamityBosses;
 using Terraria.GameContent.Bestiary;
 using Terraria.GameContent.ItemDropRules;
 

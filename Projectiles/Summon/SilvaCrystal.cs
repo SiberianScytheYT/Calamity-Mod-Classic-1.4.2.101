@@ -26,6 +26,7 @@ namespace CalamityModClassicPreTrailer.Projectiles.Summon
             Projectile.height = 32;
             Projectile.ignoreWater = true;
 			Projectile.minion = true;
+            Projectile.DamageType = DamageClass.Summon;
 			Projectile.minionSlots = 0f;
             Projectile.timeLeft = 18000;
             Projectile.alpha = 255;
@@ -36,19 +37,6 @@ namespace CalamityModClassicPreTrailer.Projectiles.Summon
 
         public override void AI()
         {
-			if (Projectile.localAI[1] == 0f)
-			{
-				Projectile.GetGlobalProjectile<CalamityGlobalProjectile>().spawnedPlayerMinionDamageValue = Main.player[Projectile.owner].GetDamage(DamageClass.Summon).Additive;
-				Projectile.GetGlobalProjectile<CalamityGlobalProjectile>().spawnedPlayerMinionProjectileDamageValue = Projectile.damage;
-				Projectile.localAI[1] += 1f;
-			}
-			if (Main.player[Projectile.owner].GetDamage(DamageClass.Summon).Additive != Projectile.GetGlobalProjectile<CalamityGlobalProjectile>().spawnedPlayerMinionDamageValue)
-			{
-				int damage2 = (int)(((float)Projectile.GetGlobalProjectile<CalamityGlobalProjectile>().spawnedPlayerMinionProjectileDamageValue /
-					Projectile.GetGlobalProjectile<CalamityGlobalProjectile>().spawnedPlayerMinionDamageValue) *
-					Main.player[Projectile.owner].GetDamage(DamageClass.Summon).Additive);
-				Projectile.damage = damage2;
-			}
 			bool flag64 = Projectile.type == Mod.Find<ModProjectile>("SilvaCrystal").Type;
             Player player = Main.player[Projectile.owner];
             CalamityPlayerPreTrailer modPlayer = player.GetModPlayer<CalamityPlayerPreTrailer>();

@@ -31,6 +31,7 @@ namespace CalamityModClassicPreTrailer.Projectiles.Summon
             Projectile.penetrate = -1;
             Projectile.timeLeft *= 5;
             Projectile.minion = true;
+            Projectile.DamageType = DamageClass.Summon;
             Projectile.tileCollide = false;
             Projectile.usesLocalNPCImmunity = true;
 			Projectile.localNPCHitCooldown = 20;
@@ -40,8 +41,6 @@ namespace CalamityModClassicPreTrailer.Projectiles.Summon
         {
             if (Projectile.localAI[1] == 0f)
             {
-				Projectile.GetGlobalProjectile<CalamityGlobalProjectile>().spawnedPlayerMinionDamageValue = Main.player[Projectile.owner].GetDamage(DamageClass.Summon).Additive;
-				Projectile.GetGlobalProjectile<CalamityGlobalProjectile>().spawnedPlayerMinionProjectileDamageValue = Projectile.damage;
 				int num226 = 36;
                 for (int num227 = 0; num227 < num226; num227++)
                 {
@@ -55,13 +54,6 @@ namespace CalamityModClassicPreTrailer.Projectiles.Summon
                 }
                 Projectile.localAI[1] += 1f;
             }
-			if (Main.player[Projectile.owner].GetDamage(DamageClass.Summon).Additive != Projectile.GetGlobalProjectile<CalamityGlobalProjectile>().spawnedPlayerMinionDamageValue)
-			{
-				int damage2 = (int)(((float)Projectile.GetGlobalProjectile<CalamityGlobalProjectile>().spawnedPlayerMinionProjectileDamageValue /
-					Projectile.GetGlobalProjectile<CalamityGlobalProjectile>().spawnedPlayerMinionDamageValue) *
-					Main.player[Projectile.owner].GetDamage(DamageClass.Summon).Additive);
-				Projectile.damage = damage2;
-			}
 			bool flag64 = Projectile.type == Mod.Find<ModProjectile>("Sandnado").Type;
             Player player = Main.player[Projectile.owner];
             CalamityPlayerPreTrailer modPlayer = player.GetModPlayer<CalamityPlayerPreTrailer>();

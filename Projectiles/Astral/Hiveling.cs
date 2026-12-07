@@ -23,6 +23,7 @@ namespace CalamityModClassicPreTrailer.Projectiles.Astral
             Projectile.height = 24;
             Projectile.friendly = true;
             Projectile.minion = true;
+            Projectile.DamageType = DamageClass.Summon;
 			Projectile.tileCollide = false;
             Projectile.penetrate = 1;
             Projectile.timeLeft = 300;

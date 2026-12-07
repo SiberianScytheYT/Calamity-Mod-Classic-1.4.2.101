@@ -154,11 +154,11 @@ namespace CalamityModClassicPreTrailer.NPCs.AstrumDeus
         {
 			if (projectile.type == Mod.Find<ModProjectile>("TerraFireGreen").Type || projectile.type == Mod.Find<ModProjectile>("AtlantisSpear").Type || projectile.type == Mod.Find<ModProjectile>("AtlantisSpear2").Type)
 			{
-				projectile.damage = (int)((double)projectile.damage * 0.66);
+				modifiers.SourceDamage *= 0.66f;
 			}
             if ((double)NPC.life <= (double)NPC.lifeMax * 0.33)
             {
-	            projectile.damage = (int)((double)projectile.damage * 0.33);
+	            modifiers.SourceDamage *= 0.33f;
             }
             else
             {

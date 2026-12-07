@@ -30,6 +30,7 @@ namespace CalamityModClassicPreTrailer.Projectiles.Shrines
 			Projectile.tileCollide = false;
 			Projectile.timeLeft *= 5;
 			Projectile.minion = true;
+            Projectile.DamageType = DamageClass.Summon;
 			Projectile.usesLocalNPCImmunity = true;
 			Projectile.localNPCHitCooldown = 10;
 		}
@@ -38,8 +39,6 @@ namespace CalamityModClassicPreTrailer.Projectiles.Shrines
 		{
 			if (dust > 0)
 			{
-				Projectile.GetGlobalProjectile<CalamityGlobalProjectile>().spawnedPlayerMinionDamageValue = Main.player[Projectile.owner].GetDamage(DamageClass.Summon).Additive;
-				Projectile.GetGlobalProjectile<CalamityGlobalProjectile>().spawnedPlayerMinionProjectileDamageValue = Projectile.damage;
 				int num226 = 36;
 				for (int num227 = 0; num227 < num226; num227++)
 				{
@@ -51,13 +50,6 @@ namespace CalamityModClassicPreTrailer.Projectiles.Shrines
 					Main.dust[num228].velocity = vector7;
 				}
 				dust--;
-			}
-			if (Main.player[Projectile.owner].GetDamage(DamageClass.Summon).Additive != Projectile.GetGlobalProjectile<CalamityGlobalProjectile>().spawnedPlayerMinionDamageValue)
-			{
-				int damage2 = (int)(((float)Projectile.GetGlobalProjectile<CalamityGlobalProjectile>().spawnedPlayerMinionProjectileDamageValue /
-					Projectile.GetGlobalProjectile<CalamityGlobalProjectile>().spawnedPlayerMinionDamageValue) *
-					Main.player[Projectile.owner].GetDamage(DamageClass.Summon).Additive);
-				Projectile.damage = damage2;
 			}
 			if (Projectile.localAI[0] == 0f)
 			{

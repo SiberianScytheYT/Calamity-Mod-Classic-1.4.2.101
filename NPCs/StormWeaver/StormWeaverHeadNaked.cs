@@ -11,7 +11,7 @@ using CalamityModClassicPreTrailer.Projectiles;
 using Terraria.GameContent.Generation;
 using CalamityModClassicPreTrailer.Tiles;
 using CalamityModClassicPreTrailer;
-using CalamityModClassicPreTrailer.NPCs.NPCLootConditions.CalamityBosses;
+using CalamityModClassicPreTrailer.NPCs.LootConditions.CalamityBosses;
 using Terraria.GameContent.ItemDropRules;
 using Terraria.WorldBuilding;
 

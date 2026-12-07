@@ -5,7 +5,7 @@ using Terraria.GameContent.ItemDropRules;
 using Terraria.Localization;
 using Terraria.ModLoader;
 
-namespace CalamityModClassicPreTrailer.NPCs.NPCLootConditions.CalamityBosses;
+namespace CalamityModClassicPreTrailer.NPCs.LootConditions.CalamityBosses;
 
 public class BuffedEclipseActive : IItemDropRuleCondition
 {
@@ -16,14 +16,8 @@ public class BuffedEclipseActive : IItemDropRuleCondition
 
 public class CanGetPurifiedJam : IItemDropRuleCondition
 {
-    public static NPC npc;
-    public CanGetPurifiedJam(NPC _npc)
-    {
-        npc = _npc;
-    }
-    
-    public bool CanDrop(DropAttemptInfo info) => !Main.player[(int)Player.FindClosest(npc.position, npc.width, npc.height)].GetModPlayer<CalamityPlayerPreTrailer>().revJamDrop;
-    public bool CanShowItemDropInUI() => !Main.player[(int)Player.FindClosest(npc.position, npc.width, npc.height)].GetModPlayer<CalamityPlayerPreTrailer>().revJamDrop;
+    public bool CanDrop(DropAttemptInfo info) => !Main.player[(int)Player.FindClosest(info.npc.position, info.npc.width, info.npc.height)].GetModPlayer<CalamityPlayerPreTrailer>().revJamDrop;
+    public bool CanShowItemDropInUI() => true;
     public string GetConditionDescription() => null;
 }
 
@@ -252,56 +246,38 @@ public class NotInDoGSentinelPhase : IItemDropRuleCondition
 
 public class SpecialSCalItem : IItemDropRuleCondition
 {
-    public bool CanDrop(DropAttemptInfo info) => Main.LocalPlayer.GetModPlayer<CalamityPlayerPreTrailer>().sCalDeathCount == 3;
+    public bool CanDrop(DropAttemptInfo info) => info.player.GetModPlayer<CalamityPlayerPreTrailer>().sCalDeathCount == 3;
     public bool CanShowItemDropInUI() => Main.LocalPlayer.GetModPlayer<CalamityPlayerPreTrailer>().sCalDeathCount == 3;
     public string GetConditionDescription() => null;
 }
 
 public class LeviOrSiren : IItemDropRuleCondition
 {
-    public static NPC npc;
-    private static int bossType;
-    public LeviOrSiren(NPC _npc)
-    {
-        npc = _npc;
-        bossType = npc.type == ModContent.NPCType<Siren>() ? ModContent.NPCType<Leviathan.Leviathan>() : ModContent.NPCType<Siren>();
-    }
+    public bool CanDrop(DropAttemptInfo info) => NPC.CountNPCS(ModContent.NPCType<Siren>()) + NPC.CountNPCS(ModContent.NPCType<Leviathan.Leviathan>()) <= 1;
     
-    public bool CanDrop(DropAttemptInfo info) => !NPC.AnyNPCs(bossType);
-    
-    public bool CanShowItemDropInUI() => !NPC.AnyNPCs(bossType);
-    
+    public bool CanShowItemDropInUI() => true;
     public string GetConditionDescription() => null;
 }
 
 #region SpecialSlimeGodDropRules
 public class CorePresent : IItemDropRuleCondition
 {
-    private NPC npc;
-    public CorePresent(NPC _npc) { npc = _npc; }
-
-    public bool CanDrop(DropAttemptInfo info) => npc.type == ModContent.NPCType<SlimeGodCore>() && !NPC.AnyNPCs(ModContent.NPCType<SlimeGodSplit>()) && !NPC.AnyNPCs(ModContent.NPCType<SlimeGodRunSplit>()) && !NPC.AnyNPCs(ModContent.NPCType<SlimeGod.SlimeGod>()) && !NPC.AnyNPCs(ModContent.NPCType<SlimeGodRun>());
-    public bool CanShowItemDropInUI() => npc.type == ModContent.NPCType<SlimeGodCore>() && !NPC.AnyNPCs(ModContent.NPCType<SlimeGodSplit>()) && !NPC.AnyNPCs(ModContent.NPCType<SlimeGodRunSplit>()) && !NPC.AnyNPCs(ModContent.NPCType<SlimeGod.SlimeGod>()) && !NPC.AnyNPCs(ModContent.NPCType<SlimeGodRun>());
+    public bool CanDrop(DropAttemptInfo info) => info.npc.type == ModContent.NPCType<SlimeGodCore>() && !NPC.AnyNPCs(ModContent.NPCType<SlimeGodSplit>()) && !NPC.AnyNPCs(ModContent.NPCType<SlimeGodRunSplit>()) && !NPC.AnyNPCs(ModContent.NPCType<SlimeGod.SlimeGod>()) && !NPC.AnyNPCs(ModContent.NPCType<SlimeGodRun>());
+    public bool CanShowItemDropInUI() => true;
     public string GetConditionDescription() => null;
 }
 
 public class EbonianPresent : IItemDropRuleCondition
 {
-    private NPC npc;
-    public EbonianPresent(NPC _npc) { npc = _npc; }
-
-    public bool CanDrop(DropAttemptInfo info) => npc.type == ModContent.NPCType<SlimeGodSplit>() && !NPC.AnyNPCs(ModContent.NPCType<SlimeGodCore>()) && !NPC.AnyNPCs(ModContent.NPCType<SlimeGodRunSplit>()) && NPC.CountNPCS(ModContent.NPCType<SlimeGodSplit>()) < 2 && !NPC.AnyNPCs(ModContent.NPCType<SlimeGodRun>());
-    public bool CanShowItemDropInUI() => npc.type == ModContent.NPCType<SlimeGodSplit>() && !NPC.AnyNPCs(ModContent.NPCType<SlimeGodCore>()) && !NPC.AnyNPCs(ModContent.NPCType<SlimeGodRunSplit>()) && NPC.CountNPCS(ModContent.NPCType<SlimeGodSplit>()) < 2 && !NPC.AnyNPCs(ModContent.NPCType<SlimeGodRun>());
+    public bool CanDrop(DropAttemptInfo info) => info.npc.type == ModContent.NPCType<SlimeGodSplit>() && !NPC.AnyNPCs(ModContent.NPCType<SlimeGodCore>()) && !NPC.AnyNPCs(ModContent.NPCType<SlimeGodRunSplit>()) && NPC.CountNPCS(ModContent.NPCType<SlimeGodSplit>()) < 2 && !NPC.AnyNPCs(ModContent.NPCType<SlimeGodRun>());
+    public bool CanShowItemDropInUI() => true;
     public string GetConditionDescription() => null;
 }
 
 public class CrimulanPresent : IItemDropRuleCondition
 {
-    private NPC npc;
-    public CrimulanPresent(NPC _npc) { npc = _npc; }
-
-    public bool CanDrop(DropAttemptInfo info) => npc.type == ModContent.NPCType<SlimeGodRunSplit>() && !NPC.AnyNPCs(ModContent.NPCType<SlimeGodCore>()) && !NPC.AnyNPCs(ModContent.NPCType<SlimeGodSplit>()) && NPC.CountNPCS(ModContent.NPCType<SlimeGodRunSplit>()) < 2 && !NPC.AnyNPCs(ModContent.NPCType<SlimeGod.SlimeGod>());
-    public bool CanShowItemDropInUI() => npc.type == ModContent.NPCType<SlimeGodRunSplit>() && !NPC.AnyNPCs(ModContent.NPCType<SlimeGodCore>()) && !NPC.AnyNPCs(ModContent.NPCType<SlimeGodSplit>()) && NPC.CountNPCS(ModContent.NPCType<SlimeGodRunSplit>()) < 2 && !NPC.AnyNPCs(ModContent.NPCType<SlimeGod.SlimeGod>());
+    public bool CanDrop(DropAttemptInfo info) => info.npc.type == ModContent.NPCType<SlimeGodRunSplit>() && !NPC.AnyNPCs(ModContent.NPCType<SlimeGodCore>()) && !NPC.AnyNPCs(ModContent.NPCType<SlimeGodSplit>()) && NPC.CountNPCS(ModContent.NPCType<SlimeGodRunSplit>()) < 2 && !NPC.AnyNPCs(ModContent.NPCType<SlimeGod.SlimeGod>());
+    public bool CanShowItemDropInUI() => true;
     public string GetConditionDescription() => null;
 }
 #endregion

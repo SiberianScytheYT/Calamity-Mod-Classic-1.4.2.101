@@ -33,6 +33,7 @@ namespace CalamityModClassicPreTrailer.Projectiles.Amidias
 			Projectile.penetrate = -1;
 			Projectile.timeLeft *= 5;
 			Projectile.minion = true;
+            Projectile.DamageType = DamageClass.Summon;
 			Projectile.usesLocalNPCImmunity = true;
 			Projectile.localNPCHitCooldown = 10;
 		}
@@ -55,8 +56,6 @@ namespace CalamityModClassicPreTrailer.Projectiles.Amidias
 			}*/
 			if (spawnDust)
 			{
-				Projectile.GetGlobalProjectile<CalamityGlobalProjectile>().spawnedPlayerMinionDamageValue = Main.player[Projectile.owner].GetDamage(DamageClass.Summon).Additive;
-				Projectile.GetGlobalProjectile<CalamityGlobalProjectile>().spawnedPlayerMinionProjectileDamageValue = Projectile.damage;
 				int num501 = 20;
 				for (int num502 = 0; num502 < num501; num502++)
 				{
@@ -65,13 +64,6 @@ namespace CalamityModClassicPreTrailer.Projectiles.Amidias
 					Main.dust[num503].scale *= 1.15f;
 				}
 				spawnDust = false;
-			}
-			if (Main.player[Projectile.owner].GetDamage(DamageClass.Summon).Additive != Projectile.GetGlobalProjectile<CalamityGlobalProjectile>().spawnedPlayerMinionDamageValue)
-			{
-				int damage2 = (int)(((float)Projectile.GetGlobalProjectile<CalamityGlobalProjectile>().spawnedPlayerMinionProjectileDamageValue /
-					Projectile.GetGlobalProjectile<CalamityGlobalProjectile>().spawnedPlayerMinionDamageValue) *
-					Main.player[Projectile.owner].GetDamage(DamageClass.Summon).Additive);
-				Projectile.damage = damage2;
 			}
 			bool flag64 = Projectile.type == Mod.Find<ModProjectile>("HermitCrab").Type;
 			Player player = Main.player[Projectile.owner];

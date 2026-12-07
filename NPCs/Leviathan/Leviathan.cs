@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.IO;
 using CalamityModClassicPreTrailer.Items.Leviathan;
-using CalamityModClassicPreTrailer.NPCs.NPCLootConditions.MiscConditions;
+using CalamityModClassicPreTrailer.NPCs.LootConditions.MiscConditions;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 using Terraria;
@@ -627,7 +627,6 @@ namespace CalamityModClassicPreTrailer.NPCs.Leviathan
 					1,
 					5, 5)));
 			noSiren.OnSuccess(ItemDropRule.BossBag(ModContent.ItemType<LeviathanBag>()));
-			noSiren.OnSuccess(new CommonDrop(Mod.Find<ModItem>("LeviathanTrophy").Type, 10));
 			noSiren.OnSuccess(ItemDropRule.ByCondition(new Conditions.NotExpert(), Mod.Find<ModItem>("EnchantedPearl").Type, 10)); //done
 			noSiren.OnSuccess(ItemDropRule.ByCondition(new Conditions.NotExpert(), ItemID.HotlineFishingHook, 10));
 			noSiren.OnSuccess(ItemDropRule.ByCondition(new Conditions.NotExpert(), ItemID.BottomlessBucket, 10));

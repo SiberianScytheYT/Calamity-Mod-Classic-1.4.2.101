@@ -2,8 +2,8 @@
 using System.Collections.Generic;
 using System.IO;
 using CalamityModClassicPreTrailer.Items.SlimeGod;
-using CalamityModClassicPreTrailer.NPCs.NPCLootConditions.CalamityBosses;
-using CalamityModClassicPreTrailer.NPCs.NPCLootConditions.MiscConditions;
+using CalamityModClassicPreTrailer.NPCs.LootConditions.CalamityBosses;
+using CalamityModClassicPreTrailer.NPCs.LootConditions.MiscConditions;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 using Terraria;
@@ -72,7 +72,7 @@ namespace CalamityModClassicPreTrailer.NPCs.SlimeGod
 		
 		public override void ModifyNPCLoot(NPCLoot npcLoot)
 		{
-			LeadingConditionRule corePresent = new LeadingConditionRule(new CorePresent(NPC));
+			LeadingConditionRule corePresent = new LeadingConditionRule(new CorePresent());
 			corePresent.OnSuccess(ItemDropRule.ByCondition(new ArmageddonDropRuleCondition(),
 				ModContent.ItemType<SlimeGodBag>(),
 				1,

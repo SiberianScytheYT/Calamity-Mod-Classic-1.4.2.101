@@ -24,6 +24,7 @@ namespace CalamityModClassicPreTrailer.Projectiles.Summon
             Projectile.friendly = true;
             Projectile.tileCollide = false;
             Projectile.minion = true;
+            Projectile.DamageType = DamageClass.Summon;
             Projectile.penetrate = NPC.downedMoonlord ? -1 : 3;
             Projectile.timeLeft = 1200;
             Projectile.usesLocalNPCImmunity = true;

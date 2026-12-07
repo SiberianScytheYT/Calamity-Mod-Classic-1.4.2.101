@@ -9,8 +9,7 @@ using CalamityModClassicPreTrailer.Items.Placeables;
 using CalamityModClassicPreTrailer.Items.Weapons.RareVariants;
 using CalamityModClassicPreTrailer.Items.Weapons.Yharon;
 using CalamityModClassicPreTrailer.Items.Yharon;
-using CalamityModClassicPreTrailer.NPCs.NPCLootConditions.CalamityBosses;
-using CalamityModClassicPreTrailer.NPCs.NPCLootConditions.MiscConditions;
+using CalamityModClassicPreTrailer.NPCs.LootConditions.MiscConditions;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 using Terraria;
@@ -3049,7 +3048,7 @@ namespace CalamityModClassicPreTrailer.NPCs.Yharon
 	
 	public class DarkSunCondition : IItemDropRuleCondition
 	{
-		public bool CanDrop(DropAttemptInfo info) => CalamityWorldPreTrailer.downedBuffedMothron;
+		public bool CanDrop(DropAttemptInfo info) => info.npc.localAI[2] == 1f;
 		public bool CanShowItemDropInUI() => CalamityWorldPreTrailer.downedBuffedMothron;
 		public string GetConditionDescription() => Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Misc.LootConditions.DarkSunCondition");
 	}

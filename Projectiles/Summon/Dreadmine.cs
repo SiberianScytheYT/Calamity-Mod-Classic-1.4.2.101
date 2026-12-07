@@ -24,8 +24,7 @@ namespace CalamityModClassicPreTrailer.Projectiles.Summon
             Projectile.penetrate = 1;
             Projectile.tileCollide = false;
             Projectile.ignoreWater = true;
-            Projectile.minion = true;
-            Projectile.minionSlots = 0f;
+            Projectile.DamageType = DamageClass.Summon;
             Projectile.timeLeft = 3600;
         }
 

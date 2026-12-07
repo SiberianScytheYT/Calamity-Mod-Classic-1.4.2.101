@@ -32,6 +32,7 @@ namespace CalamityModClassicPreTrailer.Projectiles.Summon
             Projectile.tileCollide = false;
             Projectile.timeLeft *= 5;
             Projectile.minion = true;
+            Projectile.DamageType = DamageClass.Summon;
             AIType = 388;
         }
         
@@ -39,8 +40,6 @@ namespace CalamityModClassicPreTrailer.Projectiles.Summon
         {
         	if (dust == 0f)
         	{
-				Projectile.GetGlobalProjectile<CalamityGlobalProjectile>().spawnedPlayerMinionDamageValue = Main.player[Projectile.owner].GetDamage(DamageClass.Summon).Additive;
-				Projectile.GetGlobalProjectile<CalamityGlobalProjectile>().spawnedPlayerMinionProjectileDamageValue = Projectile.damage;
 				int num226 = 36;
 				for (int num227 = 0; num227 < num226; num227++)
 				{
@@ -54,13 +53,6 @@ namespace CalamityModClassicPreTrailer.Projectiles.Summon
 				}
 				dust += 1f;
         	}
-			if (Main.player[Projectile.owner].GetDamage(DamageClass.Summon).Additive != Projectile.GetGlobalProjectile<CalamityGlobalProjectile>().spawnedPlayerMinionDamageValue)
-			{
-				int damage2 = (int)(((float)Projectile.GetGlobalProjectile<CalamityGlobalProjectile>().spawnedPlayerMinionProjectileDamageValue /
-					Projectile.GetGlobalProjectile<CalamityGlobalProjectile>().spawnedPlayerMinionDamageValue) *
-					Main.player[Projectile.owner].GetDamage(DamageClass.Summon).Additive);
-				Projectile.damage = damage2;
-			}
 			Projectile.rotation += Projectile.velocity.X * 0.04f;
         	bool flag64 = Projectile.type == Mod.Find<ModProjectile>("AquaticStar").Type;
 			Player player = Main.player[Projectile.owner];

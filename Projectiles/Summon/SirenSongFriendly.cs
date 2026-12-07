@@ -21,6 +21,7 @@ namespace CalamityModClassicPreTrailer.Projectiles.Summon
             Projectile.height = 26;
             Projectile.friendly = true;
             Projectile.minion = true;
+            Projectile.DamageType = DamageClass.Summon;
             Projectile.minionSlots = 0f;
             Projectile.penetrate = 1;
             Projectile.timeLeft = 600;

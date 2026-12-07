@@ -31,9 +31,9 @@ using CalamityModClassicPreTrailer.Items.SlimeGod;
 using CalamityModClassicPreTrailer.Items.TheDevourerofGods;
 using CalamityModClassicPreTrailer.Items.Weapons;
 using CalamityModClassicPreTrailer.Items.Weapons.RareVariants;
-using CalamityModClassicPreTrailer.NPCs.NPCLootConditions;
-using CalamityModClassicPreTrailer.NPCs.NPCLootConditions.CalamityBosses;
-using CalamityModClassicPreTrailer.NPCs.NPCLootConditions.MiscConditions;
+using CalamityModClassicPreTrailer.NPCs.LootConditions;
+using CalamityModClassicPreTrailer.NPCs.LootConditions.CalamityBosses;
+using CalamityModClassicPreTrailer.NPCs.LootConditions.MiscConditions;
 using CalamityModClassicPreTrailer.NPCs.Yharon;
 using CalamityModClassicPreTrailer.World;
 using Terraria.GameContent.ItemDropRules;
@@ -1764,7 +1764,7 @@ namespace CalamityModClassicPreTrailer.NPCs
 				}
 				else if (npc.type == NPCID.Retinazer || npc.type == NPCID.Spazmatism)
 				{
-					LeadingConditionRule oneTwin = new LeadingConditionRule(new OneTwinPresent(npc));
+					LeadingConditionRule oneTwin = new LeadingConditionRule(new OneTwinPresent());
 					oneTwin.OnSuccess(ItemDropRule.ByCondition(new ArmageddonDropRuleCondition(), ItemID.TwinsBossBag, 1, dropAmt, dropAmt));
 					npcLoot.Add(oneTwin);
 				}
@@ -2356,8 +2356,8 @@ namespace CalamityModClassicPreTrailer.NPCs
 				if (npc.type == Mod.Find<ModNPC>("SlimeGodCore").Type)
 				{
 					LeadingConditionRule revActive = new LeadingConditionRule(new RevCondition());
-					LeadingConditionRule purifiedJam = new LeadingConditionRule(new CanGetPurifiedJam(npc));
-					LeadingConditionRule corePresent = new LeadingConditionRule(new CorePresent(npc));
+					LeadingConditionRule purifiedJam = new LeadingConditionRule(new CanGetPurifiedJam());
+					LeadingConditionRule corePresent = new LeadingConditionRule(new CorePresent());
 					LeadingConditionRule notDownedSlimeGod = new LeadingConditionRule(new NotDownedSlimeGod());
 					corePresent.OnSuccess(revActive).OnSuccess(purifiedJam).OnSuccess(notDownedSlimeGod).OnSuccess(new PerPlayerDropRule(Mod.Find<ModItem>("PurifiedJam").Type, 1, 6, 9)); 
 					corePresent.OnSuccess(ItemDropRule.ByCondition(new NotDownedSlimeGod(), Mod.Find<ModItem>("MagnumRounds").Type, 1, 3, 3));
@@ -2384,8 +2384,8 @@ namespace CalamityModClassicPreTrailer.NPCs
 				else if (npc.type == Mod.Find<ModNPC>("SlimeGodSplit").Type)
 				{
 					LeadingConditionRule revActive = new LeadingConditionRule(new RevCondition());
-					LeadingConditionRule purifiedJam = new LeadingConditionRule(new CanGetPurifiedJam(npc));
-					LeadingConditionRule ebonianPresent = new LeadingConditionRule(new EbonianPresent(npc));
+					LeadingConditionRule purifiedJam = new LeadingConditionRule(new CanGetPurifiedJam());
+					LeadingConditionRule ebonianPresent = new LeadingConditionRule(new EbonianPresent());
 					LeadingConditionRule notDownedSlimeGod = new LeadingConditionRule(new NotDownedSlimeGod());
 					ebonianPresent.OnSuccess(revActive).OnSuccess(purifiedJam).OnSuccess(notDownedSlimeGod).OnSuccess(new PerPlayerDropRule(Mod.Find<ModItem>("PurifiedJam").Type, 1, 6, 9)); 
 					ebonianPresent.OnSuccess(ItemDropRule.ByCondition(new NotDownedSlimeGod(), Mod.Find<ModItem>("MagnumRounds").Type, 1, 3, 3));
@@ -2412,8 +2412,8 @@ namespace CalamityModClassicPreTrailer.NPCs
 				else if (npc.type == Mod.Find<ModNPC>("SlimeGodRunSplit").Type)
 				{
 					LeadingConditionRule revActive = new LeadingConditionRule(new RevCondition());
-					LeadingConditionRule purifiedJam = new LeadingConditionRule(new CanGetPurifiedJam(npc));
-					LeadingConditionRule crimulanPresent = new LeadingConditionRule(new CrimulanPresent(npc));
+					LeadingConditionRule purifiedJam = new LeadingConditionRule(new CanGetPurifiedJam());
+					LeadingConditionRule crimulanPresent = new LeadingConditionRule(new CrimulanPresent());
 					LeadingConditionRule notDownedSlimeGod = new LeadingConditionRule(new NotDownedSlimeGod());
 					crimulanPresent.OnSuccess(revActive).OnSuccess(purifiedJam).OnSuccess(notDownedSlimeGod).OnSuccess(new PerPlayerDropRule(Mod.Find<ModItem>("PurifiedJam").Type, 1, 6, 9)); 
 					crimulanPresent.OnSuccess(ItemDropRule.ByCondition(new NotDownedSlimeGod(), Mod.Find<ModItem>("MagnumRounds").Type, 1, 3, 3));
@@ -2449,7 +2449,7 @@ namespace CalamityModClassicPreTrailer.NPCs
 			}
 			else if (npc.type == Mod.Find<ModNPC>("Siren").Type || npc.type == Mod.Find<ModNPC>("Leviathan").Type) //boss 8
 			{
-				LeadingConditionRule leviOrSiren = new LeadingConditionRule(new LeviOrSiren(npc));
+				LeadingConditionRule leviOrSiren = new LeadingConditionRule(new LeviOrSiren());
 				LeadingConditionRule notDownedLeviathan = new LeadingConditionRule(new NotDownedLeviathan());
 				leviOrSiren.OnSuccess(ItemDropRule.ByCondition(new NotDownedLeviathan(), Mod.Find<ModItem>("MagnumRounds").Type, 1, 4, 4));
 				leviOrSiren.OnSuccess(ItemDropRule.ByCondition(new NotDownedLeviathan(), Mod.Find<ModItem>("GrenadeRounds").Type, 1, 2, 2));

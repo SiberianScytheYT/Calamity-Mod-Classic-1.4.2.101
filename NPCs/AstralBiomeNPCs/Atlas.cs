@@ -12,7 +12,7 @@ using Terraria.DataStructures;
 using System.IO;
 using CalamityModClassicPreTrailer.BiomeManagers;
 using CalamityModClassicPreTrailer.Dusts;
-using CalamityModClassicPreTrailer.NPCs.NPCLootConditions.CalamityBosses;
+using CalamityModClassicPreTrailer.NPCs.LootConditions.CalamityBosses;
 using Terraria.GameContent.Bestiary;
 using Terraria.GameContent.ItemDropRules;
 using Terraria.ID;

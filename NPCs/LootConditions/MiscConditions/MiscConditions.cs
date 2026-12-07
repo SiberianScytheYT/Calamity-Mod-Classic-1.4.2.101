@@ -2,7 +2,7 @@
 using Terraria.GameContent.ItemDropRules;
 using Terraria.Localization;
 
-namespace CalamityModClassicPreTrailer.NPCs.NPCLootConditions.MiscConditions;
+namespace CalamityModClassicPreTrailer.NPCs.LootConditions.MiscConditions;
 
 public class ArmageddonDropRuleCondition : IItemDropRuleCondition
 {
@@ -31,19 +31,17 @@ public class DefiledCondition : IItemDropRuleCondition
 
 public class FVodkaCondition : IItemDropRuleCondition
 {
-    Player player = Main.LocalPlayer;
-    public bool CanDrop(DropAttemptInfo info) => player.GetModPlayer<CalamityPlayerPreTrailer>().fabsolVodka;
-        
-    public bool CanShowItemDropInUI() => player.GetModPlayer<CalamityPlayerPreTrailer>().fabsolVodka;
+    public bool CanDrop(DropAttemptInfo info) => info.player.GetModPlayer<CalamityPlayerPreTrailer>().fabsolVodka;
+
+    public bool CanShowItemDropInUI() => true;
         
     public string GetConditionDescription() => null;
 }
 
 public class HardcorePlayerCondition : IItemDropRuleCondition
 {
-    Player player = Main.LocalPlayer;
-    public bool CanDrop(DropAttemptInfo info) => player.difficulty == 2;
-    public bool CanShowItemDropInUI() => player.difficulty == 2;
+    public bool CanDrop(DropAttemptInfo info) => info.player.difficulty == 2;
+    public bool CanShowItemDropInUI() => true;
     public string GetConditionDescription() => Language.GetTextValue("Mods.CalamityModClassicPreTrailer.Misc.LootConditions.HardcorePlayerCondition");
 }
 

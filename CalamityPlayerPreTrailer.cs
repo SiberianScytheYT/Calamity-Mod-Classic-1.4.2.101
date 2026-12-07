@@ -6973,32 +6973,32 @@ namespace CalamityModClassicPreTrailer
 			if (projRefRare)
 			{
 				if (proj.type == projTypeJustHitBy)
-					proj.damage = (int)((double)proj.damage * 0.85);
+					modifiers.SourceDamage *= 0.85f;
 			}
 			if (aSparkRare)
 			{
 				if (proj.type == ProjectileID.MartianTurretBolt || proj.type == ProjectileID.GigaZapperSpear || proj.type == ProjectileID.CultistBossLightningOrbArc ||
 					proj.type == ProjectileID.BulletSnowman || proj.type == ProjectileID.BulletDeadeye || proj.type == ProjectileID.SniperBullet)
-					proj.damage /= 2;
+					modifiers.SourceDamage /= 2;
 			}
 			if (proj.type == ProjectileID.Nail)
 			{
-				proj.damage = (int)((double)proj.damage * 0.75);
+				modifiers.SourceDamage *= 0.75f;
 			}
 			if (beeResist)
 			{
 				if (CalamityModClassicPreTrailer.beeProjectileList.Contains(proj.type))
-					proj.damage = (int)((double)proj.damage * 0.75);
+					modifiers.SourceDamage *= 0.75f;
 			}
 			if (Main.hardMode && Main.expertMode && !CalamityWorldPreTrailer.spawnedHardBoss && proj.active && !proj.friendly && proj.hostile && proj.damage > 0)
 			{
 				if (CalamityModClassicPreTrailer.hardModeNerfList.Contains(proj.type))
-					proj.damage = (int)((double)proj.damage * 0.75);
+					modifiers.SourceDamage *= 0.75f;
 			}
 			if (CalamityWorldPreTrailer.revenge)
 			{
 				if (CalamityModClassicPreTrailer.revengeanceProjectileBuffList.Contains(proj.type))
-					proj.damage = (int)((double)proj.damage * 1.25);
+					modifiers.SourceDamage *= 1.25f;
 			}
 			if (Player.whoAmI == Main.myPlayer && gainRageCooldown <= 0)
 			{

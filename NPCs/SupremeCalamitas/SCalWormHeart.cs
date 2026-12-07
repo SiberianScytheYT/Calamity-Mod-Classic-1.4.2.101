@@ -71,7 +71,7 @@ namespace CalamityModClassicPreTrailer.NPCs.SupremeCalamitas
         {
             if (projectile.type == Mod.Find<ModProjectile>("Celestus2").Type)
             {
-                projectile.damage = (int)((double)projectile.damage * 0.66);
+	            modifiers.SourceDamage *= 0.66f;
             }
         }
 

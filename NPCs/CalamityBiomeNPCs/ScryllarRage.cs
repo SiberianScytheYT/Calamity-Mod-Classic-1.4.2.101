@@ -9,7 +9,7 @@ using Terraria.ModLoader;
 using CalamityModClassicPreTrailer.Projectiles;
 using CalamityModClassicPreTrailer;
 using CalamityModClassicPreTrailer.Items;
-using CalamityModClassicPreTrailer.NPCs.NPCLootConditions.CalamityBosses;
+using CalamityModClassicPreTrailer.NPCs.LootConditions.CalamityBosses;
 using Terraria.GameContent.ItemDropRules;
 
 namespace CalamityModClassicPreTrailer.NPCs.CalamityBiomeNPCs

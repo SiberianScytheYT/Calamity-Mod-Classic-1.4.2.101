@@ -10,8 +10,8 @@ using Terraria.GameContent.Generation;
 using CalamityModClassicPreTrailer.Tiles;
 using CalamityModClassicPreTrailer;
 using CalamityModClassicPreTrailer.Items.SlimeGod;
-using CalamityModClassicPreTrailer.NPCs.NPCLootConditions.CalamityBosses;
-using CalamityModClassicPreTrailer.NPCs.NPCLootConditions.MiscConditions;
+using CalamityModClassicPreTrailer.NPCs.LootConditions.CalamityBosses;
+using CalamityModClassicPreTrailer.NPCs.LootConditions.MiscConditions;
 using Terraria.GameContent.ItemDropRules;
 using Terraria.WorldBuilding;
 
@@ -69,7 +69,7 @@ namespace CalamityModClassicPreTrailer.NPCs.SlimeGod
         
         public override void ModifyNPCLoot(NPCLoot npcLoot)
         {
-            LeadingConditionRule crimulanPresent = new LeadingConditionRule(new CrimulanPresent(NPC));
+            LeadingConditionRule crimulanPresent = new LeadingConditionRule(new CrimulanPresent());
             crimulanPresent.OnSuccess(ItemDropRule.ByCondition(new ArmageddonDropRuleCondition(),
                 ModContent.ItemType<SlimeGodBag>(),
                 1,

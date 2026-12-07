@@ -1,8 +1,8 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.IO;
-using CalamityModClassicPreTrailer.NPCs.NPCLootConditions;
-using CalamityModClassicPreTrailer.NPCs.NPCLootConditions.CalamityBosses;
+using CalamityModClassicPreTrailer.NPCs.LootConditions;
+using CalamityModClassicPreTrailer.NPCs.LootConditions.CalamityBosses;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 using Terraria;
@@ -317,8 +317,8 @@ namespace CalamityModClassicPreTrailer.NPCs.NormalNPCs
 		public override void ModifyNPCLoot(NPCLoot npcLoot)
 		{
 			var lunaticRobes = ItemDropRule.ByCondition(new CelestialPillarsNotPresent(), Mod.Find<ModItem>("EidolonTablet").Type, 4);
-			lunaticRobes.OnSuccess(ItemDropRule.Common(ItemID.BlueLunaticHood, 4));
-			lunaticRobes.OnSuccess(ItemDropRule.Common(ItemID.BlueLunaticRobe, 4));
+			lunaticRobes.OnSuccess(ItemDropRule.Common(ItemID.BlueLunaticHood));
+			lunaticRobes.OnSuccess(ItemDropRule.Common(ItemID.BlueLunaticRobe));
 			npcLoot.Add(lunaticRobes);
 			npcLoot.Add(ItemDropRule.ByCondition(new DownedCalDoppelorPlantera(), ItemID.Ectoplasm, 1, 3, 6));
 			npcLoot.Add(ItemDropRule.ByCondition(new DownedCalDoppelorPlantera(), Mod.Find<ModItem>("Lumenite").Type, 1, 8, 11));

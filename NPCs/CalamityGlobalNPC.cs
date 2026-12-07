@@ -8071,7 +8071,7 @@ namespace CalamityModClassicPreTrailer.NPCs
 					projectile.type == Mod.Find<ModProjectile>("Shaderain").Type || projectile.aiStyle == 4 ||
 					projectile.type == ProjectileID.CrystalPulse2 || projectile.type == ProjectileID.HallowStar ||
 					projectile.type == Mod.Find<ModProjectile>("FossilShardThrown").Type)
-					projectile.damage = (int)((double)projectile.damage * 0.65);
+					modifiers.SourceDamage *= 0.65f;
 			}
 			if (Main.player[projectile.owner].GetModPlayer<CalamityPlayerPreTrailer>().eGauntlet)
 			{

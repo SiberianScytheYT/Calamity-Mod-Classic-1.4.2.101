@@ -13,9 +13,7 @@ namespace CalamityModClassicPreTrailer.Projectiles.Permafrost
 {
 	public class IceSentry : ModProjectile
 	{
-		private bool setDamage = true;
-
-        public override void SetStaticDefaults()
+		public override void SetStaticDefaults()
 		{
 			// DisplayName.SetDefault("Ice Sentry");
             Main.projFrames[Projectile.type] = 18;
@@ -34,20 +32,6 @@ namespace CalamityModClassicPreTrailer.Projectiles.Permafrost
 
 		public override void AI()
         {
-			if (setDamage)
-			{
-				Projectile.GetGlobalProjectile<CalamityGlobalProjectile>().spawnedPlayerMinionDamageValue = Main.player[Projectile.owner].GetDamage(DamageClass.Summon).Additive;
-				Projectile.GetGlobalProjectile<CalamityGlobalProjectile>().spawnedPlayerMinionProjectileDamageValue = Projectile.damage;
-				setDamage = false;
-			}
-			if (Main.player[Projectile.owner].GetDamage(DamageClass.Summon).Additive != Projectile.GetGlobalProjectile<CalamityGlobalProjectile>().spawnedPlayerMinionDamageValue)
-			{
-				int damage2 = (int)(((float)Projectile.GetGlobalProjectile<CalamityGlobalProjectile>().spawnedPlayerMinionProjectileDamageValue /
-					Projectile.GetGlobalProjectile<CalamityGlobalProjectile>().spawnedPlayerMinionDamageValue) *
-					Main.player[Projectile.owner].GetDamage(DamageClass.Summon).Additive);
-				Projectile.damage = damage2;
-			}
-
 			Projectile.velocity = Vector2.Zero;
 
             Projectile.frameCounter++;

@@ -32,6 +32,7 @@ namespace CalamityModClassicPreTrailer.Projectiles.Summon
             Projectile.penetrate = -1;
             Projectile.timeLeft *= 5;
             Projectile.minion = true;
+            Projectile.DamageType = DamageClass.Summon;
             Projectile.tileCollide = false;
             Projectile.usesLocalNPCImmunity = true;
 			Projectile.localNPCHitCooldown = 30;
@@ -41,8 +42,6 @@ namespace CalamityModClassicPreTrailer.Projectiles.Summon
         {
             if (Projectile.localAI[1] == 0f)
             {
-				Projectile.GetGlobalProjectile<CalamityGlobalProjectile>().spawnedPlayerMinionDamageValue = Main.player[Projectile.owner].GetDamage(DamageClass.Summon).Additive; //66% = 1.66
-				Projectile.GetGlobalProjectile<CalamityGlobalProjectile>().spawnedPlayerMinionProjectileDamageValue = Projectile.damage; //300 * 1.66 = 498 (new value)
 				int num226 = 36;
                 for (int num227 = 0; num227 < num226; num227++)
                 {
@@ -56,13 +55,6 @@ namespace CalamityModClassicPreTrailer.Projectiles.Summon
                 }
                 Projectile.localAI[1] += 1f;
             }
-			if (Main.player[Projectile.owner].GetDamage(DamageClass.Summon).Additive != Projectile.GetGlobalProjectile<CalamityGlobalProjectile>().spawnedPlayerMinionDamageValue) //15% = 1.15 != 1.66
-			{
-				int damage2 = (int)(((float)Projectile.GetGlobalProjectile<CalamityGlobalProjectile>().spawnedPlayerMinionProjectileDamageValue / //498
-					Projectile.GetGlobalProjectile<CalamityGlobalProjectile>().spawnedPlayerMinionDamageValue) * //1.66 498 / 1.66 = 300 (original value)
-					Main.player[Projectile.owner].GetDamage(DamageClass.Summon).Additive); //300 * 1.15 = 345 (new value)
-				Projectile.damage = damage2;
-			}
 			Projectile.frameCounter++;
             if (Projectile.frameCounter > 8)
             {

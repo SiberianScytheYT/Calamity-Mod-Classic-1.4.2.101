@@ -1,7 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.IO;
-using CalamityModClassicPreTrailer.NPCs.NPCLootConditions;
+using CalamityModClassicPreTrailer.NPCs.LootConditions;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 using Terraria;

@@ -26,6 +26,7 @@ namespace CalamityModClassicPreTrailer.Projectiles.Summon
             Projectile.usesLocalNPCImmunity = true;
 			Projectile.localNPCHitCooldown = 8;
             Projectile.minion = true;
+            Projectile.DamageType = DamageClass.Summon;
             Projectile.minionSlots = 0f;
         }
 

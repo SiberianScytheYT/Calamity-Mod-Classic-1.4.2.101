@@ -22,10 +22,9 @@ namespace CalamityModClassicPreTrailer.Projectiles.Summon
             Projectile.friendly = true;
             Projectile.tileCollide = false;
             Projectile.ignoreWater = true;
-            Projectile.minionSlots = 0f;
             Projectile.penetrate = 1;
             Projectile.timeLeft = 600;
-            Projectile.minion = true;
+            Projectile.DamageType = DamageClass.Summon;
         }
 
         public override void AI()
