@@ -2483,6 +2483,7 @@ namespace CalamityModClassicPreTrailer.NPCs
 				npcLoot.Add(ItemDropRule.ByCondition(new NotDownedProvidence(), Mod.Find<ModItem>("GrenadeRounds").Type, 1, 2, 2));
 				npcLoot.Add(ItemDropRule.ByCondition(new NotDownedProvidence(), Mod.Find<ModItem>("ExplosiveShells").Type, 1));
 				notDownedProvidence.OnSuccess(new PerPlayerDropRule(Mod.Find<ModItem>("Knowledge39").Type, 1));
+				npcLoot.Add(notDownedProvidence);
 			}
 			else if (npc.type == Mod.Find<ModNPC>("CeaselessVoid").Type) //boss 12
 			{
