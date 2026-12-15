@@ -3077,7 +3077,6 @@ namespace CalamityModClassicPreTrailer
 			if (Player.mount.Active || Player.mount.Cart || (Config.BossRushDashCurse && CalamityWorldPreTrailer.bossRushActive))
 			{
 				Player.dashDelay = 60;
-				dashInactive = false;
 				dashMod = 0;
 			}
 
@@ -3107,7 +3106,6 @@ namespace CalamityModClassicPreTrailer
 			if (Player.mount.Active || Player.mount.Cart || (Config.BossRushDashCurse && CalamityWorldPreTrailer.bossRushActive))
 			{
 				Player.dashDelay = 60;
-				dashInactive = false;
 				dashMod = 0;
 			}
 
@@ -5528,6 +5526,7 @@ namespace CalamityModClassicPreTrailer
 			#region DashEffects
 			if (Player.pulley && dashMod > 0)
 			{
+				Player.dashType = -1;
 				ModDashMovement();
 			}
 			else if (Player.grappling[0] == -1 && !Player.tongued)
@@ -5535,6 +5534,7 @@ namespace CalamityModClassicPreTrailer
 				ModHorizontalMovement();
 				if (dashMod > 0)
 				{
+					Player.dashType = -1;
 					ModDashMovement();
 				}
 				if (pAmulet && modStealth < 1f)
@@ -8363,11 +8363,9 @@ namespace CalamityModClassicPreTrailer
 		#endregion
 
 		#region DashStuff
-		
-		public bool dashInactive;
 		public void ModDashMovement()
 		{
-			if (dashMod == 6 && dashInactive && Player.whoAmI == Main.myPlayer)
+			if (dashMod == 6 && Player.dashDelay < 0 && Player.whoAmI == Main.myPlayer)
 			{
 				Rectangle rectangle = new Rectangle((int)((double)Player.position.X + (double)Player.velocity.X * 0.5 - 4.0), (int)((double)Player.position.Y + (double)Player.velocity.Y * 0.5 - 4.0), Player.width + 8, Player.height + 8);
 				for (int i = 0; i < 200; i++)
@@ -8415,7 +8413,7 @@ namespace CalamityModClassicPreTrailer
 					}
 				}
 			}
-			if (dashMod == 4 && dashInactive && Player.whoAmI == Main.myPlayer)
+			if (dashMod == 4 && Player.dashDelay < 0 && Player.whoAmI == Main.myPlayer)
 			{
 				Rectangle rectangle = new Rectangle((int)((double)Player.position.X + (double)Player.velocity.X * 0.5 - 4.0), (int)((double)Player.position.Y + (double)Player.velocity.Y * 0.5 - 4.0), Player.width + 8, Player.height + 8);
 				for (int i = 0; i < 200; i++)
@@ -8466,7 +8464,7 @@ namespace CalamityModClassicPreTrailer
 					}
 				}
 			}
-			if (dashMod == 3 && dashInactive && Player.whoAmI == Main.myPlayer)
+			if (dashMod == 3 && Player.dashDelay < 0 && Player.whoAmI == Main.myPlayer)
 			{
 				Rectangle rectangle = new Rectangle((int)((double)Player.position.X + (double)Player.velocity.X * 0.5 - 4.0), (int)((double)Player.position.Y + (double)Player.velocity.Y * 0.5 - 4.0), Player.width + 8, Player.height + 8);
 				for (int i = 0; i < 200; i++)
@@ -8516,7 +8514,7 @@ namespace CalamityModClassicPreTrailer
 					}
 				}
 			}
-			if (dashMod == 2 && dashInactive && Player.whoAmI == Main.myPlayer)
+			if (dashMod == 2 && Player.dashDelay < 0 && Player.whoAmI == Main.myPlayer)
 			{
 				Rectangle rectangle = new Rectangle((int)((double)Player.position.X + (double)Player.velocity.X * 0.5 - 4.0), (int)((double)Player.position.Y + (double)Player.velocity.Y * 0.5 - 4.0), Player.width + 8, Player.height + 8);
 				for (int i = 0; i < 200; i++)
@@ -8565,7 +8563,7 @@ namespace CalamityModClassicPreTrailer
 					}
 				}
 			}
-			if (dashMod == 1 && dashInactive && Player.whoAmI == Main.myPlayer)
+			if (dashMod == 1 && Player.dashDelay < 0 && Player.whoAmI == Main.myPlayer)
 			{
 				Rectangle rectangle = new Rectangle((int)((double)Player.position.X + (double)Player.velocity.X * 0.5 - 4.0), (int)((double)Player.position.Y + (double)Player.velocity.Y * 0.5 - 4.0), Player.width + 8, Player.height + 8);
 				for (int i = 0; i < 200; i++)
@@ -8599,7 +8597,7 @@ namespace CalamityModClassicPreTrailer
 			{
 				return;
 			}
-			if (dashInactive)
+			if (Player.dashDelay < 0)
 			{
 				float num7 = 12f;
 				float num8 = 0.985f;
@@ -8717,7 +8715,6 @@ namespace CalamityModClassicPreTrailer
 						return;
 					}
 					Player.dashDelay = num11;
-					dashInactive = false;
 					if (Player.velocity.X < 0f)
 					{
 						Player.velocity.X = -num9;
@@ -8779,7 +8776,7 @@ namespace CalamityModClassicPreTrailer
 						{
 							Player.velocity.X = Player.velocity.X / 2f;
 						}
-						dashInactive = true;
+						Player.dashDelay = -1;
 						for (int num17 = 0; num17 < 20; num17++)
 						{
 							int num18 = Dust.NewDust(new Vector2(Player.position.X, Player.position.Y), Player.width, Player.height, 235, 0f, 0f, 100, default(Color), 2f);
@@ -8841,7 +8838,7 @@ namespace CalamityModClassicPreTrailer
 						{
 							Player.velocity.X = Player.velocity.X / 2f;
 						}
-						dashInactive = true;
+						Player.dashDelay = -1;
 						for (int num24 = 0; num24 < 20; num24++)
 						{
 							int num25 = Dust.NewDust(new Vector2(Player.position.X, Player.position.Y), Player.width, Player.height, 246, 0f, 0f, 100, default(Color), 3f);
@@ -8904,7 +8901,7 @@ namespace CalamityModClassicPreTrailer
 						{
 							Player.velocity.X = Player.velocity.X / 2f;
 						}
-						dashInactive = true;
+						Player.dashDelay = -1;
 						for (int num24 = 0; num24 < 40; num24++)
 						{
 							int num25 = Dust.NewDust(new Vector2(Player.position.X, Player.position.Y), Player.width, Player.height, 244, 0f, 0f, 100, default(Color), 3f);
@@ -8967,7 +8964,7 @@ namespace CalamityModClassicPreTrailer
 						{
 							Player.velocity.X = Player.velocity.X / 2f;
 						}
-						dashInactive = true;
+						Player.dashDelay = -1;
 						for (int num24 = 0; num24 < 60; num24++)
 						{
 							int num25 = Dust.NewDust(new Vector2(Player.position.X, Player.position.Y), Player.width, Player.height, 244, 0f, 0f, 100, default(Color), 3f);
@@ -9030,7 +9027,7 @@ namespace CalamityModClassicPreTrailer
 						{
 							Player.velocity.X = Player.velocity.X / 2f;
 						}
-						dashInactive = true;
+						Player.dashDelay = -1;
 						for (int num24 = 0; num24 < 60; num24++)
 						{
 							int num25 = Dust.NewDust(new Vector2(Player.position.X, Player.position.Y), Player.width, Player.height, 33, 0f, 0f, 100, default(Color), 3f);
@@ -9093,7 +9090,7 @@ namespace CalamityModClassicPreTrailer
 						{
 							Player.velocity.X = Player.velocity.X / 2f;
 						}
-						dashInactive = true; 
+						Player.dashDelay = -1;
 						for (int num24 = 0; num24 < 60; num24++)
 						{
 							int num25 = Dust.NewDust(new Vector2(Player.position.X, Player.position.Y), Player.width, Player.height, 67, 0f, 0f, 100, default(Color), 1.25f);
